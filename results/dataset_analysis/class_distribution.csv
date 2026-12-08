@@ -1,0 +1,7 @@
+split,class_id,class_name,box_count,box_share_pct,image_count_with_class,image_share_pct
+train,0,fire,5640,50.64,5390,49.98
+train,1,smoke,5498,49.36,5366,49.76
+val,0,fire,630,49.49,598,48.9
+val,1,smoke,643,50.51,625,51.1
+all,0,fire,6270,50.52,5988,49.87
+all,1,smoke,6141,49.48,5991,49.9

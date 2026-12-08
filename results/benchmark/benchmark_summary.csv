@@ -1,0 +1,5 @@
+experiment_id,model_id,architecture,device,num_parameters,file_size_mb,imgsz,batch_size,warmup_iterations,repeats,frames_per_repeat,model_mean_ms,model_std_ms,model_p50_ms,model_p95_ms,model_p99_ms,model_fps,e2e_mean_ms,e2e_p50_ms,e2e_p95_ms,e2e_fps,jpeg_decode_mean_ms,torch_peak_vram_allocated_mb,torch_peak_vram_reserved_mb,nvml_vram_used_mb_max,gpu_util_percent_mean,gpu_util_percent_max,gpu_temp_c_max,gpu_power_w_max,cpu_percent_mean,process_rss_mb_max
+E01,yolov8n_fire_smoke,YOLOv8n,cuda:0,3011238,5.941,640,1,50,3,100,9.604,2.652,9.123,13.398,19.598,104.13,17.549,17.502,22.621,56.98,7.724,29.57,40.0,1154.89,53.65,63.0,54.0,63.27,33.12,1834.29
+E01,yolov8n_fire_smoke,YOLOv8n,cpu,3011238,5.941,640,1,10,3,30,30.597,2.156,30.117,35.08,36.631,32.68,40.817,40.312,47.454,24.5,8.575,,,,,,,,74.46,1475.55
+E02,yolo11s_fire_smoke,YOLO11s,cuda:0,9428566,18.332,640,1,50,3,100,16.174,1.31,16.107,18.314,19.5,61.83,24.375,24.217,28.575,41.03,7.678,105.09,130.0,1251.27,82.0,83.0,60.0,79.22,19.77,1872.89
+E02,yolo11s_fire_smoke,YOLO11s,cpu,9428566,18.332,640,1,10,3,30,72.762,8.664,70.326,92.253,105.397,13.74,82.958,81.298,100.487,12.05,8.564,,,,,,,,79.45,1589.83

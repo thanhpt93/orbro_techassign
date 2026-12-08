@@ -1,0 +1,31 @@
+project:
+  name: "ORBRO-Fire-Smoke-Detection-A1"
+  assessment: "ORBRO Vina AI Engineer Technical Assessment"
+  task_id: "A1"
+  task_title: "Improve the performance of fire and smoke detection in video"
+  version: "0.1.0"
+  seed: 42
+
+classes:
+  canonical_mapping:
+    0: "fire"
+    1: "smoke"
+  verified: true
+  verification_note: "Verified against local label_map.txt (0: Fire, 1: Smoke) on 2026-12-08."
+
+paths:
+  configs_dir: "configs"
+  data_dir: "data"
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  videos_dir: "data/videos"
+  ground_truth_dir: "data/ground_truth"
+  manifests_dir: "data/manifests"
+  models_dir: "models"
+  results_dir: "results"
+  reports_dir: "reports"
+  logs_dir: "logs"
+
+logging:
+  level: "INFO"
+  log_file: "logs/pipeline.log"

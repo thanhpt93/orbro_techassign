@@ -1,0 +1,36 @@
+temporal:
+  # Strictly causal temporal smoothing (never uses future frames)
+  reset_between_videos: true
+  sampling_fps: null # null = native video FPS; set numeric value to sample at fixed rate
+  activation_threshold: 0.35
+  deactivation_threshold: 0.20
+  cooldown_seconds: 5.0
+
+  methods:
+    - name: "single_frame"
+      type: "single_frame"
+    - name: "consecutive_3"
+      type: "consecutive"
+      min_consecutive_frames: 3
+    - name: "k_of_n_2_of_3"
+      type: "k_of_n"
+      k: 2
+      n: 3
+    - name: "k_of_n_3_of_5"
+      type: "k_of_n"
+      k: 3
+      n: 5
+    - name: "k_of_n_5_of_10"
+      type: "k_of_n"
+      k: 5
+      n: 10
+
+event_evaluation:
+  # Documented temporal overlap criterion for one-to-one event matching:
+  # A predicted event matches a GT event of the same class if temporal overlap > 0 seconds
+  # (or temporal IoU >= min_temporal_iou) and onset occurs within max_onset_delay_sec.
+  matching_criterion: "overlap_or_iou"
+  min_overlap_seconds: 0.1
+  min_temporal_iou: 0.0
+  ground_truth_template: "data/ground_truth/video_events_template.csv"
+  output_dir: "results/demo_videos"

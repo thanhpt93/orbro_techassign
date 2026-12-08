@@ -1,0 +1,52 @@
+evaluation:
+  imgsz: 640
+  batch_size: 1
+  conf_threshold: 0.25
+  eval_iou_threshold: 0.50
+  nms_iou_threshold: 0.70
+  map_iou_thresholds: [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+  seed: 42
+  device: "auto"
+  save_raw_predictions: true
+
+threshold_tuning:
+  min_threshold: 0.10
+  max_threshold: 0.90
+  step: 0.05
+  tune_on_split: "val"
+  modes:
+    - "global"
+    - "per_class"
+  objective: "max_f1" # Options: max_f1, max_recall_at_min_precision, min_false_alarms_at_min_recall
+  min_precision_constraint: 0.80
+  min_recall_constraint: 0.80
+
+benchmark:
+  batch_size: 1
+  warmup_iterations: 50
+  repeats: 3
+  imgsz: 640
+  nvml_poll_interval_sec: 0.1
+  exclude_visualization_from_model_timing: true
+  output_dir: "results/benchmark"
+
+failure_analysis:
+  max_exported_fp: 50
+  max_exported_fn: 50
+  output_dir: "results/failure_cases"
+  taxonomy:
+    - "small_fire_region"
+    - "small_or_distant_smoke"
+    - "low_contrast"
+    - "poor_illumination"
+    - "motion_blur"
+    - "occlusion"
+    - "reflections"
+    - "sunlight"
+    - "artificial_lighting"
+    - "steam"
+    - "fog"
+    - "dust"
+    - "incorrect_class_prediction"
+    - "incorrect_bbox_localization"
+    - "missing_or_ambiguous_annotation"

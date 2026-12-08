@@ -1,0 +1,66 @@
+{
+  "timestamp_utc": "2026-12-08T03:17:13.275945+00:00",
+  "status": "applied",
+  "dry_run": false,
+  "seed": 42,
+  "target_ratios": {
+    "train_of_raw_train": 0.8,
+    "test_of_raw_train": 0.2
+  },
+  "materialization_mode": "hardlink",
+  "processed_dataset_root": "C:\\Project\\orbro_techassign\\data\\processed\\fire_smoke",
+  "manifest_hash": "95bf31288cd04f0f1de9576f18c15a346bc83aa7b72ca13db93340c4a8279ecc",
+  "test_set_frozen": true,
+  "test_manifest_hash": "81364d9f45834f7cc4863ba8a7c648419f0d2b8de2901422db6151b7bd1cad92",
+  "splits": {
+    "train": {
+      "images": 9028,
+      "unique_groups": 2815,
+      "total_boxes": 9349,
+      "fire_boxes": 4846,
+      "smoke_boxes": 4503,
+      "negative_images": 0
+    },
+    "val": {
+      "images": 681,
+      "unique_groups": 230,
+      "total_boxes": 724,
+      "fire_boxes": 213,
+      "smoke_boxes": 511,
+      "negative_images": 0
+    },
+    "test": {
+      "images": 2270,
+      "unique_groups": 690,
+      "total_boxes": 2338,
+      "fire_boxes": 1211,
+      "smoke_boxes": 1127,
+      "negative_images": 0
+    }
+  },
+  "leakage_conflict_count": 5390,
+  "reallocated_from_val_count": 542,
+  "excluded_missing_label_count": 28,
+  "blockers": [],
+  "verification": {
+    "verified": true,
+    "error_count": 0,
+    "errors": [],
+    "split_counts": {
+      "train": {
+        "images": 9028,
+        "labels": 9028
+      },
+      "val": {
+        "images": 681,
+        "labels": 681
+      },
+      "test": {
+        "images": 2270,
+        "labels": 2270
+      }
+    },
+    "cross_split_exact_duplicates": 0,
+    "cross_split_verified_groups": 0
+  }
+}

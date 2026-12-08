@@ -1,0 +1,79 @@
+{
+  "timestamp_utc": "2026-12-08T04:41:14.596706+00:00",
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64"
+  },
+  "cpu": {
+    "model": "12th Gen Intel(R) Core(TM) i5-12400F",
+    "physical_cores": 6,
+    "logical_cores": 12
+  },
+  "memory": {
+    "total_ram_bytes": 25600196608,
+    "total_ram_gb": 23.84
+  },
+  "python": {
+    "version": "3.13.18",
+    "implementation": "CPython",
+    "executable": "C:\\Project\\orbro_techassign\\.venv_gpu\\Scripts\\python.exe"
+  },
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "ultralytics": "8.4.117",
+    "opencv": "5.0.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "pyyaml": "6.0.4",
+    "pynvml": "13.615.71",
+    "pytest": "9.2.0"
+  },
+  "pytorch": {
+    "installed": true,
+    "version": "2.14.1+cu126",
+    "cuda_available": true,
+    "cuda_runtime_version": "12.6",
+    "cudnn_version": "91002",
+    "cudnn_enabled": true,
+    "device_count": 1,
+    "device_names": [
+      "NVIDIA GeForce GTX 1650"
+    ],
+    "import_error": null
+  },
+  "gpu": {
+    "available": true,
+    "monitoring_backend": "pynvml",
+    "monitoring_error": null,
+    "driver_version": "610.88",
+    "cuda_driver_version": "13.3",
+    "device_count": 1,
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce GTX 1650",
+        "vram_total_bytes": 4294967296,
+        "vram_total_mb": 4096.0,
+        "vram_total_gb": 4.0,
+        "uuid": "GPU-6756ed78-98ae-dbbb-9659-1240cb4d05de"
+      }
+    ]
+  },
+  "summary": {
+    "gpu_model": "NVIDIA GeForce GTX 1650",
+    "gpu_vram_gb": 4.0,
+    "nvidia_driver_version": "610.88",
+    "cuda_driver_version": "13.3",
+    "cuda_runtime_version": "12.6",
+    "cuda_available": true,
+    "cudnn_version": "91002"
+  }
+}

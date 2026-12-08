@@ -1,0 +1,80 @@
+{
+  "timestamp_utc": "2026-12-08T06:19:54.420373+00:00",
+  "canonical_classes": {
+    "0": "fire",
+    "1": "smoke"
+  },
+  "allow_coco_fallback": false,
+  "models": [
+    {
+      "id": "yolov8n_fire_smoke",
+      "architecture": "YOLOv8n",
+      "source_repo": "https://huggingface.co/rabahdev/fire-smoke-yolov8n",
+      "huggingface_repo_id": "rabahdev/fire-smoke-yolov8n",
+      "access_date": "2026-12-08",
+      "captured_utc": "2026-12-08T06:19:54.420373+00:00",
+      "status": "verified",
+      "blocker": null,
+      "revision": "13017fe8af477c25f5298d168e2dfede4b000753",
+      "checkpoint_filename": "best.pt",
+      "all_pt_files_in_repo": [
+        "best.pt",
+        "last.pt"
+      ],
+      "local_path": "models/pretrained/yolov8n_fire_smoke/best.pt",
+      "sha256": "b91633799ceb052c814b4f8b77a37efc9a40f002d528df97d74463585fa4f28f",
+      "file_size_bytes": 6229802,
+      "file_size_mb": 5.941,
+      "num_parameters": 3011238,
+      "task": "detect",
+      "license": "agpl-3.0",
+      "published_training_dataset": "YOLOv8n — Fire & Smoke Detector (D-Fire fine-tune) | YOLOv8n fine-tuned on the **D-Fire** dataset for detecting **smoke** and **fire** in images. | ckpt = hf_hub_download(repo_id=\"rabahdev/fire-smoke-yolov8n\", filename=\"best.pt\")",
+      "raw_class_mapping": {
+        "0": "smoke",
+        "1": "fire"
+      },
+      "raw_to_canonical_id": {
+        "0": 1,
+        "1": 0
+      },
+      "unmapped_raw_classes": {},
+      "missing_canonical_classes": [],
+      "compatible": true
+    },
+    {
+      "id": "yolo11s_fire_smoke",
+      "architecture": "YOLO11s",
+      "source_repo": "https://huggingface.co/leeyunjai/yolo11-firedetect",
+      "huggingface_repo_id": "leeyunjai/yolo11-firedetect",
+      "access_date": "2026-12-08",
+      "captured_utc": "2026-12-08T06:19:54.420373+00:00",
+      "status": "verified",
+      "blocker": null,
+      "revision": "090608b499d19a6e732f9420cfe1d30b37c6ce38",
+      "checkpoint_filename": "firedetect-11s.pt",
+      "all_pt_files_in_repo": [
+        "firedetect-11s.pt",
+        "firedetect-11x.pt"
+      ],
+      "local_path": "models/pretrained/yolo11s_fire_smoke/firedetect-11s.pt",
+      "sha256": "3009bc8cdc81d879ca3e48ca8c37f6cb9bffa505a3ef474247a73a38fa81d0bf",
+      "file_size_bytes": 19222483,
+      "file_size_mb": 18.332,
+      "num_parameters": 9428566,
+      "task": "detect",
+      "license": "Not specified in model card",
+      "published_training_dataset": "fire, smoke",
+      "raw_class_mapping": {
+        "0": "Fire",
+        "1": "Smoke"
+      },
+      "raw_to_canonical_id": {
+        "0": 0,
+        "1": 1
+      },
+      "unmapped_raw_classes": {},
+      "missing_canonical_classes": [],
+      "compatible": true
+    }
+  ]
+}

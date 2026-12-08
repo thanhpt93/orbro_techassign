@@ -1,0 +1,18 @@
+# Verified runtime and testing dependencies in local GPU environment (.venv_gpu, Python 3.13.18)
+# Pinned after CUDA 12.6 + Ultralytics verification on 2026-12-08.
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+ultralytics==8.4.117
+huggingface-hub==2.6.0
+opencv-python==5.0.0.93
+PyYAML==6.0.4
+numpy==2.5.4
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==13.0.0
+psutil==7.2.2
+nvidia-ml-py==13.615.71
+pytest==9.2.0

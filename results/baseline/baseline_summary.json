@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-12-08T06:21:49.586940+00:00",
+  "split": "val",
+  "selection_criterion": "Full 2-class compatibility (fire + smoke) enforced; ranked by highest Validation mAP50-95 (tie-breakers: mAP50, F1, R)",
+  "selected_model": {
+    "experiment_id": "E02",
+    "split": "val",
+    "model_id": "yolo11s_fire_smoke",
+    "architecture": "YOLO11s",
+    "TP": 433,
+    "FP": 524,
+    "FN": 291,
+    "P": 0.452456,
+    "R": 0.598066,
+    "F1": 0.51517,
+    "mAP50": 0.447499,
+    "mAP50_95": 0.225388
+  },
+  "candidates": [
+    {
+      "experiment_id": "E01",
+      "split": "val",
+      "model_id": "yolov8n_fire_smoke",
+      "architecture": "YOLOv8n",
+      "TP": 418,
+      "FP": 467,
+      "FN": 306,
+      "P": 0.472316,
+      "R": 0.577348,
+      "F1": 0.519577,
+      "mAP50": 0.413855,
+      "mAP50_95": 0.214055
+    },
+    {
+      "experiment_id": "E02",
+      "split": "val",
+      "model_id": "yolo11s_fire_smoke",
+      "architecture": "YOLO11s",
+      "TP": 433,
+      "FP": 524,
+      "FN": 291,
+      "P": 0.452456,
+      "R": 0.598066,
+      "F1": 0.51517,
+      "mAP50": 0.447499,
+      "mAP50_95": 0.225388
+    }
+  ]
+}

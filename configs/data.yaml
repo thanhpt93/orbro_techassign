@@ -1,0 +1,80 @@
+dataset:
+  name: "fire_smoke"
+  source_url: "https://drive.google.com/drive/folders/1ObnuboLtKU0I5c7zqMrXNqON2mX6wmQx"
+  # Relative to project root or absolute override via CLI (--dataset-root) or env FIRE_SMOKE_DATASET_ROOT
+  raw_root: "data/raw/fire&smoke"
+  # Supported directory structures under raw_root (checked in order):
+  # 1) Nested archive layout: Train/Train/{images,labels} and Val/Val/{images,labels}
+  # 2) Standard layout:       Train/{images,labels} and Val/{images,labels} (case-insensitive)
+  split_candidates:
+    train:
+      - images: "Train/Train/images"
+        labels: "Train/Train/labels"
+      - images: "Train/images"
+        labels: "Train/labels"
+      - images: "train/images"
+        labels: "train/labels"
+    val:
+      - images: "Val/Val/images"
+        labels: "Val/Val/labels"
+      - images: "Val/images"
+        labels: "Val/labels"
+      - images: "val/images"
+        labels: "val/labels"
+  image_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".bmp"
+    - ".webp"
+  label_extension: ".txt"
+  processed_root: "data/processed/fire_smoke"
+  manifests_dir: "data/manifests"
+  audit_output_dir: "results/dataset_analysis"
+  read_only_raw: true
+
+audit:
+  # Empirically calibrated on real dataset (2026-12-08): Hamming <= 3 achieves 98.7%-99.7% same-site
+  # precision while avoiding cross-scene false-positive chaining observed at Hamming 5-6.
+  near_duplicate_hamming_threshold: 3
+  perceptual_hash_size: 8
+  sample_visualization_count: 12
+  sample_visualization_seed: 42
+  # Clearly documented object size definitions:
+  # Primary (COCO-inspired pixel area at native image resolution):
+  #   small  < 32*32 (1024 px^2)
+  #   medium < 96*96 (9216 px^2)
+  #   large >= 96*96 (9216 px^2)
+  # Secondary (normalized image area ratio w * h):
+  #   tiny/small < 0.01 (1% of frame), medium < 0.05 (5% of frame), large >= 0.05
+  size_definitions:
+    pixel_area_small_max: 1024
+    pixel_area_medium_max: 9216
+    area_ratio_small_max: 0.01
+    area_ratio_medium_max: 0.05
+  # Generic stems whose numeric suffix does NOT prove shared video provenance
+  ambiguous_generic_prefixes:
+    - "frame"
+    - "img"
+    - "image"
+    - "pic"
+    - "photo"
+    - "capture"
+    - "snapshot"
+    - "sample"
+    - "vid"
+    - "video"
+    - "screenshot"
+
+split:
+  seed: 42
+  train_ratio: 0.80
+  test_ratio: 0.20
+  preserve_val_if_clean: true
+  # "copy" or "hardlink" (never moves or deletes raw files)
+  materialization_mode: "copy"
+  # Safety gates: refuse to silently proceed when issues are unresolved
+  allow_ambiguous_groups: false
+  allow_train_val_leakage: false
+  resolve_val_leakage_strategy: "report_only"
+  freeze_test_set: true

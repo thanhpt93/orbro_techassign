@@ -1,0 +1,313 @@
+{
+  "config_hash": "5fb8e0955117acab0e817c961e3f487b6d69cba28adf8647e0dd1409566596e4",
+  "sections": {
+    "project": {
+      "project": {
+        "name": "ORBRO-Fire-Smoke-Detection-A1",
+        "assessment": "ORBRO Vina AI Engineer Technical Assessment",
+        "task_id": "A1",
+        "task_title": "Improve the performance of fire and smoke detection in video",
+        "version": "0.1.0",
+        "seed": 42
+      },
+      "classes": {
+        "canonical_mapping": {
+          "0": "fire",
+          "1": "smoke"
+        },
+        "verified": true,
+        "verification_note": "Verified against local label_map.txt (0: Fire, 1: Smoke) on 2026-12-08."
+      },
+      "paths": {
+        "configs_dir": "configs",
+        "data_dir": "data",
+        "raw_data_dir": "data/raw",
+        "processed_data_dir": "data/processed",
+        "videos_dir": "data/videos",
+        "ground_truth_dir": "data/ground_truth",
+        "manifests_dir": "data/manifests",
+        "models_dir": "models",
+        "results_dir": "results",
+        "reports_dir": "reports",
+        "logs_dir": "logs"
+      },
+      "logging": {
+        "level": "INFO",
+        "log_file": "logs/pipeline.log"
+      }
+    },
+    "data": {
+      "dataset": {
+        "name": "fire_smoke",
+        "source_url": "https://drive.google.com/drive/folders/1ObnuboLtKU0I5c7zqMrXNqON2mX6wmQx",
+        "raw_root": "data/raw/fire&smoke",
+        "split_candidates": {
+          "train": [
+            {
+              "images": "Train/Train/images",
+              "labels": "Train/Train/labels"
+            },
+            {
+              "images": "Train/images",
+              "labels": "Train/labels"
+            },
+            {
+              "images": "train/images",
+              "labels": "train/labels"
+            }
+          ],
+          "val": [
+            {
+              "images": "Val/Val/images",
+              "labels": "Val/Val/labels"
+            },
+            {
+              "images": "Val/images",
+              "labels": "Val/labels"
+            },
+            {
+              "images": "val/images",
+              "labels": "val/labels"
+            }
+          ]
+        },
+        "image_extensions": [
+          ".jpg",
+          ".jpeg",
+          ".png",
+          ".bmp",
+          ".webp"
+        ],
+        "label_extension": ".txt",
+        "processed_root": "data/processed/fire_smoke",
+        "manifests_dir": "data/manifests",
+        "audit_output_dir": "results/dataset_analysis",
+        "read_only_raw": true
+      },
+      "audit": {
+        "near_duplicate_hamming_threshold": 3,
+        "perceptual_hash_size": 8,
+        "sample_visualization_count": 12,
+        "sample_visualization_seed": 42,
+        "size_definitions": {
+          "pixel_area_small_max": 1024,
+          "pixel_area_medium_max": 9216,
+          "area_ratio_small_max": 0.01,
+          "area_ratio_medium_max": 0.05
+        },
+        "ambiguous_generic_prefixes": [
+          "frame",
+          "img",
+          "image",
+          "pic",
+          "photo",
+          "capture",
+          "snapshot",
+          "sample",
+          "vid",
+          "video",
+          "screenshot"
+        ]
+      },
+      "split": {
+        "seed": 42,
+        "train_ratio": 0.8,
+        "test_ratio": 0.2,
+        "preserve_val_if_clean": true,
+        "materialization_mode": "copy",
+        "allow_ambiguous_groups": false,
+        "allow_train_val_leakage": false,
+        "resolve_val_leakage_strategy": "report_only",
+        "freeze_test_set": true
+      }
+    },
+    "models": {
+      "models": {
+        "storage": {
+          "pretrained_dir": "models/pretrained",
+          "finetuned_dir": "models/finetuned",
+          "exported_dir": "models/exported"
+        },
+        "allow_coco_fallback": false,
+        "verify_sha256": true,
+        "candidates": [
+          {
+            "id": "yolov8n_fire_smoke",
+            "experiment_id": "E01",
+            "architecture": "YOLOv8n",
+            "source_repo": "https://huggingface.co/rabahdev/fire-smoke-yolov8n",
+            "huggingface_repo_id": "rabahdev/fire-smoke-yolov8n",
+            "checkpoint_filename": "best.pt",
+            "revision": "13017fe8af477c25f5298d168e2dfede4b000753",
+            "expected_sha256": "b91633799ceb052c814b4f8b77a37efc9a40f002d528df97d74463585fa4f28f",
+            "license": "agpl-3.0",
+            "class_mapping_override": null
+          },
+          {
+            "id": "yolo11s_fire_smoke",
+            "experiment_id": "E02",
+            "architecture": "YOLO11s",
+            "source_repo": "https://huggingface.co/leeyunjai/yolo11-firedetect",
+            "huggingface_repo_id": "leeyunjai/yolo11-firedetect",
+            "checkpoint_filename": "firedetect-11s.pt",
+            "revision": "090608b499d19a6e732f9420cfe1d30b37c6ce38",
+            "expected_sha256": "3009bc8cdc81d879ca3e48ca8c37f6cb9bffa505a3ef474247a73a38fa81d0bf",
+            "license": "Not specified in model card",
+            "class_mapping_override": null
+          }
+        ]
+      }
+    },
+    "training": {
+      "training": {
+        "epochs": 30,
+        "imgsz": 640,
+        "batch": 8,
+        "patience": 10,
+        "optimizer": "auto",
+        "seed": 42,
+        "amp": true,
+        "save_period": 5,
+        "workers": 2,
+        "device": "auto",
+        "deterministic": true,
+        "smoke_test": {
+          "enabled": true,
+          "epochs": 2,
+          "max_batches": null
+        },
+        "oom_recovery": {
+          "enabled": true,
+          "fallback_batch_sizes": [
+            8,
+            4,
+            2,
+            1
+          ]
+        },
+        "resolution_experiments": {
+          "enabled": false,
+          "imgsz_candidates": [
+            640,
+            960
+          ]
+        },
+        "output_dir": "results/training",
+        "checkpoint_output_dir": "models/finetuned"
+      }
+    },
+    "evaluation": {
+      "evaluation": {
+        "imgsz": 640,
+        "batch_size": 1,
+        "conf_threshold": 0.25,
+        "eval_iou_threshold": 0.5,
+        "nms_iou_threshold": 0.7,
+        "map_iou_thresholds": [
+          0.5,
+          0.55,
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          0.95
+        ],
+        "seed": 42,
+        "device": "auto",
+        "save_raw_predictions": true
+      },
+      "threshold_tuning": {
+        "min_threshold": 0.1,
+        "max_threshold": 0.9,
+        "step": 0.05,
+        "tune_on_split": "val",
+        "modes": [
+          "global",
+          "per_class"
+        ],
+        "objective": "max_f1",
+        "min_precision_constraint": 0.8,
+        "min_recall_constraint": 0.8
+      },
+      "benchmark": {
+        "batch_size": 1,
+        "warmup_iterations": 50,
+        "repeats": 3,
+        "imgsz": 640,
+        "nvml_poll_interval_sec": 0.1,
+        "exclude_visualization_from_model_timing": true,
+        "output_dir": "results/benchmark"
+      },
+      "failure_analysis": {
+        "max_exported_fp": 50,
+        "max_exported_fn": 50,
+        "output_dir": "results/failure_cases",
+        "taxonomy": [
+          "small_fire_region",
+          "small_or_distant_smoke",
+          "low_contrast",
+          "poor_illumination",
+          "motion_blur",
+          "occlusion",
+          "reflections",
+          "sunlight",
+          "artificial_lighting",
+          "steam",
+          "fog",
+          "dust",
+          "incorrect_class_prediction",
+          "incorrect_bbox_localization",
+          "missing_or_ambiguous_annotation"
+        ]
+      }
+    },
+    "temporal": {
+      "temporal": {
+        "reset_between_videos": true,
+        "sampling_fps": null,
+        "activation_threshold": 0.35,
+        "deactivation_threshold": 0.2,
+        "cooldown_seconds": 5.0,
+        "methods": [
+          {
+            "name": "single_frame",
+            "type": "single_frame"
+          },
+          {
+            "name": "consecutive_3",
+            "type": "consecutive",
+            "min_consecutive_frames": 3
+          },
+          {
+            "name": "k_of_n_2_of_3",
+            "type": "k_of_n",
+            "k": 2,
+            "n": 3
+          },
+          {
+            "name": "k_of_n_3_of_5",
+            "type": "k_of_n",
+            "k": 3,
+            "n": 5
+          },
+          {
+            "name": "k_of_n_5_of_10",
+            "type": "k_of_n",
+            "k": 5,
+            "n": 10
+          }
+        ]
+      },
+      "event_evaluation": {
+        "matching_criterion": "overlap_or_iou",
+        "min_overlap_seconds": 0.1,
+        "min_temporal_iou": 0.0,
+        "ground_truth_template": "data/ground_truth/video_events_template.csv",
+        "output_dir": "results/demo_videos"
+      }
+    }
+  }
+}

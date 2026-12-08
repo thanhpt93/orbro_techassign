@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv_gpu/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Datasets and heavy binary artifacts (never commit raw/processed datasets or weights)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/videos/*
+!data/videos/.gitkeep
+models/pretrained/*
+!models/pretrained/.gitkeep
+models/finetuned/*
+!models/finetuned/.gitkeep
+models/exported/*
+!models/exported/.gitkeep
+
+# Logs and large rendered videos
+logs/*
+!logs/.gitkeep
+results/demo_videos/*
+!results/demo_videos/.gitkeep

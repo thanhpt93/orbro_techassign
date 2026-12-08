@@ -1,0 +1,90 @@
+{
+  "timestamp_utc": "2026-12-08T06:46:44.883265+00:00",
+  "experiment_id": "E02",
+  "model_id": "yolo11s_fire_smoke",
+  "architecture": "YOLO11s",
+  "split": "val",
+  "conf_threshold": 0.25,
+  "eval_iou_threshold": 0.5,
+  "total_images": 681,
+  "total_gt_boxes": 724,
+  "total_fp": 524,
+  "total_fn": 291,
+  "exported_fp_images": 50,
+  "exported_fn_images": 50,
+  "fp_by_class": {
+    "smoke": 339,
+    "fire": 185
+  },
+  "fn_by_class": {
+    "smoke": 179,
+    "fire": 112
+  },
+  "fp_by_tag": {
+    "incorrect_bbox_localization": 255,
+    "background_clutter": 135,
+    "low_contrast": 46,
+    "artificial_lighting": 64,
+    "small_fire_region": 21,
+    "incorrect_class_prediction": 1,
+    "small_or_distant_smoke": 2
+  },
+  "fn_by_tag": {
+    "missed_detection_other": 70,
+    "incorrect_bbox_localization": 144,
+    "poor_illumination": 2,
+    "low_contrast": 7,
+    "small_fire_region": 4,
+    "small_or_distant_smoke": 3,
+    "incorrect_class_prediction": 1,
+    "below_conf_threshold_near_miss": 60
+  },
+  "fp_confidence_bins": {
+    "0.25_to_0.40": 252,
+    "0.40_to_0.60": 162,
+    "0.60_to_0.80": 101,
+    "0.80_to_1.00": 9
+  },
+  "errors_by_site": {
+    "ENB": {
+      "images": 114,
+      "fp": 64,
+      "fn": 40
+    },
+    "ERBF": {
+      "images": 72,
+      "fp": 71,
+      "fn": 32
+    },
+    "FWW": {
+      "images": 149,
+      "fp": 131,
+      "fn": 76
+    },
+    "GAH": {
+      "images": 121,
+      "fp": 106,
+      "fn": 58
+    },
+    "MS": {
+      "images": 39,
+      "fp": 69,
+      "fn": 31
+    },
+    "OLMF": {
+      "images": 45,
+      "fp": 8,
+      "fn": 17
+    },
+    "RE": {
+      "images": 63,
+      "fp": 31,
+      "fn": 15
+    },
+    "VTSP": {
+      "images": 78,
+      "fp": 44,
+      "fn": 22
+    }
+  }
+}
