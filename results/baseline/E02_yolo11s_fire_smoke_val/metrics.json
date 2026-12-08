@@ -1,8 +1,8 @@
 {
   "experiment_id": "E02",
-  "timestamp_utc": "2026-12-08T06:21:49.586940+00:00",
+  "timestamp_utc": "2026-12-08T14:22:48.186254+00:00",
   "split": "val",
-  "dataset_manifest_hash": "95bf31288cd04f0f1de9576f18c15a346bc83aa7b72ca13db93340c4a8279ecc",
+  "dataset_manifest_hash": "28923d8a9ad65f2a553c740e8b6621c77f52b458e0074183551dbf5f7d5922d9",
   "config_hash": "5fb8e0955117acab0e817c961e3f487b6d69cba28adf8647e0dd1409566596e4",
   "model": {
     "id": "yolo11s_fire_smoke",
@@ -26,8 +26,8 @@
     "license": "Not specified in model card"
   },
   "inference": {
-    "timestamp_utc": "2026-12-08T06:21:41.994806+00:00",
-    "checkpoint_path": "C:\\Project\\orbro_techassign\\models\\pretrained\\yolo11s_fire_smoke\\firedetect-11s.pt",
+    "timestamp_utc": "2026-12-08T14:22:40.041606+00:00",
+    "checkpoint_path": "C:\\project\\orbro_techassign\\models\\pretrained\\yolo11s_fire_smoke\\firedetect-11s.pt",
     "device": "cuda:0",
     "imgsz": 640,
     "batch_size": 1,
@@ -36,10 +36,10 @@
     "max_det": 300,
     "seed": 42,
     "num_images": 681,
-    "num_raw_predictions": 35792,
+    "num_raw_predictions": 35803,
     "unmapped_predictions_skipped": 0,
-    "elapsed_seconds": 42.3425,
-    "throughput_fps_wallclock": 16.08
+    "elapsed_seconds": 42.4971,
+    "throughput_fps_wallclock": 16.02
   },
   "metrics": {
     "protocol": {
@@ -63,74 +63,74 @@
     "counts": {
       "total_images": 681,
       "total_ground_truths": 724,
-      "total_raw_predictions": 35792,
-      "total_predictions_at_conf": 957
+      "total_raw_predictions": 35803,
+      "total_predictions_at_conf": 958
     },
     "micro": {
       "tp": 433,
-      "fp": 524,
+      "fp": 525,
       "fn": 291,
-      "precision": 0.452456,
+      "precision": 0.451983,
       "recall": 0.598066,
-      "f1": 0.51517
+      "f1": 0.514863
     },
     "macro": {
-      "precision": 0.423965,
+      "precision": 0.423597,
       "recall": 0.561942,
-      "f1": 0.483285,
-      "mAP50": 0.447499,
-      "mAP50_95": 0.225388
+      "f1": 0.483048,
+      "mAP50": 0.447581,
+      "mAP50_95": 0.22534
     },
     "per_class": {
       "fire": {
         "class_id": 0,
         "gt_count": 213,
         "pred_count_at_conf": 286,
-        "raw_pred_count": 11334,
+        "raw_pred_count": 11335,
         "tp": 101,
         "fp": 185,
         "fn": 112,
         "precision": 0.353147,
         "recall": 0.474178,
         "f1": 0.40481,
-        "ap50": 0.351048,
-        "ap50_95": 0.184829,
+        "ap50": 0.351149,
+        "ap50_95": 0.184759,
         "ap_by_iou": {
-          "0.50": 0.351048,
-          "0.55": 0.328604,
-          "0.60": 0.28383,
-          "0.65": 0.263557,
-          "0.70": 0.212993,
-          "0.75": 0.157496,
-          "0.80": 0.129465,
-          "0.85": 0.095624,
-          "0.90": 0.023931,
+          "0.50": 0.351149,
+          "0.55": 0.328684,
+          "0.60": 0.283792,
+          "0.65": 0.263501,
+          "0.70": 0.212894,
+          "0.75": 0.157172,
+          "0.80": 0.129323,
+          "0.85": 0.095475,
+          "0.90": 0.023855,
           "0.95": 0.00174
         }
       },
       "smoke": {
         "class_id": 1,
         "gt_count": 511,
-        "pred_count_at_conf": 671,
-        "raw_pred_count": 24458,
+        "pred_count_at_conf": 672,
+        "raw_pred_count": 24468,
         "tp": 332,
-        "fp": 339,
+        "fp": 340,
         "fn": 179,
-        "precision": 0.494784,
+        "precision": 0.494048,
         "recall": 0.649706,
-        "f1": 0.56176,
-        "ap50": 0.54395,
-        "ap50_95": 0.265948,
+        "f1": 0.561285,
+        "ap50": 0.544014,
+        "ap50_95": 0.265921,
         "ap_by_iou": {
-          "0.50": 0.54395,
-          "0.55": 0.507821,
-          "0.60": 0.436446,
-          "0.65": 0.360294,
-          "0.70": 0.275668,
-          "0.75": 0.216866,
-          "0.80": 0.150208,
-          "0.85": 0.094964,
-          "0.90": 0.0555,
+          "0.50": 0.544014,
+          "0.55": 0.507863,
+          "0.60": 0.436428,
+          "0.65": 0.360199,
+          "0.70": 0.275679,
+          "0.75": 0.21685,
+          "0.80": 0.15019,
+          "0.85": 0.094732,
+          "0.90": 0.055494,
           "0.95": 0.017762
         }
       }
@@ -156,7 +156,7 @@
         ],
         [
           185,
-          338,
+          339,
           0
         ]
       ]
@@ -181,17 +181,17 @@
           "precision": 0.163265,
           "recall": 0.258065,
           "f1": 0.2,
-          "mAP50": 0.046641
+          "mAP50": 0.046523
         },
         "large": {
           "gt_count": 693,
           "tp": 415,
-          "fp": 493,
+          "fp": 494,
           "fn": 278,
-          "precision": 0.457048,
+          "precision": 0.456546,
           "recall": 0.598846,
-          "f1": 0.518426,
-          "mAP50": 0.443949
+          "f1": 0.518102,
+          "mAP50": 0.443982
         }
       },
       "area_ratio": {
@@ -208,12 +208,12 @@
         "medium": {
           "gt_count": 89,
           "tp": 35,
-          "fp": 155,
+          "fp": 156,
           "fn": 54,
-          "precision": 0.184211,
+          "precision": 0.183246,
           "recall": 0.393258,
-          "f1": 0.250896,
-          "mAP50": 0.197628
+          "f1": 0.25,
+          "mAP50": 0.197087
         },
         "large": {
           "gt_count": 572,
@@ -223,7 +223,7 @@
           "precision": 0.529771,
           "recall": 0.606643,
           "f1": 0.565607,
-          "mAP50": 0.502244
+          "mAP50": 0.502268
         }
       }
     }

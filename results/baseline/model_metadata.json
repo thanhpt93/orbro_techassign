@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-08T06:19:54.420373+00:00",
+  "timestamp_utc": "2026-12-08T13:45:15.042334+00:00",
   "canonical_classes": {
     "0": "fire",
     "1": "smoke"
@@ -12,7 +12,7 @@
       "source_repo": "https://huggingface.co/rabahdev/fire-smoke-yolov8n",
       "huggingface_repo_id": "rabahdev/fire-smoke-yolov8n",
       "access_date": "2026-12-08",
-      "captured_utc": "2026-12-08T06:19:54.420373+00:00",
+      "captured_utc": "2026-12-08T13:45:15.042334+00:00",
       "status": "verified",
       "blocker": null,
       "revision": "13017fe8af477c25f5298d168e2dfede4b000753",
@@ -47,7 +47,7 @@
       "source_repo": "https://huggingface.co/leeyunjai/yolo11-firedetect",
       "huggingface_repo_id": "leeyunjai/yolo11-firedetect",
       "access_date": "2026-12-08",
-      "captured_utc": "2026-12-08T06:19:54.420373+00:00",
+      "captured_utc": "2026-12-08T13:45:15.042334+00:00",
       "status": "verified",
       "blocker": null,
       "revision": "090608b499d19a6e732f9420cfe1d30b37c6ce38",

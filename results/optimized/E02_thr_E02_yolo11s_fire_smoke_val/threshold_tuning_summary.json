@@ -1,0 +1,171 @@
+{
+  "timestamp_utc": "2026-12-08T16:10:53.084821+00:00",
+  "experiment_id": "E02_thr",
+  "source_experiment_id": "E02",
+  "source_experiment_dir": "C:\\project\\orbro_techassign\\results\\baseline\\E02_yolo11s_fire_smoke_val",
+  "model_id": "yolo11s_fire_smoke",
+  "architecture": "YOLO11s",
+  "split": "val",
+  "config_hash": "8f19dd11f18498110b210dcb7f2648994f8eadf65470e51a8b7acd3677d42a50",
+  "total_images": 681,
+  "total_gt_boxes": 724,
+  "eval_iou_threshold": 0.5,
+  "objective": "max_f1",
+  "min_precision_constraint": 0.8,
+  "min_recall_constraint": 0.8,
+  "sweep_range": {
+    "min": 0.1,
+    "max": 0.9,
+    "step": 0.05,
+    "count": 17
+  },
+  "mAP50": 0.447581,
+  "mAP50_95": 0.22534,
+  "default_operating_point": {
+    "threshold": 0.25,
+    "thresholds_by_class": {
+      "fire": 0.25,
+      "smoke": 0.25
+    },
+    "tp": 433,
+    "fp": 525,
+    "fn": 291,
+    "precision": 0.451983,
+    "recall": 0.598066,
+    "f1": 0.514863,
+    "fire_p": 0.353147,
+    "fire_r": 0.474178,
+    "fire_f1": 0.40481,
+    "smoke_p": 0.494048,
+    "smoke_r": 0.649706,
+    "smoke_f1": 0.561285
+  },
+  "best_global": {
+    "threshold": 0.3,
+    "thresholds_by_class": {
+      "fire": 0.3,
+      "smoke": 0.3
+    },
+    "tp": 402,
+    "fp": 408,
+    "fn": 322,
+    "precision": 0.496296,
+    "recall": 0.555249,
+    "f1": 0.52412,
+    "fire_p": 0.39823,
+    "fire_r": 0.422535,
+    "fire_f1": 0.410023,
+    "smoke_p": 0.534247,
+    "smoke_r": 0.610568,
+    "smoke_f1": 0.569863
+  },
+  "best_per_class": {
+    "thresholds_by_class": {
+      "fire": 0.3,
+      "smoke": 0.3
+    },
+    "tp": 402,
+    "fp": 408,
+    "fn": 322,
+    "precision": 0.496296,
+    "recall": 0.555249,
+    "f1": 0.52412,
+    "fire_threshold": 0.3,
+    "fire_tp": 90,
+    "fire_fp": 136,
+    "fire_fn": 123,
+    "fire_f1": 0.410023,
+    "smoke_threshold": 0.3,
+    "smoke_tp": 312,
+    "smoke_fp": 272,
+    "smoke_fn": 199,
+    "smoke_f1": 0.569863
+  },
+  "best_single_class": {
+    "fire": {
+      "threshold": 0.3,
+      "gt_count": 213,
+      "tp": 90,
+      "fp": 136,
+      "fn": 123,
+      "precision": 0.39823,
+      "recall": 0.422535,
+      "f1": 0.410023
+    },
+    "smoke": {
+      "threshold": 0.3,
+      "gt_count": 511,
+      "tp": 312,
+      "fp": 272,
+      "fn": 199,
+      "precision": 0.534247,
+      "recall": 0.610568,
+      "f1": 0.569863
+    }
+  },
+  "selected_operating_point": {
+    "mode": "global",
+    "threshold": 0.3,
+    "thresholds_by_class": {
+      "fire": 0.3,
+      "smoke": 0.3
+    },
+    "tp": 402,
+    "fp": 408,
+    "fn": 322,
+    "precision": 0.496296,
+    "recall": 0.555249,
+    "f1": 0.52412,
+    "fire_p": 0.39823,
+    "fire_r": 0.422535,
+    "fire_f1": 0.410023,
+    "smoke_p": 0.534247,
+    "smoke_r": 0.610568,
+    "smoke_f1": 0.569863
+  },
+  "constrained": {
+    "global_max_recall_at_min_precision": {
+      "threshold": 0.75,
+      "thresholds_by_class": {
+        "fire": 0.75,
+        "smoke": 0.75
+      },
+      "tp": 127,
+      "fp": 23,
+      "fn": 597,
+      "precision": 0.846667,
+      "recall": 0.175414,
+      "f1": 0.290618,
+      "fire_p": 0.8,
+      "fire_r": 0.112676,
+      "fire_f1": 0.197531,
+      "smoke_p": 0.858333,
+      "smoke_r": 0.201566,
+      "smoke_f1": 0.326466
+    },
+    "global_min_false_alarms_at_min_recall": null,
+    "per_class_max_recall_at_min_precision": {
+      "thresholds_by_class": {
+        "fire": 0.75,
+        "smoke": 0.7
+      },
+      "tp": 153,
+      "fp": 37,
+      "fn": 571,
+      "precision": 0.805263,
+      "recall": 0.211326,
+      "f1": 0.334792,
+      "fire_threshold": 0.75,
+      "fire_tp": 24,
+      "fire_fp": 6,
+      "fire_fn": 189,
+      "fire_f1": 0.197531,
+      "smoke_threshold": 0.7,
+      "smoke_tp": 129,
+      "smoke_fp": 31,
+      "smoke_fn": 382,
+      "smoke_f1": 0.384501
+    },
+    "per_class_min_false_alarms_at_min_recall": null
+  }
+}

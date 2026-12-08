@@ -38,6 +38,25 @@ models/finetuned/*
 models/exported/*
 !models/exported/.gitkeep
 
+# Model weights anywhere in repo (including Ultralytics run checkpoints & root AMP check weights)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.ckpt
+results/training/**/weights/
+
+# Heavy / machine-specific training & evaluation artifacts
+results/training/**/train_batch*.jpg
+results/training/**/val_batch*.jpg
+results/training/**/labels.jpg
+results/training/**/dataset_resolved.yaml
+results/**/raw_predictions.json
+results/**/raw_predictions.csv
+results/failure_cases/*/fp_images/
+results/failure_cases/*/fn_images/
+
 # Logs and large rendered videos
 logs/*
 !logs/.gitkeep

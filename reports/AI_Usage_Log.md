@@ -85,7 +85,39 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 
 ---
 
-## Interaction 6 — *(Pending Real Interaction)*
+## Interaction 6 — RTX 3060 (12 GB) Environment Setup & Phases 03–07 Re-Verification
+
+- **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
+- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
+- **Model Version:** *(If available)*
+- **Date:** 2026-12-08
+- **Purpose:** Set up and verify the Python + CUDA GPU environment on the upgraded `NVIDIA GeForce RTX 3060 (12 GB)` workstation (`i5-10400F`, Windows 11), assemble the downloaded 3-part `fire&smoke` archive non-destructively into `data/raw/fire&smoke`, re-execute Phases 03, 04, 05, 06, and 07 on the target hardware, and update `reports/A1_Report.md` with verified measurements.
+- **Prompt Summary:** Understand the project, configure an appropriate environment, review what Phase 06 and Phase 07 require, handle the 3 downloaded Google Drive dataset folders under `data/raw/`, re-run Phases 03–07 on the RTX 3060 workstation, and update the technical report.
+- **AI Response Summary:** Configured PyCharm `.venv` (`Python 3.14.5`) with all pinned `requirements.txt` packages (`torch==2.14.1+cu126`, `torchvision==0.29.1+cu126`, `ultralytics==8.4.117`, `opencv-python==5.0.0`, `nvidia-ml-py==13.615.71`, editable package `orbro-fire-smoke-detection-a1`) and verified CUDA execution on `RTX 3060 (12 GB)`. Downloaded and SHA-256 verified both 2-class pretrained models (`yolov8n_fire_smoke`, `yolo11s_fire_smoke`). Merged the 3 downloaded Google Drive archive folders under `data/raw/` into `data/raw/fire&smoke` via NTFS hardlinks (`23,986` links, `0` collisions, original folders untouched), materialized `data/processed/fire_smoke` (`9,028` train / `681` val / `2,270` test, `verified=True`, `0` leakage), re-ran Phase 05 baseline validation (`E02` `YOLO11s`: `TP=433, FP=525, FN=291, P=0.4520, R=0.5981, F1=0.5149, mAP50=0.4476, mAP50-95=0.2253`), Phase 06 hardware benchmark (`E02` `cuda:0`: `57.70 FPS` model-only, `38.95 FPS` E2E, `36.68%` mean GPU util, `130 MB` PyTorch reserved VRAM / `12 GB`, `59.5 W`; `cpu`: `9.65 FPS`, `5.98×` GPU speedup), and Phase 07 failure analysis (`FP=525`, `FN=291`, `50` FP / `50` FN overlays exported). Updated `reports/A1_Report.md` and ran the complete `pytest -v` test suite (`28 passed`).
+- **Accepted / Rejected Suggestions:** Accepted non-destructive hardlink merge of the 3 Google Drive archive folders, full re-verification of Phases 03–07 on `RTX 3060 (12 GB)`, and full report update.
+- **Manual Verification Performed:** Verified `pip check` (`No broken requirements found`), CUDA tensor smoke test, `scripts/check_environment.py`, `scripts/download_models.py`, `scripts/prepare_dataset.py --apply-split`, `scripts/run_baseline.py --split val`, `scripts/run_benchmark.py`, `scripts/run_failure_analysis.py --split val`, and `pytest -v` (`28 passed in 19.95s`).
+- **Corrections Made:** Updated `reports/A1_Report.md` Sections 2.2, 3.2, 3.3, 5, 6.1, 6.2, 7, 8, 10, and Appendix A from the pre-upgrade `GTX 1650` checkpoint to the newly verified `RTX 3060 (12 GB)` measurements.
+- **Evidence / Test Results:** `results/environment/{environment.json,environment.md}`, `data/manifests/split_summary.json`, `results/baseline/{model_metadata.json,model_comparison.csv,model_selection.md,baseline_summary.json}`, `results/benchmark/{benchmark_results.json,benchmark_summary.csv,benchmark_report.md,latency_comparison.png}`, `results/failure_cases/E02_yolo11s_fire_smoke_val/*`, `reports/A1_Report.md`, `pytest -v` (`28 passed in 19.95s`).
+
+---
+
+## Interaction 7 — Phase 08 Domain Fine-Tuning (`E03`), Validation Threshold Calibration (`E04`) & Before/After Report
+
+- **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
+- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
+- **Model Version:** *(If available)*
+- **Date:** 2026-12-08
+- **Purpose:** Implement and execute Phase 08 Method 1 (`E03` domain fine-tuning of `YOLO11s` with `imgsz=640, epochs=30, batch=16` on `RTX 3060 12 GB`) and Method 2 (`E04` Validation-only global & per-class confidence threshold calibration, plus `E02_thr` threshold-only ablation), run post-training failure analysis (`E03`), verify the full `pytest` suite, and update Sections 8, 9, 10, and Appendix A of `reports/A1_Report.md`.
+- **Prompt Summary:** Explain what Phase 08 involves, then directly implement and execute Phase 08 with `imgsz=640, epochs=30, batch=16`.
+- **AI Response Summary:** Updated `configs/training.yaml` (`batch=16`, `epochs=30`, `imgsz=640`, OOM fallback `[16, 8, 4, 2, 1]`), implemented `src/fire_smoke/train.py` (with absolute-path `dataset_resolved.yaml`, OOM batch fallback, `--resume` recovery, `HardwareMonitor` telemetry, training-curve plotting, and automatic Phase 05 clean Validation evaluation), `scripts/run_training.py`, `src/fire_smoke/threshold_tuning.py`, `scripts/run_optimization.py`, and 4 unit tests in `tests/test_training_and_tuning.py`. Completed all 30/30 epochs of `E03` (resumed cleanly after Epoch 3 via detached `Win32_Process` to avoid the 600s shell timeout; total `4,481.2s` / `74.69 min`, peak PyTorch VRAM `3,828.5 MB` alloc / `4,360.0 MB` reserved, max GPU temp `69.0°C`, `0` OOM). Clean Validation improved dramatically (`E02 -> E03 @0.25`): `TP: 433 -> 618`, `FP: 525 -> 136 (-74.1%)`, `FN: 291 -> 106 (-63.6%)`, `P: 0.4520 -> 0.8196`, `R: 0.5981 -> 0.8536`, `F1: 0.5149 -> 0.8363`, `mAP50: 0.4476 -> 0.8366`, `mAP50-95: 0.2253 -> 0.5752 (2.55×)`, `0` cross-class confusion. Executed `E04` Validation-only threshold calibration (`E04` per-class `{fire: 0.40, smoke: 0.35}` reached `TP=603, FP=95 (-81.9% vs E02), FN=121, P=0.8639, R=0.8329, F1=0.8481`), plus `E02_thr` ablation (`F1=0.5241`) confirming domain fine-tuning drives the primary gain. Re-ran Phase 07 failure analysis on `E03` (`artificial_lighting` FP `64->2`, `low_contrast` FP `46->2`, `background_clutter` FP `136->23`, `incorrect_bbox_localization` FP `255->107` & FN `144->53`, `ENB` site `64 FP/40 FN -> 8 FP/1 FN`). Updated `reports/A1_Report.md` and confirmed frozen Test (`2,270` images) remains untouched.
+- **Accepted / Rejected Suggestions:** Accepted `imgsz=640, epochs=30, batch=16` configuration, `--resume` checkpoint recovery via detached `Win32_Process`, `E04` per-class `{fire: 0.40, smoke: 0.35}` operating point, and `E03` post-training failure analysis.
+- **Manual Verification Performed:** Visually inspected `training_curves.png`, `threshold_curves.png`, and `E03` `failure_breakdown.png`; verified exact SHA-256 of `E03_yolo11s_fire_smoke_finetuned_640_best.pt`, verified metric parity across `training_summary.json`, `threshold_tuning_summary.json`, and `failure_summary.json`; ran full `pytest -v` suite (`32 passed in 23.29s`).
+- **Corrections Made:** Fixed checkpoint inspection import in `src/fire_smoke/train.py` (`inspect_loaded_yolo_checkpoint`), added `--resume` support for uninterrupted 30-epoch training, and updated `reports/A1_Report.md` Sections 8, 9, 10, and Appendix A.
+- **Evidence / Test Results:** `models/finetuned/E03_yolo11s_fire_smoke_finetuned_640_best.pt`, `results/training/E03_yolo11s_fire_smoke_640/*`, `results/optimized/E04_E03_yolo11s_fire_smoke_finetuned_640_val/*`, `results/optimized/E02_thr_E02_yolo11s_fire_smoke_val/*`, `results/failure_cases/E03_yolo11s_fire_smoke_finetuned_640_val/*`, `reports/A1_Report.md`, `pytest -v` (`32 passed in 23.29s`).
+
+---
+
+## Interaction 8 — *(Pending Real Interaction)*
 
 - **Tool Name:**
 - **Actual Model Name:**

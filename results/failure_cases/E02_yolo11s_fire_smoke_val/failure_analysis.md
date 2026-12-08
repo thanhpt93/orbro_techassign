@@ -1,15 +1,15 @@
 # Phase 07 — Failure Case Analysis (`E02` YOLO11s, Clean `val`)
 
-- **Generated (UTC):** `2026-12-08T06:46:44.883265+00:00`
+- **Generated (UTC):** `2026-12-08T14:28:37.127929+00:00`
 - **Evaluated Set:** `681` images, `724` GT boxes (`conf >= 0.25`, `eval_iou = 0.5`).
-- **Exact Failure Totals:** **`FP = 524`** (`50` distinct images exported), **`FN = 291`** (`50` distinct images exported).
+- **Exact Failure Totals:** **`FP = 525`** (`50` distinct images exported), **`FN = 291`** (`50` distinct images exported).
 
 ## 1. False Positive Breakdown by Cause
 
 | Failure Tag | Count | Share (%) |
 |---|---:|---:|
-| `incorrect_bbox_localization` | 255 | 48.7% |
-| `background_clutter` | 135 | 25.8% |
+| `incorrect_bbox_localization` | 255 | 48.6% |
+| `background_clutter` | 136 | 25.9% |
 | `artificial_lighting` | 64 | 12.2% |
 | `low_contrast` | 46 | 8.8% |
 | `small_fire_region` | 21 | 4.0% |
@@ -20,9 +20,9 @@
 
 | Confidence Range | FP Count | Share (%) |
 |---|---:|---:|
-| `0.25_to_0.40` | 252 | 48.1% |
-| `0.40_to_0.60` | 162 | 30.9% |
-| `0.60_to_0.80` | 101 | 19.3% |
+| `0.25_to_0.40` | 252 | 48.0% |
+| `0.40_to_0.60` | 163 | 31.0% |
+| `0.60_to_0.80` | 101 | 19.2% |
 | `0.80_to_1.00` | 9 | 1.7% |
 
 ## 2. False Negative Breakdown by Cause
@@ -42,7 +42,7 @@
 
 | Site | Val Images | FP | FN | FP / Image | FN / Image |
 |---|---:|---:|---:|---:|---:|
-| `FWW` | 149 | 131 | 76 | 0.88 | 0.51 |
+| `FWW` | 149 | 132 | 76 | 0.89 | 0.51 |
 | `GAH` | 121 | 106 | 58 | 0.88 | 0.48 |
 | `ENB` | 114 | 64 | 40 | 0.56 | 0.35 |
 | `ERBF` | 72 | 71 | 32 | 0.99 | 0.44 |

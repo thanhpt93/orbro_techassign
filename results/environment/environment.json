@@ -1,25 +1,25 @@
 {
-  "timestamp_utc": "2026-12-08T04:41:14.596706+00:00",
+  "timestamp_utc": "2026-12-08T13:37:35.396622+00:00",
   "os": {
     "system": "Windows",
     "release": "11",
-    "version": "10.0.26300",
-    "platform": "Windows-11-10.0.26300-SP0",
+    "version": "10.0.26100",
+    "platform": "Windows-11-10.0.26100-SP0",
     "machine": "AMD64"
   },
   "cpu": {
-    "model": "12th Gen Intel(R) Core(TM) i5-12400F",
+    "model": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
     "physical_cores": 6,
     "logical_cores": 12
   },
   "memory": {
-    "total_ram_bytes": 25600196608,
-    "total_ram_gb": 23.84
+    "total_ram_bytes": 17100914688,
+    "total_ram_gb": 15.93
   },
   "python": {
-    "version": "3.13.18",
+    "version": "3.14.5",
     "implementation": "CPython",
-    "executable": "C:\\Project\\orbro_techassign\\.venv_gpu\\Scripts\\python.exe"
+    "executable": "C:\\project\\orbro_techassign\\.venv\\Scripts\\python.exe"
   },
   "packages": {
     "torch": "2.14.1+cu126",
@@ -45,7 +45,7 @@
     "cudnn_enabled": true,
     "device_count": 1,
     "device_names": [
-      "NVIDIA GeForce GTX 1650"
+      "NVIDIA GeForce RTX 3060"
     ],
     "import_error": null
   },
@@ -59,17 +59,17 @@
     "devices": [
       {
         "index": 0,
-        "name": "NVIDIA GeForce GTX 1650",
-        "vram_total_bytes": 4294967296,
-        "vram_total_mb": 4096.0,
-        "vram_total_gb": 4.0,
-        "uuid": "GPU-6756ed78-98ae-dbbb-9659-1240cb4d05de"
+        "name": "NVIDIA GeForce RTX 3060",
+        "vram_total_bytes": 12884901888,
+        "vram_total_mb": 12288.0,
+        "vram_total_gb": 12.0,
+        "uuid": "GPU-906b0e4a-960a-c081-29c9-550ff80d5619"
       }
     ]
   },
   "summary": {
-    "gpu_model": "NVIDIA GeForce GTX 1650",
-    "gpu_vram_gb": 4.0,
+    "gpu_model": "NVIDIA GeForce RTX 3060",
+    "gpu_vram_gb": 12.0,
     "nvidia_driver_version": "610.88",
     "cuda_driver_version": "13.3",
     "cuda_runtime_version": "12.6",

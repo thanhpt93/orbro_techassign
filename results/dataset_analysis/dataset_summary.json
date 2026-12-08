@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-12-08T03:16:46.126159+00:00",
-  "raw_dataset_root": "C:\\Users\\admin\\Documents",
+  "timestamp_utc": "2026-12-08T14:19:48.679275+00:00",
+  "raw_dataset_root": "C:\\project\\orbro_techassign\\data\\raw\\fire&smoke",
   "canonical_classes": {
     "0": "fire",
     "1": "smoke"
@@ -31,8 +31,8 @@
   },
   "splits": {
     "train": {
-      "images_dir": "Train/Train/images",
-      "labels_dir": "Train/Train/labels",
+      "images_dir": "Train/images",
+      "labels_dir": "Train/labels",
       "total_images": 10784,
       "total_annotation_files": 10756,
       "matched_pairs": 10756,
@@ -46,8 +46,8 @@
       "valid_labeled_images": 10756
     },
     "val": {
-      "images_dir": "Val/Val/images",
-      "labels_dir": "Val/Val/labels",
+      "images_dir": "Val/images",
+      "labels_dir": "Val/labels",
       "total_images": 1223,
       "total_annotation_files": 1223,
       "matched_pairs": 1223,

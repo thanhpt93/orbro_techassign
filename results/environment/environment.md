@@ -1,18 +1,18 @@
 # Environment Validation Report
 
-- **Captured (UTC):** `2026-12-08T04:41:14.596706+00:00`
+- **Captured (UTC):** `2026-12-08T13:37:35.396622+00:00`
 
 ## Hardware Summary
 
 | Component | Value |
 |---|---|
-| Operating System | `Windows-11-10.0.26300-SP0` |
-| CPU Model | 12th Gen Intel(R) Core(TM) i5-12400F |
+| Operating System | `Windows-11-10.0.26100-SP0` |
+| CPU Model | Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz |
 | CPU Physical Cores | 6 |
 | CPU Logical Cores | 12 |
-| Total System RAM | 23.84 GB |
-| GPU Model | NVIDIA GeForce GTX 1650 |
-| GPU VRAM | 4.0 GB |
+| Total System RAM | 15.93 GB |
+| GPU Model | NVIDIA GeForce RTX 3060 |
+| GPU VRAM | 12.0 GB |
 | NVIDIA Driver Version | 610.88 |
 | CUDA Driver Version (NVML) | 13.3 |
 | GPU Monitoring Backend | `pynvml` |
@@ -21,13 +21,13 @@
 
 | Index | Name | Total VRAM (MiB) | Total VRAM (GB) |
 |---:|---|---:|---:|
-| 0 | NVIDIA GeForce GTX 1650 | 4096.0 | 4.0 |
+| 0 | NVIDIA GeForce RTX 3060 | 12288.0 | 12.0 |
 
 ## Software & Deep Learning Stack
 
 | Component | Version / Status |
 |---|---|
-| Python | `3.13.18` (CPython) |
+| Python | `3.14.5` (CPython) |
 | PyTorch | 2.14.1+cu126 |
 | TorchVision | 0.29.1+cu126 |
 | CUDA Available (PyTorch) | Yes |

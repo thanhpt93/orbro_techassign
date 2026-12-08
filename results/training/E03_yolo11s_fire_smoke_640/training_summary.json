@@ -1,0 +1,308 @@
+{
+  "timestamp_utc": "2026-12-08T16:06:30.509721+00:00",
+  "experiment_id": "E03",
+  "smoke_test": false,
+  "resumed": true,
+  "config_hash": "8f19dd11f18498110b210dcb7f2648994f8eadf65470e51a8b7acd3677d42a50",
+  "base_model": {
+    "id": "yolo11s_fire_smoke",
+    "experiment_id": "E02",
+    "architecture": "YOLO11s",
+    "checkpoint_filename": "firedetect-11s.pt",
+    "local_path": "C:\\project\\orbro_techassign\\models\\pretrained\\yolo11s_fire_smoke\\firedetect-11s.pt"
+  },
+  "finetuned_model_id": "yolo11s_fire_smoke_finetuned_640",
+  "model_architecture": "YOLO11s",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 3060",
+  "hyperparameters": {
+    "epochs": 30,
+    "imgsz": 640,
+    "requested_batch": 16,
+    "patience": 10,
+    "optimizer": "auto",
+    "amp": true,
+    "deterministic": true,
+    "save_period": 5,
+    "workers": 2,
+    "seed": 42
+  },
+  "effective_batch_size": 16,
+  "oom_attempts": [
+    {
+      "batch_size": 16,
+      "status": "resumed_succeeded"
+    }
+  ],
+  "epochs_completed": 30,
+  "elapsed_seconds": 3966.81,
+  "session_elapsed_seconds": 3966.81,
+  "run_dir": "C:\\project\\orbro_techassign\\results\\training\\E03_yolo11s_fire_smoke_640",
+  "best_checkpoint_path": "C:\\project\\orbro_techassign\\models\\finetuned\\E03_yolo11s_fire_smoke_finetuned_640_best.pt",
+  "best_checkpoint_sha256": "0c2c689ecce34f4c9baf5a3c5561523f882e47e71f76d6fc1acdca0de0aab1bf",
+  "checkpoint_inspection": {
+    "loadable": true,
+    "task": "detect",
+    "file_size_mb": 18.266,
+    "num_parameters": 9428566,
+    "raw_class_mapping": {
+      "0": "fire",
+      "1": "smoke"
+    },
+    "raw_to_canonical_id": {
+      "0": 0,
+      "1": 1
+    },
+    "missing_canonical_classes": [],
+    "compatible": true
+  },
+  "hardware_telemetry": {
+    "sample_count": 7730,
+    "nvml_active": true,
+    "cpu_percent_mean": 36.18,
+    "cpu_percent_max": 89.0,
+    "process_rss_mb_mean": 2522.08,
+    "process_rss_mb_max": 3716.11,
+    "gpu_util_percent_mean": 85.27,
+    "gpu_util_percent_max": 100.0,
+    "nvml_vram_used_mb_mean": 5524.36,
+    "nvml_vram_used_mb_max": 5679.22,
+    "gpu_temp_c_mean": 67.28,
+    "gpu_temp_c_max": 69.0,
+    "gpu_power_w_mean": 127.06,
+    "gpu_power_w_max": 138.73,
+    "torch_peak_vram_allocated_mb": 3828.5,
+    "torch_peak_vram_reserved_mb": 4360.0
+  },
+  "val_evaluation": {
+    "experiment_id": "E03",
+    "timestamp_utc": "2026-12-08T16:06:30.503479+00:00",
+    "split": "val",
+    "dataset_manifest_hash": "28923d8a9ad65f2a553c740e8b6621c77f52b458e0074183551dbf5f7d5922d9",
+    "config_hash": "8f19dd11f18498110b210dcb7f2648994f8eadf65470e51a8b7acd3677d42a50",
+    "model": {
+      "id": "yolo11s_fire_smoke_finetuned_640",
+      "architecture": "YOLO11s",
+      "source_repo": "finetuned_from:https://huggingface.co/leeyunjai/yolo11-firedetect",
+      "checkpoint_filename": "E03_yolo11s_fire_smoke_finetuned_640_best.pt",
+      "revision": "090608b499d19a6e732f9420cfe1d30b37c6ce38",
+      "sha256": "0c2c689ecce34f4c9baf5a3c5561523f882e47e71f76d6fc1acdca0de0aab1bf",
+      "file_size_mb": 18.266,
+      "num_parameters": 9428566,
+      "raw_class_mapping": {
+        "0": "fire",
+        "1": "smoke"
+      },
+      "raw_to_canonical_id": {
+        "0": 0,
+        "1": 1
+      },
+      "missing_canonical_classes": [],
+      "compatible": true,
+      "license": "Not specified in model card"
+    },
+    "inference": {
+      "timestamp_utc": "2026-12-08T16:06:29.615681+00:00",
+      "checkpoint_path": "C:\\project\\orbro_techassign\\models\\finetuned\\E03_yolo11s_fire_smoke_finetuned_640_best.pt",
+      "device": "cuda:0",
+      "imgsz": 640,
+      "batch_size": 1,
+      "nms_iou_threshold": 0.7,
+      "raw_conf_threshold": 0.001,
+      "max_det": 300,
+      "seed": 42,
+      "num_images": 681,
+      "num_raw_predictions": 2521,
+      "unmapped_predictions_skipped": 0,
+      "elapsed_seconds": 38.7286,
+      "throughput_fps_wallclock": 17.58
+    },
+    "metrics": {
+      "protocol": {
+        "conf_threshold": 0.25,
+        "eval_iou_threshold": 0.5,
+        "map_iou_thresholds": [
+          0.5,
+          0.55,
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          0.95
+        ],
+        "ap_interpolation": "COCO-101-point over full ranked predictions",
+        "matching": "class-aware greedy one-to-one (descending confidence)"
+      },
+      "counts": {
+        "total_images": 681,
+        "total_ground_truths": 724,
+        "total_raw_predictions": 2521,
+        "total_predictions_at_conf": 754
+      },
+      "micro": {
+        "tp": 618,
+        "fp": 136,
+        "fn": 106,
+        "precision": 0.819629,
+        "recall": 0.853591,
+        "f1": 0.836265
+      },
+      "macro": {
+        "precision": 0.797613,
+        "recall": 0.816883,
+        "f1": 0.806666,
+        "mAP50": 0.836641,
+        "mAP50_95": 0.575247
+      },
+      "per_class": {
+        "fire": {
+          "class_id": 0,
+          "gt_count": 213,
+          "pred_count_at_conf": 207,
+          "raw_pred_count": 1053,
+          "tp": 155,
+          "fp": 52,
+          "fn": 58,
+          "precision": 0.748792,
+          "recall": 0.7277,
+          "f1": 0.738095,
+          "ap50": 0.759414,
+          "ap50_95": 0.503175,
+          "ap_by_iou": {
+            "0.50": 0.759414,
+            "0.55": 0.75541,
+            "0.60": 0.719925,
+            "0.65": 0.691233,
+            "0.70": 0.605757,
+            "0.75": 0.536213,
+            "0.80": 0.424568,
+            "0.85": 0.309461,
+            "0.90": 0.184666,
+            "0.95": 0.045104
+          }
+        },
+        "smoke": {
+          "class_id": 1,
+          "gt_count": 511,
+          "pred_count_at_conf": 547,
+          "raw_pred_count": 1468,
+          "tp": 463,
+          "fp": 84,
+          "fn": 48,
+          "precision": 0.846435,
+          "recall": 0.906067,
+          "f1": 0.875236,
+          "ap50": 0.913867,
+          "ap50_95": 0.647319,
+          "ap_by_iou": {
+            "0.50": 0.913867,
+            "0.55": 0.886922,
+            "0.60": 0.85951,
+            "0.65": 0.826137,
+            "0.70": 0.766274,
+            "0.75": 0.696501,
+            "0.80": 0.572867,
+            "0.85": 0.468184,
+            "0.90": 0.315723,
+            "0.95": 0.167203
+          }
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "fire",
+          "smoke",
+          "background"
+        ],
+        "rows_meaning": "ground_truth",
+        "cols_meaning": "predicted",
+        "matrix": [
+          [
+            155,
+            0,
+            58
+          ],
+          [
+            0,
+            463,
+            48
+          ],
+          [
+            52,
+            84,
+            0
+          ]
+        ]
+      },
+      "by_object_size": {
+        "pixel_area": {
+          "small": {
+            "gt_count": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "mAP50": null
+          },
+          "medium": {
+            "gt_count": 31,
+            "tp": 8,
+            "fp": 12,
+            "fn": 23,
+            "precision": 0.4,
+            "recall": 0.258065,
+            "f1": 0.313725,
+            "mAP50": 0.394818
+          },
+          "large": {
+            "gt_count": 693,
+            "tp": 608,
+            "fp": 126,
+            "fn": 85,
+            "precision": 0.828338,
+            "recall": 0.877345,
+            "f1": 0.852137,
+            "mAP50": 0.864048
+          }
+        },
+        "area_ratio": {
+          "small": {
+            "gt_count": 63,
+            "tp": 27,
+            "fp": 22,
+            "fn": 36,
+            "precision": 0.55102,
+            "recall": 0.428571,
+            "f1": 0.482143,
+            "mAP50": 0.580001
+          },
+          "medium": {
+            "gt_count": 89,
+            "tp": 60,
+            "fp": 26,
+            "fn": 29,
+            "precision": 0.697674,
+            "recall": 0.674157,
+            "f1": 0.685714,
+            "mAP50": 0.611079
+          },
+          "large": {
+            "gt_count": 572,
+            "tp": 521,
+            "fp": 98,
+            "fn": 51,
+            "precision": 0.84168,
+            "recall": 0.910839,
+            "f1": 0.874895,
+            "mAP50": 0.91218
+          }
+        }
+      }
+    }
+  }
+}
