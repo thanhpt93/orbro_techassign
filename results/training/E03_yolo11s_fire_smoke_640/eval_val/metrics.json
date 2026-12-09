@@ -1,15 +1,15 @@
 {
   "experiment_id": "E03",
-  "timestamp_utc": "2026-12-08T16:06:30.503479+00:00",
+  "timestamp_utc": "2026-12-09T13:16:52.275120+00:00",
   "split": "val",
-  "dataset_manifest_hash": "28923d8a9ad65f2a553c740e8b6621c77f52b458e0074183551dbf5f7d5922d9",
+  "dataset_manifest_hash": "ca08a9eee8e72bb4410bd3c9f76f5726d2c9c69ad1798de329decc37c1bfd4d9",
   "config_hash": "8f19dd11f18498110b210dcb7f2648994f8eadf65470e51a8b7acd3677d42a50",
   "model": {
     "id": "yolo11s_fire_smoke_finetuned_640",
     "architecture": "YOLO11s",
-    "source_repo": "finetuned_from:https://huggingface.co/leeyunjai/yolo11-firedetect",
+    "source_repo": "finetuned_from:yolo11s_fire_smoke",
     "checkpoint_filename": "E03_yolo11s_fire_smoke_finetuned_640_best.pt",
-    "revision": "090608b499d19a6e732f9420cfe1d30b37c6ce38",
+    "revision": null,
     "sha256": "0c2c689ecce34f4c9baf5a3c5561523f882e47e71f76d6fc1acdca0de0aab1bf",
     "file_size_mb": 18.266,
     "num_parameters": 9428566,
@@ -23,10 +23,10 @@
     },
     "missing_canonical_classes": [],
     "compatible": true,
-    "license": "Not specified in model card"
+    "license": "See base model license"
   },
   "inference": {
-    "timestamp_utc": "2026-12-08T16:06:29.615681+00:00",
+    "timestamp_utc": "2026-12-09T13:16:50.448081+00:00",
     "checkpoint_path": "C:\\project\\orbro_techassign\\models\\finetuned\\E03_yolo11s_fire_smoke_finetuned_640_best.pt",
     "device": "cuda:0",
     "imgsz": 640,
@@ -35,11 +35,11 @@
     "raw_conf_threshold": 0.001,
     "max_det": 300,
     "seed": 42,
-    "num_images": 681,
-    "num_raw_predictions": 2521,
+    "num_images": 1488,
+    "num_raw_predictions": 5492,
     "unmapped_predictions_skipped": 0,
-    "elapsed_seconds": 38.7286,
-    "throughput_fps_wallclock": 17.58
+    "elapsed_seconds": 97.8199,
+    "throughput_fps_wallclock": 15.21
   },
   "metrics": {
     "protocol": {
@@ -61,77 +61,77 @@
       "matching": "class-aware greedy one-to-one (descending confidence)"
     },
     "counts": {
-      "total_images": 681,
-      "total_ground_truths": 724,
-      "total_raw_predictions": 2521,
-      "total_predictions_at_conf": 754
+      "total_images": 1488,
+      "total_ground_truths": 1551,
+      "total_raw_predictions": 5492,
+      "total_predictions_at_conf": 1551
     },
     "micro": {
-      "tp": 618,
-      "fp": 136,
-      "fn": 106,
-      "precision": 0.819629,
-      "recall": 0.853591,
-      "f1": 0.836265
+      "tp": 1305,
+      "fp": 246,
+      "fn": 246,
+      "precision": 0.841393,
+      "recall": 0.841393,
+      "f1": 0.841393
     },
     "macro": {
-      "precision": 0.797613,
-      "recall": 0.816883,
-      "f1": 0.806666,
-      "mAP50": 0.836641,
-      "mAP50_95": 0.575247
+      "precision": 0.837077,
+      "recall": 0.83449,
+      "f1": 0.835686,
+      "mAP50": 0.856491,
+      "mAP50_95": 0.571718
     },
     "per_class": {
       "fire": {
         "class_id": 0,
-        "gt_count": 213,
-        "pred_count_at_conf": 207,
-        "raw_pred_count": 1053,
-        "tp": 155,
-        "fp": 52,
-        "fn": 58,
-        "precision": 0.748792,
-        "recall": 0.7277,
-        "f1": 0.738095,
-        "ap50": 0.759414,
-        "ap50_95": 0.503175,
+        "gt_count": 642,
+        "pred_count_at_conf": 626,
+        "raw_pred_count": 2904,
+        "tp": 510,
+        "fp": 116,
+        "fn": 132,
+        "precision": 0.814696,
+        "recall": 0.794393,
+        "f1": 0.804416,
+        "ap50": 0.82252,
+        "ap50_95": 0.522719,
         "ap_by_iou": {
-          "0.50": 0.759414,
-          "0.55": 0.75541,
-          "0.60": 0.719925,
-          "0.65": 0.691233,
-          "0.70": 0.605757,
-          "0.75": 0.536213,
-          "0.80": 0.424568,
-          "0.85": 0.309461,
-          "0.90": 0.184666,
-          "0.95": 0.045104
+          "0.50": 0.82252,
+          "0.55": 0.797916,
+          "0.60": 0.757547,
+          "0.65": 0.705021,
+          "0.70": 0.63701,
+          "0.75": 0.535986,
+          "0.80": 0.438306,
+          "0.85": 0.320818,
+          "0.90": 0.175929,
+          "0.95": 0.036138
         }
       },
       "smoke": {
         "class_id": 1,
-        "gt_count": 511,
-        "pred_count_at_conf": 547,
-        "raw_pred_count": 1468,
-        "tp": 463,
-        "fp": 84,
-        "fn": 48,
-        "precision": 0.846435,
-        "recall": 0.906067,
-        "f1": 0.875236,
-        "ap50": 0.913867,
-        "ap50_95": 0.647319,
+        "gt_count": 909,
+        "pred_count_at_conf": 925,
+        "raw_pred_count": 2588,
+        "tp": 795,
+        "fp": 130,
+        "fn": 114,
+        "precision": 0.859459,
+        "recall": 0.874587,
+        "f1": 0.866957,
+        "ap50": 0.890461,
+        "ap50_95": 0.620717,
         "ap_by_iou": {
-          "0.50": 0.913867,
-          "0.55": 0.886922,
-          "0.60": 0.85951,
-          "0.65": 0.826137,
-          "0.70": 0.766274,
-          "0.75": 0.696501,
-          "0.80": 0.572867,
-          "0.85": 0.468184,
-          "0.90": 0.315723,
-          "0.95": 0.167203
+          "0.50": 0.890461,
+          "0.55": 0.868484,
+          "0.60": 0.825871,
+          "0.65": 0.782834,
+          "0.70": 0.730517,
+          "0.75": 0.662006,
+          "0.80": 0.554178,
+          "0.85": 0.446687,
+          "0.90": 0.299265,
+          "0.95": 0.146866
         }
       }
     },
@@ -145,18 +145,18 @@
       "cols_meaning": "predicted",
       "matrix": [
         [
-          155,
+          510,
           0,
-          58
+          132
         ],
         [
           0,
-          463,
-          48
+          795,
+          114
         ],
         [
-          52,
-          84,
+          116,
+          130,
           0
         ]
       ]
@@ -174,56 +174,56 @@
           "mAP50": null
         },
         "medium": {
-          "gt_count": 31,
-          "tp": 8,
-          "fp": 12,
-          "fn": 23,
-          "precision": 0.4,
-          "recall": 0.258065,
-          "f1": 0.313725,
-          "mAP50": 0.394818
+          "gt_count": 97,
+          "tp": 38,
+          "fp": 66,
+          "fn": 59,
+          "precision": 0.365385,
+          "recall": 0.391753,
+          "f1": 0.378109,
+          "mAP50": 0.370956
         },
         "large": {
-          "gt_count": 693,
-          "tp": 608,
-          "fp": 126,
-          "fn": 85,
-          "precision": 0.828338,
-          "recall": 0.877345,
-          "f1": 0.852137,
-          "mAP50": 0.864048
+          "gt_count": 1454,
+          "tp": 1220,
+          "fp": 227,
+          "fn": 234,
+          "precision": 0.843124,
+          "recall": 0.839065,
+          "f1": 0.841089,
+          "mAP50": 0.84646
         }
       },
       "area_ratio": {
         "small": {
-          "gt_count": 63,
-          "tp": 27,
-          "fp": 22,
-          "fn": 36,
-          "precision": 0.55102,
-          "recall": 0.428571,
-          "f1": 0.482143,
-          "mAP50": 0.580001
+          "gt_count": 292,
+          "tp": 171,
+          "fp": 68,
+          "fn": 121,
+          "precision": 0.715481,
+          "recall": 0.585616,
+          "f1": 0.644068,
+          "mAP50": 0.497882
         },
         "medium": {
-          "gt_count": 89,
-          "tp": 60,
-          "fp": 26,
-          "fn": 29,
-          "precision": 0.697674,
-          "recall": 0.674157,
-          "f1": 0.685714,
-          "mAP50": 0.611079
+          "gt_count": 227,
+          "tp": 164,
+          "fp": 58,
+          "fn": 63,
+          "precision": 0.738739,
+          "recall": 0.722467,
+          "f1": 0.730512,
+          "mAP50": 0.621754
         },
         "large": {
-          "gt_count": 572,
-          "tp": 521,
-          "fp": 98,
-          "fn": 51,
-          "precision": 0.84168,
-          "recall": 0.910839,
-          "f1": 0.874895,
-          "mAP50": 0.91218
+          "gt_count": 1032,
+          "tp": 933,
+          "fp": 157,
+          "fn": 99,
+          "precision": 0.855963,
+          "recall": 0.90407,
+          "f1": 0.879359,
+          "mAP50": 0.894344
         }
       }
     }

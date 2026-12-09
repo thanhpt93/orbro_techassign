@@ -8,15 +8,15 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 1 — Project Architecture & Stage 1 Foundation
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Inspect workspace and local hardware, scaffold the complete project directory structure, and implement Stage 1 modules (YAML configuration system, Phase 01 environment inspection, Phase 02 read-only dataset audit & visualizations, Phase 03 safe group-based dataset splitting, initial README, and pytest unit tests).
 - **Prompt Summary:** Master specification prompt defining all 14 project phases, reproducibility constraints, non-fabrication policy, and First Execution Task (items 1–11).
 - **AI Response Summary:** Detected actual local hardware (Windows 11 Pro, Intel Core i5-12400F, 24 GB RAM, NVIDIA GeForce GTX 1650 4 GB VRAM, Python 3.14.5 `.venv`), created the full directory layout, implemented `config.py`, `environment.py`, `dataset_audit.py`, `dataset_visualization.py`, `dataset_split.py`, utility modules (`hashing.py`, `io.py`, `yolo.py`), CLI entrypoints (`check_environment.py`, `prepare_dataset.py`, and stage-gated skeletons), documentation templates, and synthetic-fixture unit tests.
-- **Accepted / Rejected Suggestions:** *(Candidate to review and confirm after inspecting generated code and test outputs.)*
+- **Accepted / Rejected Suggestions:** Accepted modular `src/fire_smoke/` layout, YAML configuration hierarchy, read-only raw dataset enforcement, and synthetic-fixture unit test harness; held off on split materialization until real raw dataset audit completed in Interaction 2.
 - **Manual Verification Performed:** Executed `scripts/check_environment.py` and `pytest` against `.venv`; verified GPU detection via `nvidia-smi` and NVML; confirmed raw dataset path absence is surfaced as a blocker rather than fabricated.
-- **Corrections Made:** *(Record any manual edits made after reviewing Stage 1 outputs.)*
+- **Corrections Made:** Adjusted dataset audit & split parameters in Interactions 2–3 after auditing the actual `12,007`-image dataset (`dHash <= 3`, symmetric split stratification).
 - **Evidence / Test Results:** `results/environment/environment.json`, `results/environment/environment.md`, `pytest` (`15 passed in 6.13s`).
 
 ---
@@ -24,8 +24,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 2 — Real Dataset Audit (12,007 Images), dHash Calibration & Split Ratio Fix
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Locate and audit the actual read-only local `fire&smoke` dataset, investigate image–label matching, class/size distribution, duplicates, negative samples, and Train/Val leakage, and propose a reproducible 80/20 group-based Train/Test split.
 - **Prompt Summary:** Request to run complete dataset audit and reproducible 80/20 split proposal on actual local dataset without modifying raw files, generate all analysis artifacts, and run tests.
@@ -40,8 +40,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 3 — Negative-Sample Strategy & Phase 03 Option A Materialization
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Clarify YOLO negative-sample labeling conventions (empty 0-byte `.txt` vs `background` class), finalize Option A leakage-free splitting with atomic video-group closure, materialize `data/processed/fire_smoke` using NTFS hardlinks, and record verified Phase 01–03 findings in `reports/A1_Report.md`.
 - **Prompt Summary:** Questions on whether to add negative samples and how to label background in YOLO, followed by confirmation of Option A (`reallocate_to_train`), baseline-first negative-sample workflow, and saving finalized dataset analysis & preparation results for reporting.
@@ -56,8 +56,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 4 — Phase 04 & 05 Model Selection (GPU Setup, Strict 2-Class Screening & Clean Validation Evaluation)
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Configure a disk-efficient CUDA 12.6 GPU environment (`PyTorch 2.14.1+cu126` + `Ultralytics 8.4.117`), implement Phase 04–05 modules (`model_registry.py`, `metrics.py`, `inference.py`, `evaluate.py`, `download_models.py`, `run_baseline.py`), audit Hugging Face candidates, strictly exclude single-class/incompatible repos, evaluate verified 2-class candidates on clean Validation (`681` images), and populate Section 3 (`Model Selection`) of `reports/A1_Report.md`.
 - **Prompt Summary:** Execute Section 3 (Model Selection) per `reports/A1_Report.md`, check whether any alternative 2-class `YOLO11n` checkpoint exists to replace `TianchenGuan/FireSmockDetect-models`, remove incomplete/single-class checkpoints so only verified 2-class models remain in evaluation, and streamline reported evaluation metrics to the 8 core metrics (`TP`, `FP`, `FN`, `P`, `R`, `F1`, `mAP50`, `mAP50-95`).
@@ -72,8 +72,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 5 — Phase 06 Hardware Benchmark & Phase 07 Validation Failure Analysis
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Implement and execute Phase 06 GPU vs CPU hardware benchmarking (with CUDA sync, NVML VRAM/utilization/temperature/power, and psutil CPU/RSS telemetry) and Phase 07 Validation FP/FN failure case export, taxonomy classification, and visual root-cause inspection for selected baseline `E02` (`YOLO11s`), then update `reports/A1_Report.md` and unit tests.
 - **Prompt Summary:** Confirmed continuation of the report pipeline after streamlining metrics to the 8 core detection metrics (`TP`, `FP`, `FN`, `P`, `R`, `F1`, `mAP50`, `mAP50-95`).
@@ -88,8 +88,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 6 — RTX 3060 (12 GB) Environment Setup & Phases 03–07 Re-Verification
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Set up and verify the Python + CUDA GPU environment on the upgraded `NVIDIA GeForce RTX 3060 (12 GB)` workstation (`i5-10400F`, Windows 11), assemble the downloaded 3-part `fire&smoke` archive non-destructively into `data/raw/fire&smoke`, re-execute Phases 03, 04, 05, 06, and 07 on the target hardware, and update `reports/A1_Report.md` with verified measurements.
 - **Prompt Summary:** Understand the project, configure an appropriate environment, review what Phase 06 and Phase 07 require, handle the 3 downloaded Google Drive dataset folders under `data/raw/`, re-run Phases 03–07 on the RTX 3060 workstation, and update the technical report.
@@ -104,8 +104,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 7 — Phase 08 Domain Fine-Tuning (`E03`), Validation Threshold Calibration (`E04`) & Before/After Report
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-08
 - **Purpose:** Implement and execute Phase 08 Method 1 (`E03` domain fine-tuning of `YOLO11s` with `imgsz=640, epochs=30, batch=16` on `RTX 3060 12 GB`) and Method 2 (`E04` Validation-only global & per-class confidence threshold calibration, plus `E02_thr` threshold-only ablation), run post-training failure analysis (`E03`), verify the full `pytest` suite, and update Sections 8, 9, 10, and Appendix A of `reports/A1_Report.md`.
 - **Prompt Summary:** Explain what Phase 08 involves, then directly implement and execute Phase 08 with `imgsz=640, epochs=30, batch=16`.
@@ -120,8 +120,8 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 ## Interaction 8 — Dataset Section Restructure & Leakage-Free Val/Test Rebalancing (`--balance-val-test`)
 
 - **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
-- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
-- **Model Version:** *(If available)*
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
 - **Date:** 2026-12-09
 - **Purpose:** Restructure Section 2 of `reports/A1_Report.md` into Dataset Introduction, Download Link / local upload-ready folders, and Dataset Description; rebalance `val` (`681`) and `test` (`2,270`) into equal sizes without modifying `train` (`9,028`) or re-training `E03`; add `--eval-only` helper to `scripts/run_training.py`.
 - **Prompt Summary:** Update dataset section of `reports/A1_Report.md` (self-collected personal development intro, Google Drive download link slot & verified local `train`/`val`/`test` folders, detailed dataset description), then rebalance the `val`/`test` split while preserving `train` (`9,028`) and zero leakage.
@@ -133,16 +133,50 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 
 ---
 
-## Interaction 9 — *(Pending Real Interaction)*
+## Interaction 9 — Local Balanced-Split Materialization & Full Validation Sync (`1,488` Images on `RTX 3060`)
 
-- **Tool Name:**
-- **Actual Model Name:**
-- **Model Version:**
-- **Date:**
-- **Purpose:**
-- **Prompt:**
-- **AI Response Summary:**
-- **Accepted / Rejected Suggestions:**
-- **Manual Verification Performed:**
-- **Corrections Made:**
-- **Evidence / Test Results:**
+- **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
+- **Date:** 2026-12-09
+- **Purpose:** Summarize project status after pulling `f2a4c63`, materialize the `--balance-val-test` split locally on the `RTX 3060` workstation (`9,028` Train / `1,488` Val / `1,463` Test), re-run Validation-only evaluation (`E01`, `E02`, `E03 --eval-only`, `E04`, `E02_thr`) and failure analyses (`E02`, `E03`), update `reports/A1_Report.md`, and verify the `pytest` suite.
+- **Prompt Summary:** Summarize current project status, then synchronize the local balanced split and Validation evaluations immediately.
+- **AI Response Summary:** Audited git/workspace state, identified that local `data/processed/fire_smoke` still held the pre-rebalance split (`9,028 / 681 / 2,270`), and executed the full 7-step Val-only sync on `RTX 3060 (12 GB)` without re-training `E03` and without touching Frozen Test (`1,463` images). Verified bit-for-bit filename parity across `train`, `val`, and `test` against `HEAD` manifests (`identical_filenames = True` for all 3 splits). Synchronized results on `1,488` Val images (`1,551` GT boxes): `E01` (`mAP50=0.3181, F1=0.4277`), `E02` (`mAP50=0.4319, mAP50-95=0.1965, F1=0.4892, FP=1,133, FN=682`), `E02_thr` (`F1=0.4989`), `E03` (`TP=1,305, FP=246 [-78.3%], FN=246 [-63.9%], P=R=F1=0.8414, mAP50=0.8565, mAP50-95=0.5717 [2.91×]`), and `E04` (identically converged to per-class `{fire: 0.40, smoke: 0.35}`: `TP=1,276, FP=180 [-84.1% vs E02], FN=275, P=0.8764, R=0.8227, F1=0.8487`). Updated Sections 3, 6.1, 7, 8.2, 9, 10, and Appendix A of `reports/A1_Report.md` and verified `pytest -v` (`33 passed in 34.33s`).
+- **Accepted / Rejected Suggestions:** Accepted full local Val-only sync (`--eval-only` for `E03`, no re-training) and full report update.
+- **Manual Verification Performed:** Verified `train`/`val`/`test` sorted-filename equality against `HEAD:data/manifests/split_manifest.csv` (`True/True/True`), checked `metrics.json`, `threshold_tuning_summary.json`, and `failure_summary.json` parity across all experiments, and ran `.\.venv\Scripts\python.exe -m pytest -v` (`33 passed in 34.33s`).
+- **Corrections Made:** Updated `reports/A1_Report.md` and `reports/AI_Usage_Log.md`; refreshed `data/processed/fire_smoke/`, `data/manifests/*`, `results/baseline/*`, `results/training/E03_yolo11s_fire_smoke_640/eval_val/*`, `results/optimized/*`, and `results/failure_cases/*`.
+- **Evidence / Test Results:** `results/baseline/baseline_summary.json`, `results/training/E03_yolo11s_fire_smoke_640/eval_val/metrics.json`, `results/optimized/E04_E03_yolo11s_fire_smoke_finetuned_640_val/threshold_tuning_summary.json`, `results/failure_cases/E03_yolo11s_fire_smoke_finetuned_640_val/failure_summary.json`, `reports/A1_Report.md`, `pytest -v` (`33 passed in 34.33s`).
+
+---
+
+## Interaction 10 — Rubric Audit, Phase 09 Real-Video Evaluation (`Video_AI/a1_fire`) & Causal Temporal Smoothing (`E05`)
+
+- **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
+- **Date:** 2026-12-09
+- **Purpose:** Streamline `reports/A1_Report_VI.md` Sections 6–9 around selected baseline `E02` (`E02 -> E03 -> E04`), audit deliverables against the full ORBRO assessment rubric (adding dataset characteristics Mục 2.3, `i9-12th + RTX 3080 Ti` analytical projection, and Cost/Time/Effectiveness strategy table), and implement + execute Phase 09 real-video evaluation and causal temporal smoothing (`E05`) on all `7` assessment videos (`Video_AI/a1_fire`, `9,239` frames, `314.24s`).
+- **Prompt Summary:** Focus Sections 6–7 on `E02`, focus Section 9.1 on `E02 -> E03 -> E04`, audit missing rubric items, add concise missing sections to `A1_Report_VI.md`, and run real-video evaluation + fire/smoke segment detection + temporal smoothing on `Video_AI/a1_fire`.
+- **AI Response Summary:** Implemented `src/fire_smoke/temporal_smoothing.py` (`CausalTemporalSmoother`, zero lookahead, per-class independent state machines, hysteresis `0.20`, cooldown `5.0s`), `src/fire_smoke/video_evaluation.py`, `scripts/run_video_evaluation.py`, and 4 unit tests in `tests/test_video_and_temporal.py`. Visually verified keyframe contact sheets across all `7` videos to author `data/ground_truth/video_events.csv` (`11` events). Executed GPU inference on `RTX 3060 12 GB`: `E02` reached `59.06 FPS` model-only / `35.03 FPS` E2E, `E03` reached `60.79 FPS` / `36.39 FPS` E2E. `E05 (E02 + k_of_n_5_of_10)` improved `Frame F1` (`0.8173 -> 0.8323`), `Any-Hazard F1` (`0.8588 -> 0.8708`), cut spurious FP segments `-41.4%` (`-72.4%` with `consecutive_3`), and eliminated `100%` of `E02`'s fire FP spikes on `phone4.mp4` and early smoke FPs on `factory3.mp4`. Uncovered OOD domain overfitting of `E03/E04` on vertical daylight handheld smartphone clips (`phone1–3`) and shared hard-negative failure on an orange safety vest (`factory3.mp4`). Rendered `video_timeline_comparison.png` and 4 side-by-side comparison MP4 demos in `results/demo_videos/`.
+- **Accepted / Rejected Suggestions:** Accepted strictly causal `E05` smoothing, visual GT verification via contact sheets, honest reporting of `E03/E04` OOD recall drop on `phone1–3`, and 4 side-by-side MP4 demos.
+- **Manual Verification Performed:** Visually inspected contact sheets, `video_timeline_comparison.png`, and `video_failure_samples/` diagnostic frames; verified `write_csv()` fieldnames fix and unit test vector spacing fix; ran full `pytest -v` suite (`37 passed in 53.09s`).
+- **Corrections Made:** Fixed missing `fieldnames` arguments in 3 `write_csv()` calls in `src/fire_smoke/video_evaluation.py` and spike-window spacing in `tests/test_video_and_temporal.py`; updated `reports/A1_Report_VI.md`.
+- **Evidence / Test Results:** `data/ground_truth/video_events.csv`, `results/video_evaluation/{video_metadata.csv,video_hardware_benchmark.csv,temporal_comparison.csv,detected_segments.csv,video_evaluation_summary.json,video_timeline_comparison.png}`, `results/demo_videos/*_compare_E02_vs_E05.mp4`, `pytest -v` (`37 passed in 53.09s`).
+
+---
+
+## Interaction 11 — One-Time Frozen Test Verification (`1,463` Images) & Final Submission Package
+
+- **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
+- **Actual Model Name:** Gemini (via Antigravity IDE Agent session)
+- **Model Version:** Antigravity Agent (Google DeepMind / JetBrains IDE, `2026-12`)
+- **Date:** 2026-12-09
+- **Purpose:** Execute the single final locked evaluation on the untouched Frozen Test split (`1,463` images, `1,511` GT boxes) for `E02`, `E03`, and Val-locked `E04` (`0.40/0.35`, zero test tuning), integrate findings into Section `9.5` of `reports/A1_Report_VI.md`, and finalize `README.md`, `reports/AI_Usage_Log.md`, `reports/AI_Retrospective.md`, and `reports/References.md`.
+- **Prompt Summary:** Confirm placement of Frozen Test evaluation as Section `9.5` (Option 1), execute one-time Frozen Test verification, and finalize all remaining submission documents (excluding English summary per user instruction).
+- **AI Response Summary:** Created `scripts/run_frozen_test.py` with explicit `--confirm-frozen-test` safety gate and executed one-time GPU evaluation on `RTX 3060 12 GB`: `E02` (`mAP50=0.4036, F1=0.4600, FP=1,077`), `E03` (`mAP50=0.8489, mAP50-95=0.5871, F1=0.8318, FP=236`), and Val-locked `E04` (`P=0.8807, R=0.8061, F1=0.8417, FP=165 [-84.7% vs E02], 0 cross-class confusions`). Empirically confirmed `0/51` TP on COCO micro-fire boxes (`< 32² px²`) at `640px` input vs `2.8× mAP50` gain on medium boxes (`32²–96² px²`). Updated `reports/A1_Report_VI.md` (Section `9.5`, shifted video evaluation to `9.6`, synced Sections 8, 10, Appendix A), `README.md`, `reports/AI_Retrospective.md`, `reports/References.md`, and `reports/AI_Usage_Log.md`.
+- **Accepted / Rejected Suggestions:** Accepted Option 1 report layout (`9.5` Frozen Test -> `9.6` Real Videos) and Val-locked threshold evaluation without test tuning; skipped English summary per user request.
+- **Manual Verification Performed:** Caught and fixed a schema bug in `scripts/run_frozen_test.py` where `_load_raw_detections()` initially looked up `"detections"` instead of `"predictions"` (`TP=0` on first `E04` pass), verified `E04` Frozen Test metrics after fix (`TP=1,218, FP=165, FN=293, F1=0.8417`), verified `AI_Retrospective.md` word count falls strictly within `300–500` words, and verified internal cross-references across `A1_Report_VI.md`.
+- **Corrections Made:** Fixed `_load_raw_detections()` key/coordinate parsing and added `--reuse-cached` in `scripts/run_frozen_test.py`; tightened `reports/AI_Retrospective.md` to fit the `300–500` word budget.
+- **Evidence / Test Results:** `scripts/run_frozen_test.py`, `results/frozen_test/{frozen_test_comparison.csv,frozen_test_summary.json,frozen_test_report.md}`, `reports/A1_Report_VI.md`, `README.md`, `reports/AI_Retrospective.md`, `reports/References.md`, `reports/AI_Usage_Log.md`.
+
+

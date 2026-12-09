@@ -1,5 +1,5 @@
 {
-  "config_hash": "5fb8e0955117acab0e817c961e3f487b6d69cba28adf8647e0dd1409566596e4",
+  "config_hash": "8f19dd11f18498110b210dcb7f2648994f8eadf65470e51a8b7acd3677d42a50",
   "sections": {
     "project": {
       "project": {
@@ -162,7 +162,7 @@
       "training": {
         "epochs": 30,
         "imgsz": 640,
-        "batch": 8,
+        "batch": 16,
         "patience": 10,
         "optimizer": "auto",
         "seed": 42,
@@ -179,6 +179,7 @@
         "oom_recovery": {
           "enabled": true,
           "fallback_batch_sizes": [
+            16,
             8,
             4,
             2,

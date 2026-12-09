@@ -1,146 +1,146 @@
 split,issue_type,severity,filename,rel_path,line_number,detail
-train,ambiguous_video_group,warning,frame_1000.jpg,Train/Train/images/frame_1000.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1010.jpg,Train/Train/images/frame_1010.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1020.jpg,Train/Train/images/frame_1020.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1030.jpg,Train/Train/images/frame_1030.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1040.jpg,Train/Train/images/frame_1040.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1050.jpg,Train/Train/images/frame_1050.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1060.jpg,Train/Train/images/frame_1060.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1070.jpg,Train/Train/images/frame_1070.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1080.jpg,Train/Train/images/frame_1080.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1090.jpg,Train/Train/images/frame_1090.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1100.jpg,Train/Train/images/frame_1100.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1150.jpg,Train/Train/images/frame_1150.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1160.jpg,Train/Train/images/frame_1160.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1170.jpg,Train/Train/images/frame_1170.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1180.jpg,Train/Train/images/frame_1180.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1190.jpg,Train/Train/images/frame_1190.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1200.jpg,Train/Train/images/frame_1200.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1210.jpg,Train/Train/images/frame_1210.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1220.jpg,Train/Train/images/frame_1220.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1230.jpg,Train/Train/images/frame_1230.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1240.jpg,Train/Train/images/frame_1240.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1250.jpg,Train/Train/images/frame_1250.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1260.jpg,Train/Train/images/frame_1260.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1270.jpg,Train/Train/images/frame_1270.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1280.jpg,Train/Train/images/frame_1280.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1290.jpg,Train/Train/images/frame_1290.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1300.jpg,Train/Train/images/frame_1300.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1310.jpg,Train/Train/images/frame_1310.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1320.jpg,Train/Train/images/frame_1320.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1330.jpg,Train/Train/images/frame_1330.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1340.jpg,Train/Train/images/frame_1340.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1350.jpg,Train/Train/images/frame_1350.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1360.jpg,Train/Train/images/frame_1360.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1370.jpg,Train/Train/images/frame_1370.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1380.jpg,Train/Train/images/frame_1380.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1390.jpg,Train/Train/images/frame_1390.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1400.jpg,Train/Train/images/frame_1400.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1410.jpg,Train/Train/images/frame_1410.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1420.jpg,Train/Train/images/frame_1420.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1430.jpg,Train/Train/images/frame_1430.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_1440.jpg,Train/Train/images/frame_1440.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_210.jpg,Train/Train/images/frame_210.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_220.jpg,Train/Train/images/frame_220.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_230.jpg,Train/Train/images/frame_230.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_240.jpg,Train/Train/images/frame_240.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_250.jpg,Train/Train/images/frame_250.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_260.jpg,Train/Train/images/frame_260.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_270.jpg,Train/Train/images/frame_270.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_280.jpg,Train/Train/images/frame_280.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_290.jpg,Train/Train/images/frame_290.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_320.jpg,Train/Train/images/frame_320.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_330.jpg,Train/Train/images/frame_330.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_340.jpg,Train/Train/images/frame_340.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_350.jpg,Train/Train/images/frame_350.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_360.jpg,Train/Train/images/frame_360.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_370.jpg,Train/Train/images/frame_370.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_380.jpg,Train/Train/images/frame_380.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_390.jpg,Train/Train/images/frame_390.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_400.jpg,Train/Train/images/frame_400.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_410.jpg,Train/Train/images/frame_410.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_420.jpg,Train/Train/images/frame_420.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_430.jpg,Train/Train/images/frame_430.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_440.jpg,Train/Train/images/frame_440.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_450.jpg,Train/Train/images/frame_450.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_460.jpg,Train/Train/images/frame_460.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_470.jpg,Train/Train/images/frame_470.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_480.jpg,Train/Train/images/frame_480.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_490.jpg,Train/Train/images/frame_490.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_500.jpg,Train/Train/images/frame_500.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_510.jpg,Train/Train/images/frame_510.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_520.jpg,Train/Train/images/frame_520.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_530.jpg,Train/Train/images/frame_530.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_540.jpg,Train/Train/images/frame_540.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_550.jpg,Train/Train/images/frame_550.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_560.jpg,Train/Train/images/frame_560.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_570.jpg,Train/Train/images/frame_570.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_580.jpg,Train/Train/images/frame_580.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_590.jpg,Train/Train/images/frame_590.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_600.jpg,Train/Train/images/frame_600.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_610.jpg,Train/Train/images/frame_610.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_620.jpg,Train/Train/images/frame_620.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_630.jpg,Train/Train/images/frame_630.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_640.jpg,Train/Train/images/frame_640.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_650.jpg,Train/Train/images/frame_650.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_660.jpg,Train/Train/images/frame_660.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_670.jpg,Train/Train/images/frame_670.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_680.jpg,Train/Train/images/frame_680.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_690.jpg,Train/Train/images/frame_690.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_700.jpg,Train/Train/images/frame_700.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_710.jpg,Train/Train/images/frame_710.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_720.jpg,Train/Train/images/frame_720.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_730.jpg,Train/Train/images/frame_730.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_740.jpg,Train/Train/images/frame_740.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_750.jpg,Train/Train/images/frame_750.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_760.jpg,Train/Train/images/frame_760.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_770.jpg,Train/Train/images/frame_770.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_780.jpg,Train/Train/images/frame_780.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_790.jpg,Train/Train/images/frame_790.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_800.jpg,Train/Train/images/frame_800.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_810.jpg,Train/Train/images/frame_810.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_820.jpg,Train/Train/images/frame_820.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_830.jpg,Train/Train/images/frame_830.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_840.jpg,Train/Train/images/frame_840.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_850.jpg,Train/Train/images/frame_850.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_860.jpg,Train/Train/images/frame_860.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_870.jpg,Train/Train/images/frame_870.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_880.jpg,Train/Train/images/frame_880.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_910.jpg,Train/Train/images/frame_910.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_920.jpg,Train/Train/images/frame_920.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_930.jpg,Train/Train/images/frame_930.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_940.jpg,Train/Train/images/frame_940.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_950.jpg,Train/Train/images/frame_950.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_960.jpg,Train/Train/images/frame_960.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_970.jpg,Train/Train/images/frame_970.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_980.jpg,Train/Train/images/frame_980.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,ambiguous_video_group,warning,frame_990.jpg,Train/Train/images/frame_990.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
-train,missing_annotation,error,Inf0_flame_22m_1080.jpg,Train/Train/images/Inf0_flame_22m_1080.jpg,,No matching 'Inf0_flame_22m_1080.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1090.jpg,Train/Train/images/Inf0_flame_22m_1090.jpg,,No matching 'Inf0_flame_22m_1090.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1100.jpg,Train/Train/images/Inf0_flame_22m_1100.jpg,,No matching 'Inf0_flame_22m_1100.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1110.jpg,Train/Train/images/Inf0_flame_22m_1110.jpg,,No matching 'Inf0_flame_22m_1110.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1120.jpg,Train/Train/images/Inf0_flame_22m_1120.jpg,,No matching 'Inf0_flame_22m_1120.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1130.jpg,Train/Train/images/Inf0_flame_22m_1130.jpg,,No matching 'Inf0_flame_22m_1130.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1140.jpg,Train/Train/images/Inf0_flame_22m_1140.jpg,,No matching 'Inf0_flame_22m_1140.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1150.jpg,Train/Train/images/Inf0_flame_22m_1150.jpg,,No matching 'Inf0_flame_22m_1150.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1160.jpg,Train/Train/images/Inf0_flame_22m_1160.jpg,,No matching 'Inf0_flame_22m_1160.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1170.jpg,Train/Train/images/Inf0_flame_22m_1170.jpg,,No matching 'Inf0_flame_22m_1170.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1180.jpg,Train/Train/images/Inf0_flame_22m_1180.jpg,,No matching 'Inf0_flame_22m_1180.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1190.jpg,Train/Train/images/Inf0_flame_22m_1190.jpg,,No matching 'Inf0_flame_22m_1190.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1200.jpg,Train/Train/images/Inf0_flame_22m_1200.jpg,,No matching 'Inf0_flame_22m_1200.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1210.jpg,Train/Train/images/Inf0_flame_22m_1210.jpg,,No matching 'Inf0_flame_22m_1210.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1220.jpg,Train/Train/images/Inf0_flame_22m_1220.jpg,,No matching 'Inf0_flame_22m_1220.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1230.jpg,Train/Train/images/Inf0_flame_22m_1230.jpg,,No matching 'Inf0_flame_22m_1230.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1240.jpg,Train/Train/images/Inf0_flame_22m_1240.jpg,,No matching 'Inf0_flame_22m_1240.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1250.jpg,Train/Train/images/Inf0_flame_22m_1250.jpg,,No matching 'Inf0_flame_22m_1250.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1260.jpg,Train/Train/images/Inf0_flame_22m_1260.jpg,,No matching 'Inf0_flame_22m_1260.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1270.jpg,Train/Train/images/Inf0_flame_22m_1270.jpg,,No matching 'Inf0_flame_22m_1270.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1280.jpg,Train/Train/images/Inf0_flame_22m_1280.jpg,,No matching 'Inf0_flame_22m_1280.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1290.jpg,Train/Train/images/Inf0_flame_22m_1290.jpg,,No matching 'Inf0_flame_22m_1290.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1300.jpg,Train/Train/images/Inf0_flame_22m_1300.jpg,,No matching 'Inf0_flame_22m_1300.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1310.jpg,Train/Train/images/Inf0_flame_22m_1310.jpg,,No matching 'Inf0_flame_22m_1310.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1320.jpg,Train/Train/images/Inf0_flame_22m_1320.jpg,,No matching 'Inf0_flame_22m_1320.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1330.jpg,Train/Train/images/Inf0_flame_22m_1330.jpg,,No matching 'Inf0_flame_22m_1330.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_1340.jpg,Train/Train/images/Inf0_flame_22m_1340.jpg,,No matching 'Inf0_flame_22m_1340.txt' label file found.
-train,missing_annotation,error,Inf0_flame_22m_420.jpg,Train/Train/images/Inf0_flame_22m_420.jpg,,No matching 'Inf0_flame_22m_420.txt' label file found.
+train,ambiguous_video_group,warning,frame_1000.jpg,Train/images/frame_1000.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1010.jpg,Train/images/frame_1010.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1020.jpg,Train/images/frame_1020.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1030.jpg,Train/images/frame_1030.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1040.jpg,Train/images/frame_1040.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1050.jpg,Train/images/frame_1050.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1060.jpg,Train/images/frame_1060.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1070.jpg,Train/images/frame_1070.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1080.jpg,Train/images/frame_1080.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1090.jpg,Train/images/frame_1090.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1100.jpg,Train/images/frame_1100.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1150.jpg,Train/images/frame_1150.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1160.jpg,Train/images/frame_1160.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1170.jpg,Train/images/frame_1170.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1180.jpg,Train/images/frame_1180.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1190.jpg,Train/images/frame_1190.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1200.jpg,Train/images/frame_1200.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1210.jpg,Train/images/frame_1210.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1220.jpg,Train/images/frame_1220.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1230.jpg,Train/images/frame_1230.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1240.jpg,Train/images/frame_1240.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1250.jpg,Train/images/frame_1250.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1260.jpg,Train/images/frame_1260.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1270.jpg,Train/images/frame_1270.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1280.jpg,Train/images/frame_1280.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1290.jpg,Train/images/frame_1290.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1300.jpg,Train/images/frame_1300.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1310.jpg,Train/images/frame_1310.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1320.jpg,Train/images/frame_1320.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1330.jpg,Train/images/frame_1330.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1340.jpg,Train/images/frame_1340.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1350.jpg,Train/images/frame_1350.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1360.jpg,Train/images/frame_1360.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1370.jpg,Train/images/frame_1370.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1380.jpg,Train/images/frame_1380.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1390.jpg,Train/images/frame_1390.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1400.jpg,Train/images/frame_1400.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1410.jpg,Train/images/frame_1410.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1420.jpg,Train/images/frame_1420.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1430.jpg,Train/images/frame_1430.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_1440.jpg,Train/images/frame_1440.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_210.jpg,Train/images/frame_210.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_220.jpg,Train/images/frame_220.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_230.jpg,Train/images/frame_230.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_240.jpg,Train/images/frame_240.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_250.jpg,Train/images/frame_250.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_260.jpg,Train/images/frame_260.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_270.jpg,Train/images/frame_270.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_280.jpg,Train/images/frame_280.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_290.jpg,Train/images/frame_290.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_320.jpg,Train/images/frame_320.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_330.jpg,Train/images/frame_330.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_340.jpg,Train/images/frame_340.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_350.jpg,Train/images/frame_350.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_360.jpg,Train/images/frame_360.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_370.jpg,Train/images/frame_370.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_380.jpg,Train/images/frame_380.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_390.jpg,Train/images/frame_390.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_400.jpg,Train/images/frame_400.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_410.jpg,Train/images/frame_410.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_420.jpg,Train/images/frame_420.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_430.jpg,Train/images/frame_430.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_440.jpg,Train/images/frame_440.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_450.jpg,Train/images/frame_450.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_460.jpg,Train/images/frame_460.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_470.jpg,Train/images/frame_470.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_480.jpg,Train/images/frame_480.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_490.jpg,Train/images/frame_490.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_500.jpg,Train/images/frame_500.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_510.jpg,Train/images/frame_510.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_520.jpg,Train/images/frame_520.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_530.jpg,Train/images/frame_530.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_540.jpg,Train/images/frame_540.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_550.jpg,Train/images/frame_550.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_560.jpg,Train/images/frame_560.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_570.jpg,Train/images/frame_570.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_580.jpg,Train/images/frame_580.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_590.jpg,Train/images/frame_590.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_600.jpg,Train/images/frame_600.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_610.jpg,Train/images/frame_610.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_620.jpg,Train/images/frame_620.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_630.jpg,Train/images/frame_630.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_640.jpg,Train/images/frame_640.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_650.jpg,Train/images/frame_650.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_660.jpg,Train/images/frame_660.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_670.jpg,Train/images/frame_670.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_680.jpg,Train/images/frame_680.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_690.jpg,Train/images/frame_690.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_700.jpg,Train/images/frame_700.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_710.jpg,Train/images/frame_710.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_720.jpg,Train/images/frame_720.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_730.jpg,Train/images/frame_730.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_740.jpg,Train/images/frame_740.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_750.jpg,Train/images/frame_750.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_760.jpg,Train/images/frame_760.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_770.jpg,Train/images/frame_770.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_780.jpg,Train/images/frame_780.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_790.jpg,Train/images/frame_790.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_800.jpg,Train/images/frame_800.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_810.jpg,Train/images/frame_810.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_820.jpg,Train/images/frame_820.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_830.jpg,Train/images/frame_830.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_840.jpg,Train/images/frame_840.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_850.jpg,Train/images/frame_850.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_860.jpg,Train/images/frame_860.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_870.jpg,Train/images/frame_870.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_880.jpg,Train/images/frame_880.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_910.jpg,Train/images/frame_910.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_920.jpg,Train/images/frame_920.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_930.jpg,Train/images/frame_930.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_940.jpg,Train/images/frame_940.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_950.jpg,Train/images/frame_950.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_960.jpg,Train/images/frame_960.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_970.jpg,Train/images/frame_970.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_980.jpg,Train/images/frame_980.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,ambiguous_video_group,warning,frame_990.jpg,Train/images/frame_990.jpg,,Generic filename prefix 'frame' does not prove shared video provenance; flagged for manual verification.
+train,missing_annotation,error,Inf0_flame_22m_1080.jpg,Train/images/Inf0_flame_22m_1080.jpg,,No matching 'Inf0_flame_22m_1080.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1090.jpg,Train/images/Inf0_flame_22m_1090.jpg,,No matching 'Inf0_flame_22m_1090.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1100.jpg,Train/images/Inf0_flame_22m_1100.jpg,,No matching 'Inf0_flame_22m_1100.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1110.jpg,Train/images/Inf0_flame_22m_1110.jpg,,No matching 'Inf0_flame_22m_1110.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1120.jpg,Train/images/Inf0_flame_22m_1120.jpg,,No matching 'Inf0_flame_22m_1120.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1130.jpg,Train/images/Inf0_flame_22m_1130.jpg,,No matching 'Inf0_flame_22m_1130.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1140.jpg,Train/images/Inf0_flame_22m_1140.jpg,,No matching 'Inf0_flame_22m_1140.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1150.jpg,Train/images/Inf0_flame_22m_1150.jpg,,No matching 'Inf0_flame_22m_1150.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1160.jpg,Train/images/Inf0_flame_22m_1160.jpg,,No matching 'Inf0_flame_22m_1160.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1170.jpg,Train/images/Inf0_flame_22m_1170.jpg,,No matching 'Inf0_flame_22m_1170.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1180.jpg,Train/images/Inf0_flame_22m_1180.jpg,,No matching 'Inf0_flame_22m_1180.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1190.jpg,Train/images/Inf0_flame_22m_1190.jpg,,No matching 'Inf0_flame_22m_1190.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1200.jpg,Train/images/Inf0_flame_22m_1200.jpg,,No matching 'Inf0_flame_22m_1200.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1210.jpg,Train/images/Inf0_flame_22m_1210.jpg,,No matching 'Inf0_flame_22m_1210.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1220.jpg,Train/images/Inf0_flame_22m_1220.jpg,,No matching 'Inf0_flame_22m_1220.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1230.jpg,Train/images/Inf0_flame_22m_1230.jpg,,No matching 'Inf0_flame_22m_1230.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1240.jpg,Train/images/Inf0_flame_22m_1240.jpg,,No matching 'Inf0_flame_22m_1240.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1250.jpg,Train/images/Inf0_flame_22m_1250.jpg,,No matching 'Inf0_flame_22m_1250.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1260.jpg,Train/images/Inf0_flame_22m_1260.jpg,,No matching 'Inf0_flame_22m_1260.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1270.jpg,Train/images/Inf0_flame_22m_1270.jpg,,No matching 'Inf0_flame_22m_1270.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1280.jpg,Train/images/Inf0_flame_22m_1280.jpg,,No matching 'Inf0_flame_22m_1280.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1290.jpg,Train/images/Inf0_flame_22m_1290.jpg,,No matching 'Inf0_flame_22m_1290.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1300.jpg,Train/images/Inf0_flame_22m_1300.jpg,,No matching 'Inf0_flame_22m_1300.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1310.jpg,Train/images/Inf0_flame_22m_1310.jpg,,No matching 'Inf0_flame_22m_1310.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1320.jpg,Train/images/Inf0_flame_22m_1320.jpg,,No matching 'Inf0_flame_22m_1320.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1330.jpg,Train/images/Inf0_flame_22m_1330.jpg,,No matching 'Inf0_flame_22m_1330.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_1340.jpg,Train/images/Inf0_flame_22m_1340.jpg,,No matching 'Inf0_flame_22m_1340.txt' label file found.
+train,missing_annotation,error,Inf0_flame_22m_420.jpg,Train/images/Inf0_flame_22m_420.jpg,,No matching 'Inf0_flame_22m_420.txt' label file found.
 "train,val",near_duplicate_cross_split_leakage,warning,,,,5390 perceptual near-duplicate pair(s) (dHash Hamming <= 3) span Train and Val.

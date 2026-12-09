@@ -1,0 +1,231 @@
+{
+  "experiment_id": "E03",
+  "timestamp_utc": "2026-12-09T16:11:52.466589+00:00",
+  "split": "test",
+  "dataset_manifest_hash": "ca08a9eee8e72bb4410bd3c9f76f5726d2c9c69ad1798de329decc37c1bfd4d9",
+  "config_hash": "8f19dd11f18498110b210dcb7f2648994f8eadf65470e51a8b7acd3677d42a50",
+  "model": {
+    "id": "yolo11s_fire_smoke_finetuned_640",
+    "architecture": "YOLO11s",
+    "source_repo": "local_finetuned_from:https://huggingface.co/leeyunjai/yolo11-firedetect",
+    "checkpoint_filename": "E03_yolo11s_fire_smoke_finetuned_640_best.pt",
+    "revision": "finetuned_30ep_640",
+    "sha256": "0c2c689ecce34f4c9baf5a3c5561523f882e47e71f76d6fc1acdca0de0aab1bf",
+    "file_size_mb": 18.266,
+    "num_parameters": 9428566,
+    "raw_class_mapping": {
+      "0": "fire",
+      "1": "smoke"
+    },
+    "raw_to_canonical_id": {
+      "0": 0,
+      "1": 1
+    },
+    "missing_canonical_classes": [],
+    "compatible": true,
+    "license": "Not specified in model card"
+  },
+  "inference": {
+    "timestamp_utc": "2026-12-09T16:11:50.738502+00:00",
+    "checkpoint_path": "C:\\project\\orbro_techassign\\models\\finetuned\\E03_yolo11s_fire_smoke_finetuned_640_best.pt",
+    "device": "cuda:0",
+    "imgsz": 640,
+    "batch_size": 1,
+    "nms_iou_threshold": 0.7,
+    "raw_conf_threshold": 0.001,
+    "max_det": 300,
+    "seed": 42,
+    "num_images": 1463,
+    "num_raw_predictions": 5212,
+    "unmapped_predictions_skipped": 0,
+    "elapsed_seconds": 98.185,
+    "throughput_fps_wallclock": 14.9
+  },
+  "metrics": {
+    "protocol": {
+      "conf_threshold": 0.25,
+      "eval_iou_threshold": 0.5,
+      "map_iou_thresholds": [
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "ap_interpolation": "COCO-101-point over full ranked predictions",
+      "matching": "class-aware greedy one-to-one (descending confidence)"
+    },
+    "counts": {
+      "total_images": 1463,
+      "total_ground_truths": 1511,
+      "total_raw_predictions": 5212,
+      "total_predictions_at_conf": 1480
+    },
+    "micro": {
+      "tp": 1244,
+      "fp": 236,
+      "fn": 267,
+      "precision": 0.840541,
+      "recall": 0.823296,
+      "f1": 0.831829
+    },
+    "macro": {
+      "precision": 0.840336,
+      "recall": 0.825379,
+      "f1": 0.831954,
+      "mAP50": 0.848884,
+      "mAP50_95": 0.587121
+    },
+    "per_class": {
+      "fire": {
+        "class_id": 0,
+        "gt_count": 782,
+        "pred_count_at_conf": 719,
+        "raw_pred_count": 2285,
+        "tp": 599,
+        "fp": 120,
+        "fn": 183,
+        "precision": 0.833102,
+        "recall": 0.765985,
+        "f1": 0.798135,
+        "ap50": 0.789689,
+        "ap50_95": 0.529971,
+        "ap_by_iou": {
+          "0.50": 0.789689,
+          "0.55": 0.763085,
+          "0.60": 0.727558,
+          "0.65": 0.672955,
+          "0.70": 0.633412,
+          "0.75": 0.579344,
+          "0.80": 0.48145,
+          "0.85": 0.369328,
+          "0.90": 0.224941,
+          "0.95": 0.057949
+        }
+      },
+      "smoke": {
+        "class_id": 1,
+        "gt_count": 729,
+        "pred_count_at_conf": 761,
+        "raw_pred_count": 2927,
+        "tp": 645,
+        "fp": 116,
+        "fn": 84,
+        "precision": 0.847569,
+        "recall": 0.884774,
+        "f1": 0.865772,
+        "ap50": 0.908079,
+        "ap50_95": 0.644272,
+        "ap_by_iou": {
+          "0.50": 0.908079,
+          "0.55": 0.890094,
+          "0.60": 0.860095,
+          "0.65": 0.820374,
+          "0.70": 0.754087,
+          "0.75": 0.671031,
+          "0.80": 0.58399,
+          "0.85": 0.474851,
+          "0.90": 0.331294,
+          "0.95": 0.148823
+        }
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "fire",
+        "smoke",
+        "background"
+      ],
+      "rows_meaning": "ground_truth",
+      "cols_meaning": "predicted",
+      "matrix": [
+        [
+          599,
+          0,
+          183
+        ],
+        [
+          0,
+          645,
+          84
+        ],
+        [
+          120,
+          116,
+          0
+        ]
+      ]
+    },
+    "by_object_size": {
+      "pixel_area": {
+        "small": {
+          "gt_count": 51,
+          "tp": 0,
+          "fp": 2,
+          "fn": 51,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "mAP50": 0.036176
+        },
+        "medium": {
+          "gt_count": 136,
+          "tp": 60,
+          "fp": 30,
+          "fn": 76,
+          "precision": 0.666667,
+          "recall": 0.441176,
+          "f1": 0.530973,
+          "mAP50": 0.466759
+        },
+        "large": {
+          "gt_count": 1324,
+          "tp": 1166,
+          "fp": 222,
+          "fn": 158,
+          "precision": 0.840058,
+          "recall": 0.880665,
+          "f1": 0.859882,
+          "mAP50": 0.893782
+        }
+      },
+      "area_ratio": {
+        "small": {
+          "gt_count": 399,
+          "tp": 255,
+          "fp": 49,
+          "fn": 144,
+          "precision": 0.838816,
+          "recall": 0.639098,
+          "f1": 0.725462,
+          "mAP50": 0.674498
+        },
+        "medium": {
+          "gt_count": 276,
+          "tp": 203,
+          "fp": 74,
+          "fn": 73,
+          "precision": 0.732852,
+          "recall": 0.735507,
+          "f1": 0.734177,
+          "mAP50": 0.627141
+        },
+        "large": {
+          "gt_count": 836,
+          "tp": 753,
+          "fp": 146,
+          "fn": 83,
+          "precision": 0.837597,
+          "recall": 0.900718,
+          "f1": 0.868012,
+          "mAP50": 0.887602
+        }
+      }
+    }
+  }
+}

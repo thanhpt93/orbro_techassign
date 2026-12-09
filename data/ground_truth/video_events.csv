@@ -1,0 +1,12 @@
+video_id,event_id,class_name,start_sec,end_sec
+factory1.mp4,f1_smoke_1,smoke,2.25,8.04
+factory1.mp4,f1_fire_1,fire,2.75,8.04
+factory2.mp4,f2_smoke_1,smoke,2.25,8.04
+factory2.mp4,f2_fire_1,fire,4.25,8.04
+factory3.mp4,f3_smoke_1,smoke,11.00,15.04
+factory3.mp4,f3_fire_1,fire,11.25,15.04
+phone1.mp4,p1_fire_1,fire,0.00,52.27
+phone2.mp4,p2_smoke_1,smoke,0.00,16.00
+phone2.mp4,p2_fire_1,fire,0.00,92.65
+phone3.mp4,p3_fire_1,fire,28.00,109.58
+phone4.mp4,p4_smoke_1,smoke,0.00,28.61

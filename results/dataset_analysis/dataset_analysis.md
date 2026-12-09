@@ -1,7 +1,7 @@
 # Dataset Audit & Quality Validation Report
 
-- **Generated (UTC):** `2026-12-09T03:09:36.856204+00:00`
-- **Raw Dataset Root:** `C:\Users\admin\Documents`
+- **Generated (UTC):** `2026-12-09T13:09:10.175899+00:00`
+- **Raw Dataset Root:** `C:\project\orbro_techassign\data\raw\fire&smoke`
 - **Canonical Classes:** `{0: 'fire', 1: 'smoke'}`
 
 ## 1. Split Overview

@@ -1,0 +1,1248 @@
+config_name,model_label,method_name,video_id,class_name,start_frame,end_frame,start_sec,end_sec,duration_sec,active_frames,peak_confidence
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory1.mp4,fire,95,97,3.958,4.083,0.125,3,0.2873
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory1.mp4,fire,102,192,4.25,8.042,3.792,91,0.8072
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory1.mp4,smoke,128,192,5.333,8.042,2.708,65,0.8345
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory2.mp4,fire,102,192,4.25,8.042,3.792,91,0.7611
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory2.mp4,smoke,67,71,2.792,3.0,0.208,5,0.4073
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory2.mp4,smoke,74,192,3.083,8.042,4.958,119,0.7883
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,fire,105,360,4.375,15.042,10.667,256,0.8852
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,0,0,0.0,0.042,0.042,1,0.2547
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,9,9,0.375,0.417,0.042,1,0.2562
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,11,11,0.458,0.5,0.042,1,0.2568
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,13,13,0.542,0.583,0.042,1,0.2685
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,19,19,0.792,0.833,0.042,1,0.2501
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,21,21,0.875,0.917,0.042,1,0.27
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,24,24,1.0,1.042,0.042,1,0.258
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,262,262,10.917,10.958,0.042,1,0.25
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,282,282,11.75,11.792,0.042,1,0.2517
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,284,294,11.833,12.292,0.458,11,0.3902
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,factory3.mp4,smoke,299,360,12.458,15.042,2.583,62,0.8535
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,0,102,0.0,3.434,3.434,103,0.8379
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,104,106,3.467,3.567,0.1,3,0.5142
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,108,110,3.601,3.701,0.1,3,0.67
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,112,116,3.734,3.901,0.167,5,0.7523
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,118,124,3.934,4.167,0.233,7,0.7555
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,126,128,4.201,4.301,0.1,3,0.7267
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,130,173,4.334,5.801,1.467,44,0.8411
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,175,177,5.834,5.934,0.1,3,0.6965
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,179,187,5.968,6.268,0.3,9,0.5748
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,189,192,6.301,6.434,0.133,4,0.7106
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,194,236,6.468,7.901,1.434,43,0.7745
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,238,289,7.935,9.668,1.734,52,0.8214
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,291,300,9.702,10.035,0.333,10,0.5795
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,302,344,10.068,11.502,1.434,43,0.7999
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,346,500,11.535,16.703,5.167,155,0.8522
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,502,570,16.736,19.037,2.3,69,0.8604
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,572,604,19.07,20.17,1.1,33,0.8454
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,606,624,20.203,20.837,0.633,19,0.8312
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,628,630,20.937,21.037,0.1,3,0.5761
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,632,675,21.07,22.537,1.467,44,0.8666
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,677,745,22.57,24.871,2.3,69,0.8688
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,748,1083,24.938,36.139,11.202,336,0.8557
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1086,1090,36.206,36.373,0.167,5,0.8014
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1092,1104,36.406,36.839,0.433,13,0.7512
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1106,1120,36.873,37.373,0.5,15,0.7094
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1122,1150,37.406,38.373,0.967,29,0.6527
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1152,1160,38.406,38.706,0.3,9,0.5128
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1162,1168,38.74,38.973,0.233,7,0.6581
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1170,1213,39.007,40.473,1.467,44,0.7692
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1215,1272,40.507,42.44,1.934,58,0.7834
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1274,1334,42.474,44.507,2.034,61,0.6516
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1336,1341,44.541,44.741,0.2,6,0.4372
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1343,1348,44.774,44.974,0.2,6,0.3941
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1350,1352,45.008,45.108,0.1,3,0.4876
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1354,1356,45.141,45.241,0.1,3,0.3306
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1358,1360,45.274,45.374,0.1,3,0.4931
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1362,1366,45.408,45.574,0.167,5,0.5041
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1369,1370,45.641,45.708,0.067,2,0.3485
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1372,1376,45.741,45.908,0.167,5,0.3681
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1378,1378,45.941,45.974,0.033,1,0.3406
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1383,1389,46.108,46.341,0.233,7,0.4653
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1392,1392,46.408,46.441,0.033,1,0.3083
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1394,1406,46.474,46.908,0.433,13,0.5507
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1408,1412,46.941,47.108,0.167,5,0.5121
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1414,1414,47.141,47.175,0.033,1,0.5392
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1416,1417,47.208,47.275,0.067,2,0.4022
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1419,1422,47.308,47.441,0.133,4,0.4377
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1424,1439,47.475,48.008,0.533,16,0.4677
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1441,1441,48.041,48.075,0.033,1,0.4079
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1443,1455,48.108,48.541,0.433,13,0.4903
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1457,1465,48.575,48.875,0.3,9,0.5048
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1468,1471,48.941,49.075,0.133,4,0.3443
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1473,1487,49.108,49.608,0.5,15,0.4825
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1489,1497,49.642,49.942,0.3,9,0.514
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1499,1499,49.975,50.008,0.033,1,0.3028
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1503,1504,50.108,50.175,0.067,2,0.4144
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1508,1511,50.275,50.408,0.133,4,0.558
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1513,1514,50.442,50.508,0.067,2,0.417
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1516,1518,50.542,50.642,0.1,3,0.4153
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1520,1532,50.675,51.109,0.433,13,0.5622
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1534,1541,51.142,51.409,0.267,8,0.5379
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1543,1549,51.442,51.675,0.233,7,0.6232
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,fire,1551,1567,51.709,52.275,0.567,17,0.7085
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,smoke,0,24,0.0,0.833,0.833,25,0.467
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,smoke,27,58,0.9,1.967,1.067,32,0.5517
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,smoke,63,97,2.1,3.267,1.167,35,0.7238
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone1.mp4,smoke,1567,1567,52.242,52.275,0.033,1,0.3453
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,0,2,0.0,0.1,0.1,3,0.3981
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,5,6,0.167,0.233,0.067,2,0.5267
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,8,9,0.267,0.333,0.067,2,0.6874
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,11,16,0.367,0.567,0.2,6,0.7383
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,18,18,0.6,0.633,0.033,1,0.3676
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,20,20,0.667,0.7,0.033,1,0.4227
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,23,23,0.767,0.8,0.033,1,0.4476
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,27,31,0.9,1.067,0.167,5,0.7364
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,33,42,1.1,1.434,0.333,10,0.7707
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,46,48,1.534,1.634,0.1,3,0.4073
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,52,54,1.734,1.834,0.1,3,0.7333
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,56,64,1.867,2.167,0.3,9,0.7569
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,66,69,2.2,2.334,0.133,4,0.6723
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,71,76,2.367,2.567,0.2,6,0.4745
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,78,89,2.6,3.0,0.4,12,0.7365
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,91,92,3.034,3.1,0.067,2,0.5363
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,95,95,3.167,3.2,0.033,1,0.3241
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,98,100,3.267,3.367,0.1,3,0.5331
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,102,102,3.401,3.434,0.033,1,0.3739
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,111,117,3.7,3.934,0.233,7,0.742
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,119,125,3.967,4.201,0.233,7,0.7249
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,128,130,4.267,4.367,0.1,3,0.5991
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,132,150,4.401,5.034,0.633,19,0.8354
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,152,153,5.067,5.134,0.067,2,0.5782
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,155,168,5.167,5.634,0.467,14,0.7976
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,170,173,5.667,5.801,0.133,4,0.6029
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,175,178,5.834,5.967,0.133,4,0.7478
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,180,183,6.001,6.134,0.133,4,0.4645
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,185,195,6.168,6.534,0.367,11,0.732
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,197,208,6.567,6.968,0.4,12,0.5661
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,210,211,7.001,7.068,0.067,2,0.5045
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,214,271,7.134,9.068,1.934,58,0.858
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,273,274,9.101,9.168,0.067,2,0.5395
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,277,281,9.235,9.401,0.167,5,0.6298
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,283,284,9.435,9.501,0.067,2,0.7055
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,288,294,9.601,9.835,0.233,7,0.5691
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,296,296,9.868,9.901,0.033,1,0.4501
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,300,300,10.001,10.035,0.033,1,0.5513
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,302,304,10.068,10.168,0.1,3,0.4355
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,306,310,10.201,10.368,0.167,5,0.7339
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,312,314,10.401,10.501,0.1,3,0.7507
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,317,326,10.568,10.901,0.333,10,0.7261
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,328,335,10.935,11.202,0.267,8,0.7997
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,337,368,11.235,12.302,1.067,32,0.7995
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,370,372,12.335,12.435,0.1,3,0.5906
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,374,375,12.468,12.535,0.067,2,0.4956
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,377,377,12.568,12.602,0.033,1,0.4296
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,380,380,12.668,12.702,0.033,1,0.3364
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,382,382,12.735,12.768,0.033,1,0.3627
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,384,389,12.802,13.002,0.2,6,0.755
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,391,403,13.035,13.468,0.433,13,0.67
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,405,407,13.502,13.602,0.1,3,0.5843
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,409,413,13.635,13.802,0.167,5,0.6513
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,415,417,13.835,13.935,0.1,3,0.6755
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,420,421,14.002,14.069,0.067,2,0.4119
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,424,434,14.135,14.502,0.367,11,0.4907
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,436,436,14.535,14.569,0.033,1,0.6449
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,438,439,14.602,14.669,0.067,2,0.5772
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,443,443,14.769,14.802,0.033,1,0.344
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,445,445,14.835,14.869,0.033,1,0.5757
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,447,447,14.902,14.935,0.033,1,0.2752
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,449,452,14.969,15.102,0.133,4,0.3751
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,460,460,15.335,15.369,0.033,1,0.2839
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,464,464,15.469,15.502,0.033,1,0.4687
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,468,468,15.602,15.635,0.033,1,0.5331
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,470,478,15.669,15.969,0.3,9,0.7465
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,480,483,16.002,16.135,0.133,4,0.7777
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,486,495,16.202,16.536,0.333,10,0.8283
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,499,499,16.636,16.669,0.033,1,0.3749
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,501,517,16.702,17.269,0.567,17,0.7316
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,519,525,17.302,17.536,0.233,7,0.5314
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,527,536,17.569,17.902,0.333,10,0.6939
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,538,538,17.936,17.969,0.033,1,0.4432
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,540,540,18.002,18.036,0.033,1,0.5526
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,542,604,18.069,20.169,2.1,63,0.7882
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,609,1137,20.303,37.938,17.636,529,0.883
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1139,1142,37.972,38.105,0.133,4,0.7862
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1144,1203,38.138,40.139,2.0,60,0.8652
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1205,1205,40.172,40.205,0.033,1,0.4461
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1208,1208,40.272,40.305,0.033,1,0.3462
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1210,1420,40.339,47.373,7.034,211,0.8451
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1422,1487,47.406,49.607,2.2,66,0.8599
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1489,1649,49.64,55.007,5.367,161,0.8753
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1651,1666,55.041,55.574,0.533,16,0.7918
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1668,1671,55.607,55.741,0.133,4,0.6363
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1674,1941,55.807,64.742,8.935,268,0.8479
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1943,1984,64.775,66.176,1.4,42,0.8371
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1986,1993,66.209,66.476,0.267,8,0.8006
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,1996,2008,66.542,66.976,0.433,13,0.8459
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2010,2013,67.009,67.142,0.133,4,0.5025
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2015,2028,67.176,67.642,0.467,14,0.7053
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2030,2056,67.676,68.576,0.9,27,0.8534
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2058,2060,68.609,68.709,0.1,3,0.7016
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2064,2065,68.809,68.876,0.067,2,0.5795
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2067,2080,68.909,69.376,0.467,14,0.8542
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2082,2085,69.409,69.543,0.133,4,0.6578
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2087,2088,69.576,69.643,0.067,2,0.4138
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2092,2093,69.743,69.809,0.067,2,0.7244
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2095,2096,69.843,69.909,0.067,2,0.5778
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2099,2102,69.976,70.109,0.133,4,0.7511
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2111,2112,70.376,70.443,0.067,2,0.6209
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2115,2115,70.509,70.543,0.033,1,0.4833
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2121,2121,70.709,70.743,0.033,1,0.346
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2134,2135,71.143,71.21,0.067,2,0.6263
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2139,2141,71.309,71.41,0.1,3,0.4822
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2146,2146,71.543,71.576,0.033,1,0.4026
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2148,2148,71.609,71.643,0.033,1,0.2528
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2150,2156,71.676,71.91,0.233,7,0.5975
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2158,2158,71.943,71.976,0.033,1,0.4039
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2162,2164,72.076,72.176,0.1,3,0.5854
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2167,2169,72.243,72.343,0.1,3,0.4263
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2171,2179,72.376,72.676,0.3,9,0.5385
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2186,2187,72.876,72.943,0.067,2,0.5061
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2189,2192,72.976,73.11,0.133,4,0.63
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2201,2203,73.376,73.476,0.1,3,0.4935
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2205,2206,73.51,73.576,0.067,2,0.3764
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2210,2210,73.677,73.71,0.033,1,0.5576
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2212,2212,73.743,73.777,0.033,1,0.4534
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2214,2215,73.81,73.877,0.067,2,0.3986
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2217,2221,73.91,74.077,0.167,5,0.5634
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2223,2226,74.11,74.243,0.133,4,0.6794
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2231,2231,74.377,74.41,0.033,1,0.4143
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2234,2234,74.477,74.51,0.033,1,0.4642
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2236,2236,74.543,74.577,0.033,1,0.2567
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2243,2244,74.777,74.843,0.067,2,0.4468
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2246,2247,74.877,74.943,0.067,2,0.4907
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2249,2253,74.977,75.143,0.167,5,0.4173
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2255,2273,75.177,75.81,0.633,19,0.7437
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2275,2275,75.843,75.877,0.033,1,0.2792
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2281,2282,76.043,76.11,0.067,2,0.3238
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2285,2287,76.177,76.277,0.1,3,0.5358
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2289,2298,76.31,76.644,0.333,10,0.6462
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2300,2301,76.677,76.744,0.067,2,0.4786
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2303,2306,76.777,76.91,0.133,4,0.486
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2308,2308,76.944,76.977,0.033,1,0.2696
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2310,2310,77.01,77.044,0.033,1,0.4406
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2312,2314,77.077,77.177,0.1,3,0.5724
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2316,2320,77.21,77.377,0.167,5,0.4373
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2322,2322,77.41,77.444,0.033,1,0.2892
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2325,2325,77.51,77.544,0.033,1,0.3994
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2328,2332,77.61,77.777,0.167,5,0.3198
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2335,2337,77.844,77.944,0.1,3,0.5063
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2340,2340,78.01,78.044,0.033,1,0.3177
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2342,2354,78.077,78.51,0.433,13,0.7528
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2356,2356,78.544,78.577,0.033,1,0.28
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2358,2361,78.611,78.744,0.133,4,0.452
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2364,2377,78.811,79.277,0.467,14,0.6444
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2379,2403,79.311,80.144,0.833,25,0.7728
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2405,2416,80.177,80.577,0.4,12,0.7295
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2418,2422,80.611,80.777,0.167,5,0.637
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2424,2427,80.811,80.944,0.133,4,0.6141
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2429,2431,80.978,81.077,0.1,3,0.5099
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2433,2433,81.111,81.144,0.033,1,0.3052
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2435,2439,81.177,81.344,0.167,5,0.6174
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2441,2454,81.377,81.844,0.467,14,0.7765
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2456,2460,81.878,82.044,0.167,5,0.719
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2462,2467,82.078,82.278,0.2,6,0.6244
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2469,2480,82.311,82.711,0.4,12,0.6076
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2483,2487,82.778,82.944,0.167,5,0.6145
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2489,2489,82.978,83.011,0.033,1,0.4644
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2491,2492,83.044,83.111,0.067,2,0.3912
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2495,2505,83.178,83.544,0.367,11,0.6912
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2507,2507,83.578,83.611,0.033,1,0.3391
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2512,2516,83.745,83.911,0.167,5,0.4346
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2518,2520,83.945,84.045,0.1,3,0.5889
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2522,2522,84.078,84.111,0.033,1,0.6086
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2527,2550,84.245,85.045,0.8,24,0.6461
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2552,2552,85.078,85.111,0.033,1,0.4188
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2555,2556,85.178,85.245,0.067,2,0.4252
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2561,2561,85.378,85.411,0.033,1,0.3511
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2564,2568,85.478,85.645,0.167,5,0.6166
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2570,2577,85.678,85.945,0.267,8,0.6516
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2581,2581,86.045,86.078,0.033,1,0.3174
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2585,2586,86.178,86.245,0.067,2,0.4343
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2588,2598,86.278,86.645,0.367,11,0.5894
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2603,2606,86.778,86.912,0.133,4,0.54
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2608,2608,86.945,86.978,0.033,1,0.5834
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2612,2613,87.078,87.145,0.067,2,0.4293
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2620,2621,87.345,87.412,0.067,2,0.5217
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2623,2624,87.445,87.512,0.067,2,0.2903
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2627,2640,87.578,88.045,0.467,14,0.8205
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2642,2646,88.078,88.245,0.167,5,0.7042
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2648,2754,88.278,91.846,3.567,107,0.8244
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2772,2773,92.412,92.479,0.067,2,0.5189
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,fire,2775,2776,92.512,92.579,0.067,2,0.3611
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,18,18,0.6,0.633,0.033,1,0.3549
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,81,81,2.7,2.734,0.033,1,0.2583
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,89,91,2.967,3.067,0.1,3,0.5914
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,93,93,3.1,3.134,0.033,1,0.3792
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,95,107,3.167,3.6,0.433,13,0.4224
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,124,128,4.134,4.301,0.167,5,0.6223
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,130,131,4.334,4.401,0.067,2,0.347
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,134,134,4.467,4.501,0.033,1,0.2935
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,136,138,4.534,4.634,0.1,3,0.313
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,145,145,4.834,4.867,0.033,1,0.2707
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,154,154,5.134,5.167,0.033,1,0.4336
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,411,411,13.702,13.735,0.033,1,0.3593
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,468,468,15.602,15.635,0.033,1,0.2824
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,539,539,17.969,18.002,0.033,1,0.2699
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,566,567,18.869,18.936,0.067,2,0.3679
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,569,570,18.969,19.036,0.067,2,0.3507
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,572,576,19.069,19.236,0.167,5,0.3721
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,585,586,19.503,19.569,0.067,2,0.3488
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,588,588,19.603,19.636,0.033,1,0.2524
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2097,2097,69.909,69.943,0.033,1,0.2502
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2610,2614,87.012,87.178,0.167,5,0.4359
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2617,2619,87.245,87.345,0.1,3,0.389
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2623,2623,87.445,87.478,0.033,1,0.2918
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2630,2630,87.678,87.712,0.033,1,0.2777
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2633,2652,87.778,88.445,0.667,20,0.4622
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2660,2660,88.678,88.712,0.033,1,0.3669
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2669,2669,88.978,89.012,0.033,1,0.2543
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2671,2671,89.045,89.079,0.033,1,0.2693
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2673,2676,89.112,89.245,0.133,4,0.4454
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2685,2685,89.512,89.545,0.033,1,0.3554
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2689,2689,89.645,89.679,0.033,1,0.2991
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2698,2699,89.945,90.012,0.067,2,0.3184
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2732,2732,91.079,91.112,0.033,1,0.28
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone2.mp4,smoke,2749,2762,91.646,92.112,0.467,14,0.6263
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,7,8,0.233,0.3,0.067,2,0.3487
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,22,22,0.734,0.767,0.033,1,0.3474
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,26,38,0.867,1.3,0.433,13,0.7024
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,45,45,1.5,1.534,0.033,1,0.3879
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,58,58,1.934,1.967,0.033,1,0.284
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,60,61,2.0,2.067,0.067,2,0.3142
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,63,63,2.1,2.134,0.033,1,0.425
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,65,65,2.167,2.2,0.033,1,0.4719
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,81,121,2.7,4.067,1.367,41,0.7513
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,123,124,4.101,4.167,0.067,2,0.3364
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,127,128,4.234,4.301,0.067,2,0.6121
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,133,133,4.434,4.467,0.033,1,0.2802
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,139,153,4.634,5.134,0.5,15,0.6332
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,252,252,8.401,8.435,0.033,1,0.5986
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,263,263,8.768,8.801,0.033,1,0.2851
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,266,266,8.868,8.901,0.033,1,0.3883
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,269,269,8.968,9.002,0.033,1,0.3841
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,272,272,9.068,9.102,0.033,1,0.28
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,281,284,9.368,9.502,0.133,4,0.6669
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,286,286,9.535,9.568,0.033,1,0.2638
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,288,294,9.602,9.835,0.233,7,0.6579
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,300,300,10.002,10.035,0.033,1,0.2615
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,305,308,10.168,10.302,0.133,4,0.5251
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,310,315,10.335,10.535,0.2,6,0.5485
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,319,320,10.635,10.702,0.067,2,0.5618
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,323,324,10.768,10.835,0.067,2,0.385
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,332,332,11.069,11.102,0.033,1,0.6042
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,341,341,11.369,11.402,0.033,1,0.2805
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,344,348,11.469,11.635,0.167,5,0.5204
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,351,351,11.702,11.735,0.033,1,0.3972
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,353,388,11.769,12.969,1.2,36,0.7933
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,390,390,13.002,13.036,0.033,1,0.3833
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,394,394,13.136,13.169,0.033,1,0.303
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,400,400,13.336,13.369,0.033,1,0.2633
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,402,403,13.402,13.469,0.067,2,0.3383
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,407,407,13.569,13.602,0.033,1,0.2837
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,415,416,13.836,13.902,0.067,2,0.3605
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,419,419,13.969,14.002,0.033,1,0.2506
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,421,429,14.036,14.336,0.3,9,0.6145
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,431,431,14.369,14.402,0.033,1,0.2979
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,434,458,14.469,15.303,0.833,25,0.7949
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,460,460,15.336,15.369,0.033,1,0.333
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,462,474,15.403,15.836,0.433,13,0.7074
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,479,480,15.969,16.036,0.067,2,0.6357
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,489,490,16.303,16.369,0.067,2,0.4565
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,493,494,16.436,16.503,0.067,2,0.6488
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,497,498,16.569,16.636,0.067,2,0.3517
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,509,510,16.97,17.036,0.067,2,0.3065
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,514,517,17.136,17.27,0.133,4,0.4454
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,521,521,17.37,17.403,0.033,1,0.2737
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,524,526,17.47,17.57,0.1,3,0.5726
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,533,549,17.77,18.336,0.567,17,0.7012
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,553,555,18.436,18.536,0.1,3,0.5775
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,558,558,18.603,18.636,0.033,1,0.3278
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,560,562,18.67,18.77,0.1,3,0.5867
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,564,564,18.803,18.836,0.033,1,0.402
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,567,567,18.903,18.937,0.033,1,0.27
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,572,572,19.07,19.103,0.033,1,0.6601
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,575,575,19.17,19.203,0.033,1,0.491
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,582,583,19.403,19.47,0.067,2,0.3929
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,598,604,19.937,20.17,0.233,7,0.3797
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,608,608,20.27,20.303,0.033,1,0.2809
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,613,616,20.437,20.57,0.133,4,0.4351
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,618,630,20.603,21.037,0.433,13,0.4188
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,632,644,21.07,21.504,0.433,13,0.425
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,671,674,22.37,22.504,0.133,4,0.5769
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,678,680,22.604,22.704,0.1,3,0.6621
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,684,690,22.804,23.037,0.233,7,0.599
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,692,705,23.07,23.537,0.467,14,0.6939
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,709,711,23.637,23.737,0.1,3,0.5006
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,713,740,23.771,24.704,0.934,28,0.7006
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,742,819,24.738,27.338,2.6,78,0.7465
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,821,824,27.371,27.505,0.133,4,0.4465
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,829,845,27.638,28.205,0.567,17,0.6427
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,847,869,28.238,29.005,0.767,23,0.6647
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,871,871,29.038,29.072,0.033,1,0.4036
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,873,898,29.105,29.972,0.867,26,0.6375
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,903,903,30.105,30.138,0.033,1,0.3619
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,905,912,30.172,30.438,0.267,8,0.7953
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,914,914,30.472,30.505,0.033,1,0.4576
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,916,919,30.538,30.672,0.133,4,0.7446
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,922,923,30.738,30.805,0.067,2,0.336
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,926,926,30.872,30.905,0.033,1,0.6942
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,933,935,31.105,31.205,0.1,3,0.6537
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,938,940,31.272,31.372,0.1,3,0.3915
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,944,944,31.472,31.505,0.033,1,0.3907
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,946,946,31.539,31.572,0.033,1,0.3239
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,948,948,31.605,31.639,0.033,1,0.3371
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,950,963,31.672,32.139,0.467,14,0.6258
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,968,968,32.272,32.305,0.033,1,0.312
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,970,976,32.339,32.572,0.233,7,0.4117
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,979,980,32.639,32.705,0.067,2,0.5024
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,984,984,32.806,32.839,0.033,1,0.3229
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,987,996,32.906,33.239,0.333,10,0.5856
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,999,1005,33.306,33.539,0.233,7,0.4992
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1007,1035,33.572,34.539,0.967,29,0.7019
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1037,1038,34.572,34.639,0.067,2,0.3425
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1040,1040,34.672,34.706,0.033,1,0.2509
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1043,1048,34.773,34.973,0.2,6,0.4918
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1051,1051,35.039,35.073,0.033,1,0.2884
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1053,1053,35.106,35.139,0.033,1,0.2871
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1056,1057,35.206,35.273,0.067,2,0.3098
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1064,1071,35.473,35.739,0.267,8,0.5522
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1073,1073,35.773,35.806,0.033,1,0.5484
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1075,1075,35.839,35.873,0.033,1,0.2537
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1078,1079,35.939,36.006,0.067,2,0.4505
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1081,1084,36.039,36.173,0.133,4,0.5113
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1086,1087,36.206,36.273,0.067,2,0.3959
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1090,1090,36.339,36.373,0.033,1,0.341
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1093,1096,36.439,36.573,0.133,4,0.4623
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1098,1102,36.606,36.773,0.167,5,0.5938
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1104,1106,36.806,36.906,0.1,3,0.591
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1108,1109,36.94,37.006,0.067,2,0.5624
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1112,1112,37.073,37.106,0.033,1,0.2913
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1115,1126,37.173,37.573,0.4,12,0.7505
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1128,1128,37.606,37.64,0.033,1,0.3729
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1130,1133,37.673,37.806,0.133,4,0.4845
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1135,1140,37.84,38.04,0.2,6,0.4694
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1145,1150,38.173,38.373,0.2,6,0.6585
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1152,1152,38.406,38.44,0.033,1,0.445
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1161,1162,38.706,38.773,0.067,2,0.2629
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1166,1166,38.873,38.906,0.033,1,0.3369
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1169,1169,38.973,39.007,0.033,1,0.5325
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1179,1179,39.307,39.34,0.033,1,0.2936
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1192,1193,39.74,39.807,0.067,2,0.4057
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1196,1196,39.873,39.907,0.033,1,0.2793
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1200,1204,40.007,40.173,0.167,5,0.5946
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1206,1212,40.207,40.44,0.233,7,0.5666
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1214,1222,40.473,40.773,0.3,9,0.784
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1224,1228,40.807,40.974,0.167,5,0.6812
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1231,1238,41.04,41.307,0.267,8,0.5288
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1241,1253,41.374,41.807,0.433,13,0.5327
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1255,1264,41.84,42.174,0.333,10,0.6514
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1267,1268,42.24,42.307,0.067,2,0.5185
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1270,1270,42.34,42.374,0.033,1,0.3932
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1278,1278,42.607,42.64,0.033,1,0.3233
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1280,1291,42.674,43.074,0.4,12,0.6502
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1294,1294,43.141,43.174,0.033,1,0.6331
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1296,1301,43.207,43.407,0.2,6,0.5033
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1305,1305,43.507,43.541,0.033,1,0.2685
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1307,1344,43.574,44.841,1.267,38,0.7424
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1346,1346,44.874,44.907,0.033,1,0.4489
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1348,1349,44.941,45.008,0.067,2,0.4648
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1351,1353,45.041,45.141,0.1,3,0.5205
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1355,1370,45.174,45.708,0.533,16,0.6188
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1372,1377,45.741,45.941,0.2,6,0.4656
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1380,1380,46.008,46.041,0.033,1,0.2662
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1382,1386,46.074,46.241,0.167,5,0.4244
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1389,1389,46.308,46.341,0.033,1,0.6049
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1391,1391,46.374,46.408,0.033,1,0.3595
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1394,1399,46.474,46.674,0.2,6,0.5291
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1401,1403,46.708,46.808,0.1,3,0.5285
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1405,1410,46.841,47.041,0.2,6,0.6033
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1412,1437,47.075,47.941,0.867,26,0.7258
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1439,1461,47.975,48.741,0.767,23,0.7304
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1463,1463,48.775,48.808,0.033,1,0.2949
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1465,1468,48.842,48.975,0.133,4,0.6794
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1471,1472,49.041,49.108,0.067,2,0.3906
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1474,1493,49.142,49.808,0.667,20,0.6856
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1495,1505,49.842,50.208,0.367,11,0.6758
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1508,1509,50.275,50.342,0.067,2,0.3403
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1511,1514,50.375,50.508,0.133,4,0.655
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1516,1517,50.542,50.608,0.067,2,0.4558
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1519,1519,50.642,50.675,0.033,1,0.3383
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1522,1523,50.742,50.808,0.067,2,0.6209
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1526,1526,50.875,50.908,0.033,1,0.3139
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1528,1533,50.942,51.142,0.2,6,0.7002
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1535,1535,51.175,51.209,0.033,1,0.2546
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1537,1553,51.242,51.809,0.567,17,0.742
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1555,1563,51.842,52.142,0.3,9,0.6878
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1565,1568,52.175,52.309,0.133,4,0.4156
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1570,1572,52.342,52.442,0.1,3,0.4981
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1575,1577,52.509,52.609,0.1,3,0.419
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1579,1581,52.642,52.742,0.1,3,0.3604
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1583,1583,52.776,52.809,0.033,1,0.3998
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1585,1585,52.842,52.875,0.033,1,0.3808
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1587,1613,52.909,53.809,0.9,27,0.8306
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1615,1749,53.842,58.343,4.501,135,0.8678
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1751,1754,58.376,58.51,0.133,4,0.8668
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1756,1779,58.543,59.343,0.8,24,0.8591
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1781,1781,59.377,59.41,0.033,1,0.358
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1783,1784,59.443,59.51,0.067,2,0.7104
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1786,1899,59.543,63.344,3.801,114,0.8768
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,1901,2012,63.377,67.111,3.734,112,0.8492
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2014,2046,67.144,68.245,1.1,33,0.7869
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2048,2154,68.278,71.845,3.567,107,0.824
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2156,2169,71.879,72.345,0.467,14,0.7337
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2171,2193,72.379,73.146,0.767,23,0.8369
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2195,2233,73.179,74.479,1.3,39,0.8202
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2235,2305,74.512,76.879,2.367,71,0.8012
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2307,2354,76.913,78.513,1.6,48,0.8282
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2360,2380,78.68,79.38,0.7,21,0.7504
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2382,2387,79.413,79.613,0.2,6,0.556
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2389,2390,79.647,79.713,0.067,2,0.4264
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2392,2425,79.747,80.88,1.134,34,0.7396
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2427,2429,80.913,81.014,0.1,3,0.7634
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2431,2436,81.047,81.247,0.2,6,0.6624
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2438,2450,81.28,81.714,0.433,13,0.7607
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2452,2473,81.747,82.48,0.733,22,0.8051
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2475,2478,82.514,82.647,0.133,4,0.5345
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2480,2496,82.68,83.247,0.567,17,0.739
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2498,2502,83.281,83.447,0.167,5,0.5372
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2504,2504,83.481,83.514,0.033,1,0.5293
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2507,2516,83.581,83.914,0.333,10,0.7868
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2520,2525,84.014,84.214,0.2,6,0.6843
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2528,2528,84.281,84.314,0.033,1,0.6569
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2532,2532,84.414,84.447,0.033,1,0.4092
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2534,2538,84.481,84.647,0.167,5,0.7739
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2540,2568,84.681,85.648,0.967,29,0.8108
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2570,2570,85.681,85.714,0.033,1,0.4884
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2572,2582,85.748,86.114,0.367,11,0.8097
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2585,2585,86.181,86.214,0.033,1,0.715
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2588,2589,86.281,86.348,0.067,2,0.458
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2592,2592,86.414,86.448,0.033,1,0.337
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2596,2596,86.548,86.581,0.033,1,0.582
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2598,2598,86.614,86.648,0.033,1,0.2577
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2600,2614,86.681,87.181,0.5,15,0.7975
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2616,2625,87.215,87.548,0.333,10,0.727
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2628,2633,87.615,87.815,0.2,6,0.6692
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2636,2636,87.881,87.915,0.033,1,0.5304
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2638,2638,87.948,87.981,0.033,1,0.3735
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2640,2640,88.015,88.048,0.033,1,0.2614
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2642,2643,88.081,88.148,0.067,2,0.2774
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2647,2648,88.248,88.315,0.067,2,0.6586
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2650,2658,88.348,88.648,0.3,9,0.7223
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2661,2661,88.715,88.748,0.033,1,0.3594
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2663,2669,88.781,89.015,0.233,7,0.7512
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2672,2675,89.082,89.215,0.133,4,0.57
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2684,2684,89.482,89.515,0.033,1,0.3673
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2686,2686,89.548,89.582,0.033,1,0.5604
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2688,2688,89.615,89.648,0.033,1,0.5489
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2691,2693,89.715,89.815,0.1,3,0.5775
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2695,2704,89.848,90.182,0.333,10,0.7207
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2709,2717,90.315,90.615,0.3,9,0.8438
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2719,2719,90.648,90.682,0.033,1,0.2748
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2724,2727,90.815,90.949,0.133,4,0.7258
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2732,2755,91.082,91.882,0.8,24,0.8193
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2758,2775,91.949,92.549,0.6,18,0.8262
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2777,2788,92.582,92.982,0.4,12,0.7395
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2790,2796,93.016,93.249,0.233,7,0.6664
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2798,2801,93.282,93.416,0.133,4,0.4809
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2804,2809,93.482,93.682,0.2,6,0.7457
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2811,2812,93.716,93.782,0.067,2,0.7138
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2815,2828,93.849,94.316,0.467,14,0.7075
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2833,2833,94.449,94.482,0.033,1,0.2635
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2846,2850,94.882,95.049,0.167,5,0.7048
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2852,2852,95.082,95.116,0.033,1,0.2734
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2855,2856,95.183,95.249,0.067,2,0.5842
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2858,2859,95.282,95.349,0.067,2,0.4998
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2863,2866,95.449,95.583,0.133,4,0.6657
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2868,2871,95.616,95.749,0.133,4,0.6093
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2873,2873,95.783,95.816,0.033,1,0.2793
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2880,2880,96.016,96.049,0.033,1,0.6582
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2882,2885,96.083,96.216,0.133,4,0.5675
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2888,2964,96.283,98.85,2.567,77,0.8561
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2968,2969,98.95,99.017,0.067,2,0.3094
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2971,2972,99.05,99.117,0.067,2,0.3945
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2974,2981,99.15,99.417,0.267,8,0.6792
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2983,2985,99.45,99.55,0.1,3,0.5466
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2989,2990,99.65,99.717,0.067,2,0.3782
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,2992,2993,99.75,99.817,0.067,2,0.3883
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3002,3003,100.083,100.15,0.067,2,0.3442
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3005,3005,100.183,100.217,0.033,1,0.2586
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3008,3009,100.283,100.35,0.067,2,0.5666
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3014,3015,100.483,100.55,0.067,2,0.3309
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3023,3029,100.784,101.017,0.233,7,0.7588
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3031,3041,101.05,101.417,0.367,11,0.7358
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3043,3043,101.45,101.484,0.033,1,0.3576
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3046,3085,101.55,102.884,1.334,40,0.8434
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3087,3104,102.917,103.517,0.6,18,0.8255
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3106,3136,103.551,104.584,1.034,31,0.8248
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3139,3144,104.651,104.851,0.2,6,0.6915
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3146,3147,104.884,104.951,0.067,2,0.461
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3153,3159,105.118,105.351,0.233,7,0.7172
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3163,3166,105.451,105.584,0.133,4,0.4215
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3173,3179,105.784,106.018,0.233,7,0.4857
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3183,3185,106.118,106.218,0.1,3,0.512
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3187,3187,106.251,106.284,0.033,1,0.2857
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3192,3193,106.418,106.484,0.067,2,0.6125
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3195,3196,106.518,106.584,0.067,2,0.6776
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3198,3199,106.618,106.684,0.067,2,0.6621
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3203,3203,106.784,106.818,0.033,1,0.4742
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3216,3222,107.218,107.451,0.233,7,0.5942
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3224,3224,107.485,107.518,0.033,1,0.3388
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3227,3228,107.585,107.651,0.067,2,0.319
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3235,3235,107.851,107.885,0.033,1,0.3042
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3237,3240,107.918,108.051,0.133,4,0.4809
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3245,3248,108.185,108.318,0.133,4,0.4398
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3250,3251,108.351,108.418,0.067,2,0.3375
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3256,3258,108.551,108.651,0.1,3,0.5421
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3262,3262,108.751,108.785,0.033,1,0.4626
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3264,3264,108.818,108.851,0.033,1,0.26
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3266,3266,108.885,108.918,0.033,1,0.2947
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3270,3276,109.018,109.252,0.233,7,0.5661
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,fire,3278,3283,109.285,109.485,0.2,6,0.6358
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,43,43,1.434,1.467,0.033,1,0.2738
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,90,91,3.001,3.067,0.067,2,0.2937
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,479,479,15.969,16.003,0.033,1,0.6704
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,513,513,17.103,17.136,0.033,1,0.2527
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,921,924,30.705,30.838,0.133,4,0.6367
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,927,927,30.905,30.939,0.033,1,0.3287
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,931,931,31.038,31.072,0.033,1,0.6962
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,934,935,31.139,31.205,0.067,2,0.3196
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,937,937,31.238,31.272,0.033,1,0.2557
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,942,943,31.405,31.472,0.067,2,0.5299
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1161,1163,38.706,38.806,0.1,3,0.3912
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1165,1168,38.84,38.973,0.133,4,0.4297
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1170,1171,39.007,39.073,0.067,2,0.4061
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1173,1173,39.106,39.14,0.033,1,0.4282
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1193,1195,39.773,39.873,0.1,3,0.5489
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1197,1199,39.907,40.007,0.1,3,0.6041
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1226,1226,40.873,40.907,0.033,1,0.4638
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1265,1265,42.174,42.207,0.033,1,0.3008
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1301,1301,43.374,43.407,0.033,1,0.2903
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1612,1620,53.742,54.042,0.3,9,0.5399
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,1921,1921,64.044,64.077,0.033,1,0.2889
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2179,2180,72.645,72.712,0.067,2,0.318
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2487,2487,82.914,82.947,0.033,1,0.3297
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2509,2509,83.647,83.681,0.033,1,0.2664
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2512,2512,83.747,83.781,0.033,1,0.2907
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2526,2526,84.214,84.247,0.033,1,0.2565
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2528,2544,84.281,84.847,0.567,17,0.6514
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2549,2551,84.981,85.081,0.1,3,0.3152
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,2967,2967,98.916,98.95,0.033,1,0.2989
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,3123,3123,104.117,104.151,0.033,1,0.2669
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone3.mp4,smoke,3189,3189,106.318,106.351,0.033,1,0.2664
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,280,280,9.335,9.368,0.033,1,0.3462
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,284,285,9.468,9.535,0.067,2,0.3427
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,290,290,9.668,9.702,0.033,1,0.3701
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,298,298,9.935,9.968,0.033,1,0.2773
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,300,301,10.002,10.068,0.067,2,0.3141
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,400,400,13.336,13.369,0.033,1,0.2679
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,402,402,13.402,13.436,0.033,1,0.2878
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,fire,405,405,13.502,13.536,0.033,1,0.298
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,1,7,0.033,0.267,0.233,7,0.6319
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,22,23,0.734,0.8,0.067,2,0.3038
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,36,37,1.2,1.267,0.067,2,0.3685
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,39,39,1.3,1.334,0.033,1,0.2579
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,59,64,1.967,2.167,0.2,6,0.5005
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,67,67,2.234,2.267,0.033,1,0.3233
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,87,87,2.901,2.934,0.033,1,0.3433
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,89,89,2.967,3.001,0.033,1,0.2736
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,91,91,3.034,3.067,0.033,1,0.3128
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,93,99,3.1,3.334,0.233,7,0.4723
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,101,102,3.367,3.434,0.067,2,0.3513
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,105,108,3.501,3.634,0.133,4,0.4227
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,114,115,3.801,3.867,0.067,2,0.3056
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,268,276,8.935,9.235,0.3,9,0.4141
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,347,347,11.569,11.602,0.033,1,0.2564
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,505,505,16.836,16.869,0.033,1,0.5102
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,512,513,17.07,17.136,0.067,2,0.294
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,517,517,17.236,17.27,0.033,1,0.269
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,523,523,17.436,17.47,0.033,1,0.2544
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,525,525,17.503,17.536,0.033,1,0.2506
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,535,540,17.836,18.036,0.2,6,0.576
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,543,558,18.103,18.636,0.533,16,0.6046
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,560,565,18.67,18.87,0.2,6,0.5776
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,569,603,18.97,20.137,1.167,35,0.7086
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,605,605,20.17,20.203,0.033,1,0.2695
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,647,647,21.57,21.604,0.033,1,0.268
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,658,659,21.937,22.004,0.067,2,0.278
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,661,683,22.037,22.804,0.767,23,0.6458
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,685,687,22.837,22.937,0.1,3,0.4233
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,689,699,22.971,23.337,0.367,11,0.5855
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,710,710,23.671,23.704,0.033,1,0.2591
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,712,713,23.737,23.804,0.067,2,0.2779
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,729,742,24.304,24.771,0.467,14,0.4996
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,744,744,24.804,24.837,0.033,1,0.3378
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,748,752,24.938,25.104,0.167,5,0.4498
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,755,765,25.171,25.538,0.367,11,0.5763
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,772,772,25.738,25.771,0.033,1,0.2558
+E02_baseline_single_frame,E02 Baseline (YOLO11s @ 0.25/0.25),single_frame,phone4.mp4,smoke,786,792,26.204,26.438,0.233,7,0.5432
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory1.mp4,fire,102,192,4.25,8.042,3.792,91,0.8873
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory2.mp4,fire,104,192,4.333,8.042,3.708,89,0.9238
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory2.mp4,smoke,78,78,3.25,3.292,0.042,1,0.4348
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory2.mp4,smoke,86,90,3.583,3.792,0.208,5,0.5824
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory2.mp4,smoke,92,92,3.833,3.875,0.042,1,0.4064
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory2.mp4,smoke,94,106,3.917,4.458,0.542,13,0.8009
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory3.mp4,fire,105,105,4.375,4.417,0.042,1,0.6312
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory3.mp4,fire,107,287,4.458,12.0,7.542,181,0.8163
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory3.mp4,fire,289,294,12.042,12.292,0.25,6,0.6328
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory3.mp4,fire,296,323,12.333,13.5,1.167,28,0.8633
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory3.mp4,fire,326,338,13.583,14.125,0.542,13,0.8078
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,factory3.mp4,fire,340,359,14.167,15.0,0.833,20,0.8058
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,143,143,4.768,4.801,0.033,1,0.5409
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,330,330,11.002,11.035,0.033,1,0.6921
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,360,360,12.002,12.035,0.033,1,0.471
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,362,363,12.069,12.135,0.067,2,0.5156
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,537,537,17.903,17.936,0.033,1,0.4419
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,540,540,18.003,18.036,0.033,1,0.6043
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,851,851,28.371,28.405,0.033,1,0.4771
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,890,890,29.672,29.705,0.033,1,0.7312
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,900,900,30.005,30.038,0.033,1,0.6068
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,920,920,30.672,30.705,0.033,1,0.798
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,922,922,30.738,30.772,0.033,1,0.7831
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,928,931,30.939,31.072,0.133,4,0.6915
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,938,938,31.272,31.305,0.033,1,0.7721
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,940,941,31.339,31.405,0.067,2,0.747
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,944,944,31.472,31.505,0.033,1,0.6948
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,946,946,31.539,31.572,0.033,1,0.6123
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,949,950,31.639,31.705,0.067,2,0.6707
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,972,972,32.405,32.439,0.033,1,0.7268
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,976,976,32.539,32.572,0.033,1,0.4155
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,992,992,33.072,33.106,0.033,1,0.5643
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,998,998,33.272,33.306,0.033,1,0.4598
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1011,1011,33.706,33.739,0.033,1,0.8149
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1034,1035,34.472,34.539,0.067,2,0.6057
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1054,1054,35.139,35.173,0.033,1,0.5473
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1093,1094,36.439,36.506,0.067,2,0.5107
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1099,1099,36.639,36.673,0.033,1,0.4559
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1186,1186,39.54,39.573,0.033,1,0.5937
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1243,1243,41.44,41.474,0.033,1,0.6524
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone1.mp4,fire,1260,1260,42.007,42.04,0.033,1,0.5835
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,123,123,4.101,4.134,0.033,1,0.4684
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,230,230,7.668,7.701,0.033,1,0.47
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,239,239,7.968,8.001,0.033,1,0.5866
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,655,655,21.836,21.87,0.033,1,0.7658
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,1011,1011,33.705,33.738,0.033,1,0.4339
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,1522,1522,50.74,50.773,0.033,1,0.6023
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,1529,1529,50.974,51.007,0.033,1,0.793
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,1537,1537,51.24,51.274,0.033,1,0.4955
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,1760,1760,58.675,58.708,0.033,1,0.8021
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,1875,1875,62.508,62.542,0.033,1,0.766
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,2689,2689,89.645,89.679,0.033,1,0.8643
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,2695,2695,89.845,89.879,0.033,1,0.4776
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,fire,2698,2698,89.945,89.979,0.033,1,0.4244
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone2.mp4,smoke,1642,1642,54.741,54.774,0.033,1,0.3691
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,1336,1336,44.541,44.574,0.033,1,0.5849
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,1932,1932,64.411,64.444,0.033,1,0.4393
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,1962,1962,65.411,65.444,0.033,1,0.4806
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,1971,1971,65.711,65.744,0.033,1,0.4132
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2000,2000,66.678,66.711,0.033,1,0.5126
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2007,2007,66.911,66.945,0.033,1,0.479
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2079,2079,69.312,69.345,0.033,1,0.5965
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2081,2082,69.378,69.445,0.067,2,0.5757
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2089,2089,69.645,69.678,0.033,1,0.7279
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2290,2290,76.346,76.379,0.033,1,0.5703
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2322,2322,77.413,77.446,0.033,1,0.5341
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2324,2325,77.48,77.546,0.067,2,0.5212
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2328,2328,77.613,77.646,0.033,1,0.4017
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2434,2434,81.147,81.18,0.033,1,0.456
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2703,2703,90.115,90.148,0.033,1,0.4299
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2769,2769,92.315,92.349,0.033,1,0.5408
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2912,2912,97.083,97.116,0.033,1,0.6073
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2921,2921,97.383,97.416,0.033,1,0.6291
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2926,2926,97.55,97.583,0.033,1,0.4835
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2940,2940,98.016,98.05,0.033,1,0.5873
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,fire,2949,2949,98.316,98.35,0.033,1,0.557
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,smoke,159,164,5.301,5.501,0.2,6,0.7065
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,smoke,210,210,7.001,7.035,0.033,1,0.4623
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,smoke,219,222,7.301,7.435,0.133,4,0.5249
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,smoke,922,922,30.738,30.772,0.033,1,0.4241
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone3.mp4,smoke,924,924,30.805,30.838,0.033,1,0.4654
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,7,7,0.233,0.267,0.033,1,0.3917
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,85,88,2.834,2.967,0.133,4,0.6648
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,90,90,3.001,3.034,0.033,1,0.571
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,92,94,3.067,3.167,0.1,3,0.456
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,96,108,3.2,3.634,0.433,13,0.6836
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,486,486,16.203,16.236,0.033,1,0.3908
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,488,488,16.269,16.303,0.033,1,0.353
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,490,508,16.336,16.97,0.633,19,0.5969
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,511,527,17.036,17.603,0.567,17,0.7254
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,530,530,17.67,17.703,0.033,1,0.3721
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,533,533,17.77,17.803,0.033,1,0.4314
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,543,543,18.103,18.136,0.033,1,0.3512
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,564,564,18.803,18.836,0.033,1,0.3854
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,569,569,18.97,19.003,0.033,1,0.3657
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,572,572,19.07,19.103,0.033,1,0.402
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,582,584,19.403,19.503,0.1,3,0.3833
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,587,587,19.57,19.603,0.033,1,0.4071
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,597,603,19.903,20.137,0.233,7,0.5027
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,622,623,20.737,20.803,0.067,2,0.3591
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,634,634,21.137,21.17,0.033,1,0.386
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,638,639,21.27,21.337,0.067,2,0.3934
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,642,643,21.404,21.47,0.067,2,0.3994
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,645,648,21.504,21.637,0.133,4,0.5755
+E04_finetuned_single_frame,E04 Fine-Tuned (0.40/0.35),single_frame,phone4.mp4,smoke,670,673,22.337,22.47,0.133,4,0.4635
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,factory1.mp4,fire,103,192,4.292,8.042,3.75,90,0.8072
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,factory1.mp4,smoke,132,192,5.5,8.042,2.542,61,0.8345
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,factory2.mp4,fire,106,192,4.417,8.042,3.625,87,0.7611
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,factory2.mp4,smoke,71,192,2.958,8.042,5.083,122,0.7883
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,factory3.mp4,fire,109,360,4.542,15.042,10.5,252,0.8852
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,factory3.mp4,smoke,287,360,11.958,15.042,3.083,74,0.8535
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,4,102,0.133,3.434,3.301,99,0.8379
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,104,106,3.467,3.567,0.1,3,0.5142
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,108,110,3.601,3.701,0.1,3,0.67
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,112,128,3.734,4.301,0.567,17,0.7555
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,130,173,4.334,5.801,1.467,44,0.8411
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,175,177,5.834,5.934,0.1,3,0.6965
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,179,187,5.968,6.268,0.3,9,0.5748
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,189,192,6.301,6.434,0.133,4,0.7106
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,194,500,6.468,16.703,10.235,307,0.8522
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,502,570,16.736,19.037,2.3,69,0.8604
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,572,604,19.07,20.17,1.1,33,0.8454
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,606,624,20.203,20.837,0.633,19,0.8312
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,626,626,20.87,20.903,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,628,630,20.937,21.037,0.1,3,0.5761
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,632,675,21.07,22.537,1.467,44,0.8666
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,677,745,22.57,24.871,2.3,69,0.8688
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,747,1083,24.904,36.139,11.235,337,0.8557
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1085,1090,36.173,36.373,0.2,6,0.8014
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1092,1104,36.406,36.839,0.433,13,0.7512
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1106,1150,36.873,38.373,1.5,45,0.7094
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1152,1160,38.406,38.706,0.3,9,0.5128
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1162,1272,38.74,42.44,3.701,111,0.7834
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1274,1348,42.474,44.974,2.5,75,0.6516
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1350,1356,45.008,45.241,0.233,7,0.4876
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1358,1360,45.274,45.374,0.1,3,0.4931
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1362,1366,45.408,45.574,0.167,5,0.5041
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1368,1376,45.608,45.908,0.3,9,0.3681
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1378,1378,45.941,45.974,0.033,1,0.3406
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1380,1380,46.008,46.041,0.033,1,0.1655
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1382,1417,46.074,47.275,1.2,36,0.5507
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1419,1441,47.308,48.075,0.767,23,0.4677
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1443,1465,48.108,48.875,0.767,23,0.5048
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1467,1497,48.908,49.942,1.033,31,0.514
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1499,1518,49.975,50.642,0.667,20,0.558
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1520,1549,50.675,51.675,1.0,30,0.6232
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,fire,1551,1567,51.709,52.275,0.567,17,0.7085
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,smoke,4,60,0.133,2.034,1.9,57,0.5517
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,smoke,62,98,2.067,3.301,1.234,37,0.7238
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,smoke,100,100,3.334,3.367,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone1.mp4,smoke,102,102,3.401,3.434,0.033,1,0.165
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,6,6,0.2,0.233,0.033,1,0.2848
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,8,16,0.267,0.567,0.3,9,0.7383
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,18,18,0.6,0.633,0.033,1,0.3676
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,20,20,0.667,0.7,0.033,1,0.4227
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,22,23,0.733,0.8,0.067,2,0.4476
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,29,44,0.967,1.5,0.533,16,0.7707
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,46,48,1.534,1.634,0.1,3,0.4073
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,50,54,1.667,1.834,0.167,5,0.7333
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,56,69,1.867,2.334,0.467,14,0.7569
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,71,89,2.367,3.0,0.633,19,0.7365
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,91,92,3.034,3.1,0.067,2,0.5363
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,94,96,3.134,3.234,0.1,3,0.3241
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,98,100,3.267,3.367,0.1,3,0.5331
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,102,102,3.401,3.434,0.033,1,0.3739
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,104,104,3.467,3.5,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,115,117,3.834,3.934,0.1,3,0.6838
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,119,126,3.967,4.234,0.267,8,0.7249
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,128,130,4.267,4.367,0.1,3,0.5991
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,132,153,4.401,5.134,0.733,22,0.8354
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,155,173,5.167,5.801,0.633,19,0.7976
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,175,178,5.834,5.967,0.133,4,0.7478
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,180,183,6.001,6.134,0.133,4,0.4645
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,185,195,6.168,6.534,0.367,11,0.732
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,197,212,6.567,7.101,0.533,16,0.5661
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,214,271,7.134,9.068,1.934,58,0.858
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,273,274,9.101,9.168,0.067,2,0.5395
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,276,281,9.201,9.401,0.2,6,0.6298
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,283,284,9.435,9.501,0.067,2,0.7055
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,286,294,9.535,9.835,0.3,9,0.5691
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,296,296,9.868,9.901,0.033,1,0.4501
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,298,300,9.935,10.035,0.1,3,0.5513
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,302,326,10.068,10.901,0.833,25,0.7507
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,328,335,10.935,11.202,0.267,8,0.7997
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,337,368,11.235,12.302,1.067,32,0.7995
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,370,372,12.335,12.435,0.1,3,0.5906
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,374,375,12.468,12.535,0.067,2,0.4956
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,377,377,12.568,12.602,0.033,1,0.4296
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,379,382,12.635,12.768,0.133,4,0.3627
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,384,407,12.802,13.602,0.8,24,0.755
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,409,417,13.635,13.935,0.3,9,0.6755
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,419,421,13.969,14.069,0.1,3,0.4119
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,423,434,14.102,14.502,0.4,12,0.4907
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,436,436,14.535,14.569,0.033,1,0.6449
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,438,439,14.602,14.669,0.067,2,0.5772
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,441,441,14.702,14.735,0.033,1,0.1778
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,443,443,14.769,14.802,0.033,1,0.344
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,445,445,14.835,14.869,0.033,1,0.5757
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,447,447,14.902,14.935,0.033,1,0.2752
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,450,452,15.002,15.102,0.1,3,0.3751
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,454,454,15.135,15.169,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,456,456,15.202,15.235,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,472,483,15.735,16.135,0.4,12,0.7777
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,485,495,16.169,16.536,0.367,11,0.8283
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,497,497,16.569,16.602,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,499,499,16.636,16.669,0.033,1,0.3749
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,501,517,16.702,17.269,0.567,17,0.7316
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,519,525,17.302,17.536,0.233,7,0.5314
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,527,540,17.569,18.036,0.467,14,0.6939
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,542,604,18.069,20.169,2.1,63,0.7882
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,606,606,20.203,20.236,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,608,1206,20.269,40.239,19.969,599,0.883
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1208,1208,40.272,40.305,0.033,1,0.3462
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1210,1420,40.339,47.373,7.034,211,0.8451
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1422,1487,47.406,49.607,2.2,66,0.8599
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1489,1649,49.64,55.007,5.367,161,0.8753
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1651,1666,55.041,55.574,0.533,16,0.7918
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1668,1671,55.607,55.741,0.133,4,0.6363
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1673,1941,55.774,64.742,8.968,269,0.8479
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,1943,2008,64.775,66.976,2.2,66,0.8459
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2010,2013,67.009,67.142,0.133,4,0.5025
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2015,2060,67.176,68.709,1.534,46,0.8534
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2062,2062,68.743,68.776,0.033,1,0.1219
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2064,2080,68.809,69.376,0.567,17,0.8542
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2082,2085,69.409,69.543,0.133,4,0.6578
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2087,2088,69.576,69.643,0.067,2,0.4138
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2090,2090,69.676,69.709,0.033,1,0.1688
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2092,2096,69.743,69.909,0.167,5,0.7244
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2099,2103,69.976,70.143,0.167,5,0.7511
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2105,2105,70.176,70.209,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2141,2141,71.376,71.41,0.033,1,0.4822
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2143,2143,71.443,71.476,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2148,2148,71.609,71.643,0.033,1,0.2528
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2152,2156,71.743,71.91,0.167,5,0.5975
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2158,2158,71.943,71.976,0.033,1,0.4039
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2160,2160,72.01,72.043,0.033,1,0.2329
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2162,2164,72.076,72.176,0.1,3,0.5854
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2167,2179,72.243,72.676,0.433,13,0.5385
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2181,2181,72.71,72.743,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2183,2183,72.776,72.81,0.033,1,0.1176
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2191,2192,73.043,73.11,0.067,2,0.63
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2194,2194,73.143,73.176,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2196,2196,73.21,73.243,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2206,2206,73.543,73.576,0.033,1,0.3205
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2208,2208,73.61,73.643,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2210,2212,73.677,73.777,0.1,3,0.5576
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2214,2227,73.81,74.277,0.467,14,0.6794
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2229,2231,74.31,74.41,0.1,3,0.4143
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2249,2253,74.977,75.143,0.167,5,0.4173
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2255,2273,75.177,75.81,0.633,19,0.7437
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2275,2275,75.843,75.877,0.033,1,0.2792
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2277,2277,75.91,75.943,0.033,1,0.1762
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2279,2282,75.977,76.11,0.133,4,0.3238
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2287,2306,76.243,76.91,0.667,20,0.6462
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2308,2314,76.944,77.177,0.233,7,0.5724
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2316,2320,77.21,77.377,0.167,5,0.4373
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2322,2322,77.41,77.444,0.033,1,0.2892
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2324,2325,77.477,77.544,0.067,2,0.3994
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2327,2332,77.577,77.777,0.2,6,0.3198
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2334,2338,77.81,77.977,0.167,5,0.5063
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2340,2340,78.01,78.044,0.033,1,0.3177
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2342,2361,78.077,78.744,0.667,20,0.7528
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2363,2403,78.777,80.144,1.367,41,0.7728
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2405,2416,80.177,80.577,0.4,12,0.7295
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2418,2422,80.611,80.777,0.167,5,0.637
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2424,2427,80.811,80.944,0.133,4,0.6141
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2429,2460,80.978,82.044,1.067,32,0.7765
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2462,2467,82.078,82.278,0.2,6,0.6244
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2469,2480,82.311,82.711,0.4,12,0.6076
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2482,2487,82.744,82.944,0.2,6,0.6145
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2489,2489,82.978,83.011,0.033,1,0.4644
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2491,2492,83.044,83.111,0.067,2,0.3912
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2494,2505,83.144,83.544,0.4,12,0.6912
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2507,2507,83.578,83.611,0.033,1,0.3391
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2509,2510,83.644,83.711,0.067,2,0.2025
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2512,2516,83.745,83.911,0.167,5,0.4346
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2518,2522,83.945,84.111,0.167,5,0.6086
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2524,2525,84.145,84.211,0.067,2,0.2115
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2527,2552,84.245,85.111,0.867,26,0.6461
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2554,2557,85.145,85.278,0.133,4,0.4252
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2567,2577,85.578,85.945,0.367,11,0.6516
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2579,2581,85.978,86.078,0.1,3,0.3174
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2583,2583,86.112,86.145,0.033,1,0.1365
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2589,2599,86.311,86.678,0.367,11,0.5894
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2601,2601,86.712,86.745,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2603,2609,86.778,87.012,0.233,7,0.5834
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2611,2613,87.045,87.145,0.1,3,0.4293
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2627,2646,87.578,88.245,0.667,20,0.8205
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2648,2754,88.278,91.846,3.567,107,0.8244
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2756,2756,91.879,91.912,0.033,1,0.1857
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,fire,2758,2758,91.946,91.979,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,95,107,3.167,3.6,0.433,13,0.4224
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,109,109,3.634,3.667,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,111,111,3.7,3.734,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,128,131,4.267,4.401,0.133,4,0.347
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,133,138,4.434,4.634,0.2,6,0.313
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,140,140,4.667,4.701,0.033,1,0.1863
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,572,578,19.069,19.303,0.233,7,0.3721
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,580,580,19.336,19.369,0.033,1,0.1334
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2614,2623,87.145,87.478,0.333,10,0.408
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2636,2652,87.878,88.445,0.567,17,0.4622
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2654,2654,88.478,88.512,0.033,1,0.2363
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2656,2656,88.545,88.578,0.033,1,0.2488
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2675,2676,89.179,89.245,0.067,2,0.4454
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2678,2678,89.279,89.312,0.033,1,0.1644
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2680,2680,89.345,89.379,0.033,1,0.1086
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2753,2762,91.779,92.112,0.333,10,0.6263
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2764,2764,92.146,92.179,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone2.mp4,smoke,2766,2766,92.212,92.246,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,29,38,0.967,1.3,0.333,10,0.7024
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,40,40,1.334,1.367,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,42,42,1.4,1.434,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,65,66,2.167,2.234,0.067,2,0.4719
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,85,125,2.834,4.201,1.367,41,0.7513
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,127,128,4.234,4.301,0.067,2,0.6121
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,130,130,4.334,4.367,0.033,1,0.1911
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,142,153,4.734,5.134,0.4,12,0.6332
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,155,155,5.168,5.201,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,157,157,5.234,5.268,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,286,286,9.535,9.568,0.033,1,0.2638
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,288,294,9.602,9.835,0.233,7,0.6579
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,296,296,9.868,9.902,0.033,1,0.2167
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,298,298,9.935,9.968,0.033,1,0.1881
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,300,300,10.002,10.035,0.033,1,0.2615
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,308,308,10.268,10.302,0.033,1,0.4907
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,310,315,10.335,10.535,0.2,6,0.5485
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,317,320,10.568,10.702,0.133,4,0.5618
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,322,324,10.735,10.835,0.1,3,0.385
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,347,348,11.569,11.635,0.067,2,0.5204
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,350,351,11.669,11.735,0.067,2,0.3972
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,353,388,11.769,12.969,1.2,36,0.7933
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,390,391,13.002,13.069,0.067,2,0.3833
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,393,394,13.102,13.169,0.067,2,0.303
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,422,429,14.069,14.336,0.267,8,0.6145
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,431,431,14.369,14.402,0.033,1,0.2979
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,433,458,14.436,15.303,0.867,26,0.7949
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,460,474,15.336,15.836,0.5,15,0.7074
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,476,476,15.869,15.903,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,478,480,15.936,16.036,0.1,3,0.6357
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,497,500,16.569,16.703,0.133,4,0.3517
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,516,517,17.203,17.27,0.067,2,0.4454
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,519,519,17.303,17.336,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,521,521,17.37,17.403,0.033,1,0.2737
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,523,526,17.436,17.57,0.133,4,0.5726
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,537,549,17.903,18.336,0.433,13,0.7012
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,551,551,18.37,18.403,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,553,555,18.436,18.536,0.1,3,0.5775
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,557,562,18.57,18.77,0.2,6,0.5867
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,564,565,18.803,18.87,0.067,2,0.402
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,567,567,18.903,18.937,0.033,1,0.27
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,569,569,18.97,19.003,0.033,1,0.118
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,602,604,20.07,20.17,0.1,3,0.3015
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,606,609,20.203,20.337,0.133,4,0.2809
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,616,616,20.537,20.57,0.033,1,0.3202
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,618,644,20.603,21.504,0.9,27,0.425
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,646,646,21.537,21.57,0.033,1,0.1634
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,648,648,21.604,21.637,0.033,1,0.1701
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,678,690,22.604,23.037,0.433,13,0.6621
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,692,711,23.07,23.737,0.667,20,0.6939
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,713,740,23.771,24.704,0.934,28,0.7006
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,742,825,24.738,27.538,2.8,84,0.7465
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,827,827,27.571,27.605,0.033,1,0.1633
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,829,869,27.638,29.005,1.367,41,0.6647
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,871,898,29.038,29.972,0.933,28,0.6375
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,900,900,30.005,30.038,0.033,1,0.2267
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,902,912,30.072,30.438,0.367,11,0.7953
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,914,920,30.472,30.705,0.233,7,0.7446
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,922,923,30.738,30.805,0.067,2,0.336
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,925,926,30.838,30.905,0.067,2,0.6942
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,939,941,31.305,31.405,0.1,3,0.3915
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,943,946,31.439,31.572,0.133,4,0.3907
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,948,948,31.605,31.639,0.033,1,0.3371
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,951,964,31.705,32.172,0.467,14,0.6258
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,966,966,32.205,32.239,0.033,1,0.2317
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,968,968,32.272,32.305,0.033,1,0.312
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,970,976,32.339,32.572,0.233,7,0.4117
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,978,980,32.605,32.705,0.1,3,0.5024
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,982,982,32.739,32.772,0.033,1,0.2401
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,984,984,32.806,32.839,0.033,1,0.3229
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,988,996,32.939,33.239,0.3,9,0.5856
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,998,1038,33.272,34.639,1.367,41,0.7019
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1040,1040,34.672,34.706,0.033,1,0.2509
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1042,1048,34.739,34.973,0.233,7,0.4918
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1050,1051,35.006,35.073,0.067,2,0.2884
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1053,1053,35.106,35.139,0.033,1,0.2871
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1055,1057,35.172,35.273,0.1,3,0.3098
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1068,1073,35.606,35.806,0.2,6,0.5484
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1075,1075,35.839,35.873,0.033,1,0.2537
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1077,1084,35.906,36.173,0.267,8,0.5113
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1086,1088,36.206,36.306,0.1,3,0.3959
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1090,1096,36.339,36.573,0.233,7,0.4623
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1098,1102,36.606,36.773,0.167,5,0.5938
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1104,1106,36.806,36.906,0.1,3,0.591
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1108,1109,36.94,37.006,0.067,2,0.5624
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1111,1126,37.039,37.573,0.533,16,0.7505
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1128,1133,37.606,37.806,0.2,6,0.4845
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1135,1142,37.84,38.106,0.267,8,0.4694
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1144,1152,38.14,38.44,0.3,9,0.6585
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1154,1154,38.473,38.506,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1156,1156,38.54,38.573,0.033,1,0.1265
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1201,1212,40.04,40.44,0.4,12,0.5946
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1214,1253,40.473,41.807,1.334,40,0.784
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1255,1264,41.84,42.174,0.333,10,0.6514
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1266,1270,42.207,42.374,0.167,5,0.5185
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1272,1272,42.407,42.44,0.033,1,0.1329
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1283,1301,42.774,43.407,0.633,19,0.6502
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1303,1303,43.441,43.474,0.033,1,0.1801
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1305,1305,43.507,43.541,0.033,1,0.2685
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1307,1346,43.574,44.907,1.334,40,0.7424
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1348,1353,44.941,45.141,0.2,6,0.5205
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1355,1378,45.174,45.974,0.8,24,0.6188
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1380,1380,46.008,46.041,0.033,1,0.2662
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1382,1386,46.074,46.241,0.167,5,0.4244
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1388,1389,46.274,46.341,0.067,2,0.6049
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1391,1391,46.374,46.408,0.033,1,0.3595
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1393,1399,46.441,46.674,0.233,7,0.5291
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1401,1461,46.708,48.741,2.034,61,0.7304
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1463,1463,48.775,48.808,0.033,1,0.2949
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1465,1472,48.842,49.108,0.267,8,0.6794
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1474,1514,49.142,50.508,1.367,41,0.6856
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1516,1519,50.542,50.675,0.133,4,0.4558
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1521,1523,50.709,50.808,0.1,3,0.6209
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1525,1526,50.842,50.908,0.067,2,0.3139
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1528,1533,50.942,51.142,0.2,6,0.7002
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1535,1535,51.175,51.209,0.033,1,0.2546
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1537,1553,51.242,51.809,0.567,17,0.742
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1555,1572,51.842,52.442,0.6,18,0.6878
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1574,1577,52.475,52.609,0.133,4,0.419
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1579,1585,52.642,52.875,0.233,7,0.3998
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1587,1613,52.909,53.809,0.9,27,0.8306
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1615,1754,53.842,58.51,4.667,140,0.8678
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1756,1779,58.543,59.343,0.8,24,0.8591
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,1781,2012,59.377,67.111,7.735,232,0.8768
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2014,2169,67.144,72.345,5.201,156,0.824
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2171,2305,72.379,76.879,4.501,135,0.8369
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2307,2354,76.913,78.513,1.6,48,0.8282
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2356,2357,78.546,78.613,0.067,2,0.2463
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2359,2390,78.646,79.713,1.067,32,0.7504
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2392,2473,79.747,82.48,2.734,82,0.8051
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2475,2502,82.514,83.447,0.933,28,0.739
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2504,2505,83.481,83.547,0.067,2,0.5293
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2507,2516,83.581,83.914,0.333,10,0.7868
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2518,2525,83.947,84.214,0.267,8,0.6843
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2527,2528,84.247,84.314,0.067,2,0.6569
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2530,2530,84.347,84.381,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2532,2538,84.414,84.647,0.233,7,0.7739
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2540,2568,84.681,85.648,0.967,29,0.8108
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2570,2570,85.681,85.714,0.033,1,0.4884
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2572,2582,85.748,86.114,0.367,11,0.8097
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2584,2585,86.148,86.214,0.067,2,0.715
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2587,2589,86.248,86.348,0.1,3,0.458
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2601,2614,86.715,87.181,0.467,14,0.7975
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2616,2625,87.215,87.548,0.333,10,0.727
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2627,2633,87.581,87.815,0.233,7,0.6692
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2635,2636,87.848,87.915,0.067,2,0.5304
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2638,2643,87.948,88.148,0.2,6,0.3735
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2645,2645,88.181,88.215,0.033,1,0.2292
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2647,2648,88.248,88.315,0.067,2,0.6586
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2650,2658,88.348,88.648,0.3,9,0.7223
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2660,2670,88.681,89.048,0.367,11,0.7512
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2672,2675,89.082,89.215,0.133,4,0.57
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2677,2677,89.248,89.282,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2692,2693,89.748,89.815,0.067,2,0.5775
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2695,2704,89.848,90.182,0.333,10,0.7207
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2706,2706,90.215,90.248,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2708,2717,90.282,90.615,0.333,10,0.8438
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2719,2719,90.648,90.682,0.033,1,0.2748
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2721,2721,90.715,90.748,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2723,2727,90.782,90.949,0.167,5,0.7258
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2732,2788,91.082,92.982,1.9,57,0.8262
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2790,2796,93.016,93.249,0.233,7,0.6664
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2798,2801,93.282,93.416,0.133,4,0.4809
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2803,2812,93.449,93.782,0.333,10,0.7457
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2814,2828,93.816,94.316,0.5,15,0.7075
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2830,2830,94.349,94.382,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2832,2833,94.416,94.482,0.067,2,0.2635
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2850,2850,95.016,95.049,0.033,1,0.585
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2852,2852,95.082,95.116,0.033,1,0.2734
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2854,2856,95.149,95.249,0.1,3,0.5842
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2858,2859,95.282,95.349,0.067,2,0.4998
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2861,2861,95.383,95.416,0.033,1,0.1567
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2863,2866,95.449,95.583,0.133,4,0.6657
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2868,2871,95.616,95.749,0.133,4,0.6093
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2873,2873,95.783,95.816,0.033,1,0.2793
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2875,2875,95.849,95.883,0.033,1,0.1385
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2877,2877,95.916,95.949,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2885,2885,96.183,96.216,0.033,1,0.3624
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2887,2965,96.249,98.883,2.634,79,0.8561
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2967,2969,98.916,99.017,0.1,3,0.3094
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2971,2972,99.05,99.117,0.067,2,0.3945
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2974,2981,99.15,99.417,0.267,8,0.6792
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2983,2985,99.45,99.55,0.1,3,0.5466
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2987,2987,99.583,99.617,0.033,1,0.1799
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,2989,2993,99.65,99.817,0.167,5,0.3883
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3009,3009,100.317,100.35,0.033,1,0.3245
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3011,3011,100.383,100.417,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3027,3029,100.917,101.017,0.1,3,0.5344
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3031,3041,101.05,101.417,0.367,11,0.7358
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3043,3043,101.45,101.484,0.033,1,0.3576
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3045,3085,101.517,102.884,1.367,41,0.8434
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3087,3104,102.917,103.517,0.6,18,0.8255
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3106,3136,103.551,104.584,1.034,31,0.8248
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3138,3147,104.617,104.951,0.333,10,0.6915
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3149,3149,104.984,105.018,0.033,1,0.1076
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3151,3151,105.051,105.084,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3155,3159,105.184,105.351,0.167,5,0.7172
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3161,3166,105.384,105.584,0.2,6,0.4215
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3168,3168,105.618,105.651,0.033,1,0.1471
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3177,3179,105.918,106.018,0.1,3,0.4857
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3181,3181,106.051,106.084,0.033,1,0.1865
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3183,3185,106.118,106.218,0.1,3,0.512
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3187,3187,106.251,106.284,0.033,1,0.2857
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3192,3193,106.418,106.484,0.067,2,0.6125
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3196,3199,106.551,106.684,0.133,4,0.6776
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3201,3201,106.718,106.751,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3203,3203,106.784,106.818,0.033,1,0.4742
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3220,3222,107.351,107.451,0.1,3,0.4327
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3224,3224,107.485,107.518,0.033,1,0.3388
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3226,3228,107.551,107.651,0.1,3,0.319
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3230,3231,107.685,107.751,0.067,2,0.2154
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3240,3240,108.018,108.051,0.033,1,0.3672
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3242,3242,108.085,108.118,0.033,1,0.225
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3244,3248,108.151,108.318,0.167,5,0.4398
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3250,3251,108.351,108.418,0.067,2,0.3375
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3253,3253,108.451,108.485,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3255,3258,108.518,108.651,0.133,4,0.5421
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3264,3266,108.818,108.918,0.1,3,0.2947
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3271,3284,109.052,109.518,0.467,14,0.6358
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,fire,3286,3286,109.552,109.585,0.033,1,0.249
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,927,927,30.905,30.939,0.033,1,0.3287
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,929,929,30.972,31.005,0.033,1,0.1459
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,931,931,31.038,31.072,0.033,1,0.6962
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,943,943,31.439,31.472,0.033,1,0.5299
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1166,1168,38.873,38.973,0.1,3,0.4297
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1170,1171,39.007,39.073,0.067,2,0.4061
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1173,1173,39.106,39.14,0.033,1,0.4282
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1175,1175,39.173,39.207,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1198,1199,39.94,40.007,0.067,2,0.6041
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1201,1201,40.04,40.073,0.033,1,0.1047
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1203,1203,40.107,40.14,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1616,1620,53.876,54.042,0.167,5,0.5399
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1622,1622,54.076,54.109,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,1624,1624,54.142,54.176,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,2531,2545,84.381,84.881,0.5,15,0.6514
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone3.mp4,smoke,2547,2551,84.914,85.081,0.167,5,0.3152
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,5,9,0.167,0.333,0.167,5,0.6319
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,11,11,0.367,0.4,0.033,1,0.231
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,63,64,2.1,2.167,0.067,2,0.5005
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,66,67,2.2,2.267,0.067,2,0.3233
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,69,69,2.3,2.334,0.033,1,0.1305
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,94,99,3.134,3.334,0.2,6,0.4723
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,101,108,3.367,3.634,0.267,8,0.4227
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,110,110,3.667,3.701,0.033,1,0.2298
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,114,116,3.801,3.901,0.1,3,0.3056
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,272,276,9.068,9.235,0.167,5,0.3871
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,278,278,9.268,9.302,0.033,1,0.1207
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,280,280,9.335,9.368,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,539,540,17.97,18.036,0.067,2,0.502
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,542,566,18.07,18.903,0.833,25,0.6046
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,568,606,18.936,20.237,1.3,39,0.7086
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,608,608,20.27,20.303,0.033,1,0.1618
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,663,699,22.104,23.337,1.234,37,0.6458
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,701,701,23.371,23.404,0.033,1,0.2218
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,703,704,23.437,23.504,0.067,2,0.2346
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,733,752,24.437,25.104,0.667,20,0.4996
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,754,765,25.137,25.538,0.4,12,0.5763
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,767,767,25.571,25.604,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,769,769,25.638,25.671,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,790,793,26.338,26.471,0.133,4,0.3671
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,795,795,26.504,26.538,0.033,1,0.0
+E05_E02_k_of_n_5_of_10,E05 (E02 + k_of_n_5_of_10),k_of_n_5_of_10,phone4.mp4,smoke,797,797,26.571,26.604,0.033,1,0.0

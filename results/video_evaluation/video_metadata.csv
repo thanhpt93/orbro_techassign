@@ -1,0 +1,8 @@
+video_id,width,height,orientation,fps,decoded_frames,duration_sec,codec,file_size_mb
+factory1.mp4,1920,1080,landscape,24.0,193,8.042,h264,2.275
+factory2.mp4,1920,1080,landscape,24.0,193,8.042,h264,2.688
+factory3.mp4,1920,1080,landscape,24.0,361,15.042,h264,4.317
+phone1.mp4,1080,1920,portrait,29.995,1568,52.275,hevc,20.195
+phone2.mp4,1080,1920,portrait,29.996,2779,92.646,hevc,35.651
+phone3.mp4,1080,1920,portrait,29.995,3287,109.585,hevc,42.104
+phone4.mp4,1080,1920,portrait,29.995,858,28.605,hevc,11.118

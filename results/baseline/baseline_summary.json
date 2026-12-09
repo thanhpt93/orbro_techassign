@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-08T14:22:48.198972+00:00",
+  "timestamp_utc": "2026-12-09T13:14:50.699534+00:00",
   "split": "val",
   "selection_criterion": "Full 2-class compatibility (fire + smoke) enforced; ranked by highest Validation mAP50-95 (tie-breakers: mAP50, F1, R)",
   "selected_model": {
@@ -7,14 +7,14 @@
     "split": "val",
     "model_id": "yolo11s_fire_smoke",
     "architecture": "YOLO11s",
-    "TP": 433,
-    "FP": 525,
-    "FN": 291,
-    "P": 0.451983,
-    "R": 0.598066,
-    "F1": 0.514863,
-    "mAP50": 0.447581,
-    "mAP50_95": 0.22534
+    "TP": 869,
+    "FP": 1133,
+    "FN": 682,
+    "P": 0.434066,
+    "R": 0.560284,
+    "F1": 0.489164,
+    "mAP50": 0.431919,
+    "mAP50_95": 0.196527
   },
   "candidates": [
     {
@@ -22,28 +22,28 @@
       "split": "val",
       "model_id": "yolov8n_fire_smoke",
       "architecture": "YOLOv8n",
-      "TP": 418,
-      "FP": 467,
-      "FN": 306,
-      "P": 0.472316,
-      "R": 0.577348,
-      "F1": 0.519577,
-      "mAP50": 0.414322,
-      "mAP50_95": 0.214117
+      "TP": 686,
+      "FP": 971,
+      "FN": 865,
+      "P": 0.414001,
+      "R": 0.442295,
+      "F1": 0.427681,
+      "mAP50": 0.318103,
+      "mAP50_95": 0.15802
     },
     {
       "experiment_id": "E02",
       "split": "val",
       "model_id": "yolo11s_fire_smoke",
       "architecture": "YOLO11s",
-      "TP": 433,
-      "FP": 525,
-      "FN": 291,
-      "P": 0.451983,
-      "R": 0.598066,
-      "F1": 0.514863,
-      "mAP50": 0.447581,
-      "mAP50_95": 0.22534
+      "TP": 869,
+      "FP": 1133,
+      "FN": 682,
+      "P": 0.434066,
+      "R": 0.560284,
+      "F1": 0.489164,
+      "mAP50": 0.431919,
+      "mAP50_95": 0.196527
     }
   ]
 }

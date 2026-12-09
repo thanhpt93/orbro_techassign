@@ -1,6 +1,6 @@
 # Phase 08 — Fine-Tuning Report (`E03` YOLO11s)
 
-- **Generated (UTC):** `2026-12-08T16:06:30.509721+00:00`
+- **Generated (UTC):** `2026-12-09T13:16:52.281899+00:00`
 - **Mode:** `full_training` (resumed: `True`)
 - **Base Checkpoint:** `yolo11s_fire_smoke` (`firedetect-11s.pt`)
 - **Finetuned Checkpoint:** `C:\project\orbro_techassign\models\finetuned\E03_yolo11s_fire_smoke_finetuned_640_best.pt` (SHA-256: `0c2c689ecce34f4c...`)
@@ -24,12 +24,12 @@
 
 | Exp | Model | TP | FP | FN | P | R | F1 | mAP50 | mAP50-95 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `E02` | `yolo11s_fire_smoke` (YOLO11s, zero-shot) | 433 | 525 | 291 | 0.4520 | 0.5981 | 0.5149 | 0.4476 | 0.2253 |
-| `E03` | `yolo11s_fire_smoke_finetuned_640` (YOLO11s, fine-tuned) | **618** | **136** | **106** | **0.8196** | **0.8536** | **0.8363** | **0.8366** | **0.5752** |
+| `E02` | `yolo11s_fire_smoke` (YOLO11s, zero-shot) | 869 | 1133 | 682 | 0.4341 | 0.5603 | 0.4892 | 0.4319 | 0.1965 |
+| `E03` | `yolo11s_fire_smoke_finetuned_640` (YOLO11s, fine-tuned) | **1305** | **246** | **246** | **0.8414** | **0.8414** | **0.8414** | **0.8565** | **0.5717** |
 
 ### Per-Class Clean Validation Metrics (`E03`)
 
 | Class | GT | TP | FP | FN | P | R | F1 | AP50 | AP50-95 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `fire` | 213 | 155 | 52 | 58 | 0.7488 | 0.7277 | 0.7381 | 0.7594 | 0.5032 |
-| `smoke` | 511 | 463 | 84 | 48 | 0.8464 | 0.9061 | 0.8752 | 0.9139 | 0.6473 |
+| `fire` | 642 | 510 | 116 | 132 | 0.8147 | 0.7944 | 0.8044 | 0.8225 | 0.5227 |
+| `smoke` | 909 | 795 | 130 | 114 | 0.8595 | 0.8746 | 0.8670 | 0.8905 | 0.6207 |
