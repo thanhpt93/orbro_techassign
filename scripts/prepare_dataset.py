@@ -86,6 +86,14 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Exclude images missing a matching .txt label file from the processed split.",
     )
+    parser.add_argument(
+        "--balance-val-test",
+        action="store_true",
+        help=(
+            "Keep the assigned Train split unchanged and move group-atomic clusters from the "
+            "unused Test split into Val so Val and Test have balanced image counts with zero leakage."
+        ),
+    )
     return parser
 
 
@@ -133,6 +141,7 @@ def main(argv: list[str] | None = None) -> int:
             group_overrides_csv=args.group_overrides,
             generate_plots=not args.skip_plots,
             exclude_missing_labels=args.exclude_missing_labels,
+            balance_val_test=args.balance_val_test,
         )
         summary = split_result["summary"]
         logger.info("Split status: %s | Manifest hash: %s", summary["status"], summary["manifest_hash"])

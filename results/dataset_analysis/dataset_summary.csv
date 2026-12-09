@@ -1,4 +1,4 @@
 split,images_dir,labels_dir,total_images,total_annotation_files,matched_pairs,missing_annotations,orphan_annotations,corrupted_images,empty_annotation_files,positive_images,negative_images,images_with_label_errors,valid_labeled_images
-train,Train/images,Train/labels,10784,10756,10756,28,0,0,0,10756,0,0,10756
-val,Val/images,Val/labels,1223,1223,1223,0,0,0,0,1223,0,0,1223
+train,Train/Train/images,Train/Train/labels,10784,10756,10756,28,0,0,0,10756,0,0,10756
+val,Val/Val/images,Val/Val/labels,1223,1223,1223,0,0,0,0,1223,0,0,1223
 all,,,12007,11979,11979,28,0,0,0,11979,0,0,11979

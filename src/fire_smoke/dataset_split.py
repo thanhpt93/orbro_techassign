@@ -444,6 +444,7 @@ def run_dataset_split(
     group_overrides_csv: Path | None = None,
     generate_plots: bool = True,
     exclude_missing_labels: bool = False,
+    balance_val_test: bool = False,
 ) -> dict[str, Any]:
     """Run Phase 02 audit + Phase 03 safe group-based splitting.
 
@@ -616,6 +617,29 @@ def run_dataset_split(
         test_ratio=test_ratio,
         seed=seed,
     )
+    final_train_records = [
+        rec for idx, rec in enumerate(train_pool) if train_assignments[idx] == "train"
+    ]
+    test_pool = [
+        rec for idx, rec in enumerate(train_pool) if train_assignments[idx] == "test"
+    ]
+    rebalanced_from_test_to_val: list[str] = []
+    if balance_val_test and len(test_pool) > len(val_pool):
+        move_ratio = (len(test_pool) - len(val_pool)) / (2.0 * len(test_pool))
+        sub_assignments, _ = _assign_train_test_by_clusters(
+            train_records=test_pool,
+            duplicate_rows=duplicate_rows,
+            test_ratio=move_ratio,
+            seed=seed,
+        )
+        remaining_test: list[dict[str, Any]] = []
+        for sub_idx, rec in enumerate(test_pool):
+            if sub_assignments[sub_idx] == "test":
+                rebalanced_from_test_to_val.append(rec["image_rel_path"])
+                val_pool.append(rec)
+            else:
+                remaining_test.append(rec)
+        test_pool = remaining_test
 
     manifest_rows: list[dict[str, Any]] = []
     checksum_rows: list[dict[str, Any]] = []
@@ -682,8 +706,10 @@ def run_dataset_split(
                 }
             )
 
-    for idx, rec in enumerate(train_pool):
-        _append_record(rec, train_assignments[idx])
+    for rec in final_train_records:
+        _append_record(rec, "train")
+    for rec in test_pool:
+        _append_record(rec, "test")
     for rec in val_pool:
         _append_record(rec, "val")
 
@@ -764,6 +790,8 @@ def run_dataset_split(
                 split_stats=split_stats,
                 leakage_conflicts=leakage_conflicts,
                 reallocated_from_val=reallocated_from_val,
+                rebalanced_from_test_to_val=rebalanced_from_test_to_val,
+                balance_val_test=balance_val_test,
                 excluded_missing_labels=excluded_missing_labels,
                 blockers=blockers,
                 verification=None,
@@ -834,6 +862,8 @@ def run_dataset_split(
         split_stats=split_stats,
         leakage_conflicts=leakage_conflicts,
         reallocated_from_val=reallocated_from_val,
+        rebalanced_from_test_to_val=rebalanced_from_test_to_val,
+        balance_val_test=balance_val_test,
         excluded_missing_labels=excluded_missing_labels,
         blockers=blockers,
         verification=verification,
@@ -865,6 +895,8 @@ def _build_split_summary(
     split_stats: dict[str, dict[str, Any]],
     leakage_conflicts: list[dict[str, Any]],
     reallocated_from_val: list[str],
+    rebalanced_from_test_to_val: list[str],
+    balance_val_test: bool,
     excluded_missing_labels: list[str],
     blockers: list[str],
     verification: dict[str, Any] | None,
@@ -883,6 +915,8 @@ def _build_split_summary(
         "splits": split_stats,
         "leakage_conflict_count": len(leakage_conflicts),
         "reallocated_from_val_count": len(reallocated_from_val),
+        "balance_val_test": balance_val_test,
+        "rebalanced_from_test_to_val_count": len(rebalanced_from_test_to_val),
         "excluded_missing_label_count": len(excluded_missing_labels),
         "blockers": blockers,
         "verification": verification,

@@ -600,3 +600,80 @@ def run_training(
         write_json(train_root / "latest_training_summary.json", summary)
 
     return summary
+
+
+def evaluate_existing_finetuned_model(
+    config: AppConfig,
+    *,
+    weights_override: Path | None = None,
+    run_dir_override: Path | None = None,
+    device_override: str | None = None,
+    experiment_id: str | None = None,
+) -> dict[str, Any]:
+    """Re-evaluate an already fine-tuned E03 checkpoint on clean Validation without re-training."""
+    train_cfg = config.training.get("training", {})
+    train_root = config.resolve_path(train_cfg.get("output_dir", "results/training"))
+    latest_path = train_root / "latest_training_summary.json"
+    if not latest_path.is_file():
+        raise FileNotFoundError(f"Latest training summary not found: {latest_path}")
+
+    summary = read_json(latest_path)
+    exp_id = experiment_id or str(summary.get("experiment_id", "E03"))
+    run_dir = (
+        run_dir_override.resolve()
+        if run_dir_override is not None
+        else config.resolve_path(summary["run_dir"])
+    )
+    ckpt_path = (
+        weights_override.resolve()
+        if weights_override is not None
+        else config.resolve_path(summary["best_checkpoint_path"])
+    )
+    if not ckpt_path.is_file():
+        raise FileNotFoundError(
+            f"Fine-tuned checkpoint not found on this machine: {ckpt_path}. "
+            "Run this command on the machine holding the trained E03 weights or pass --weights."
+        )
+
+    resolved_device = resolve_device(device_override or str(train_cfg.get("device", "auto")))
+    ckpt_sha256 = sha256_file(ckpt_path)
+    ckpt_inspect = _inspect_checkpoint(ckpt_path, config.canonical_classes)
+    finetuned_entry = {
+        "id": summary["finetuned_model_id"],
+        "architecture": summary["model_architecture"],
+        "source_repo": f"finetuned_from:{summary['base_model'].get('id', 'E02')}",
+        "checkpoint_filename": ckpt_path.name,
+        "revision": None,
+        "sha256": ckpt_sha256,
+        "file_size_mb": ckpt_inspect["file_size_mb"],
+        "num_parameters": ckpt_inspect["num_parameters"],
+        "raw_class_mapping": ckpt_inspect["raw_class_mapping"],
+        "raw_to_canonical_id": ckpt_inspect["raw_to_canonical_id"],
+        "missing_canonical_classes": ckpt_inspect["missing_canonical_classes"],
+        "compatible": ckpt_inspect["compatible"],
+        "license": "See base model license",
+        "local_path": str(ckpt_path),
+    }
+    val_eval_payload = evaluate_model_on_split(
+        config=config,
+        experiment_id=exp_id,
+        model_entry=finetuned_entry,
+        split="val",
+        output_dir=run_dir / "eval_val",
+        device_override=resolved_device,
+    )
+
+    baseline_row: dict[str, Any] | None = None
+    baseline_summary_path = config.results_dir / "baseline" / "baseline_summary.json"
+    if baseline_summary_path.is_file():
+        baseline_row = read_json(baseline_summary_path).get("selected_model")
+
+    summary["timestamp_utc"] = dt.datetime.now(dt.timezone.utc).isoformat()
+    summary["val_evaluation"] = val_eval_payload
+    write_json(run_dir / "training_summary.json", summary)
+    write_text(
+        run_dir / "training_report.md",
+        _render_training_markdown(summary, baseline_row),
+    )
+    write_json(latest_path, summary)
+    return summary

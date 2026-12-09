@@ -12,7 +12,7 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 from fire_smoke.config import load_config
-from fire_smoke.train import run_training
+from fire_smoke.train import evaluate_existing_finetuned_model, run_training
 from fire_smoke.utils.io import setup_logging
 
 
@@ -34,6 +34,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--resume",
         action="store_true",
         help="Resume interrupted training from existing ultralytics_run/weights/last.pt.",
+    )
+    parser.add_argument(
+        "--eval-only",
+        action="store_true",
+        help="Re-evaluate existing fine-tuned E03 checkpoint on Validation without re-training.",
     )
     parser.add_argument("--epochs", type=int, default=None, help="Override epochs count.")
     parser.add_argument("--batch", type=int, default=None, help="Override batch size.")
@@ -74,9 +79,9 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
-    if not args.confirm_training and not args.smoke_test:
+    if not args.confirm_training and not args.smoke_test and not args.eval_only:
         print(
-            "Refusing to start long-running training without --confirm-training or --smoke-test.",
+            "Refusing to start long-running training without --confirm-training, --smoke-test, or --eval-only.",
             file=sys.stderr,
         )
         return 2
@@ -87,20 +92,28 @@ def main(argv: list[str] | None = None) -> int:
         log_file=config.logs_dir / "run_training.log",
     )
 
-    summary = run_training(
-        config=config,
-        smoke_test=args.smoke_test,
-        resume=args.resume,
-        epochs_override=args.epochs,
-        batch_override=args.batch,
-        imgsz_override=args.imgsz,
-        patience_override=args.patience,
-        workers_override=args.workers,
-        device_override=args.device,
-        weights_override=args.weights,
-        experiment_id=args.experiment_id,
-        run_val_eval=not args.skip_val_eval,
-    )
+    if args.eval_only:
+        summary = evaluate_existing_finetuned_model(
+            config=config,
+            weights_override=args.weights,
+            device_override=args.device,
+            experiment_id=args.experiment_id,
+        )
+    else:
+        summary = run_training(
+            config=config,
+            smoke_test=args.smoke_test,
+            resume=args.resume,
+            epochs_override=args.epochs,
+            batch_override=args.batch,
+            imgsz_override=args.imgsz,
+            patience_override=args.patience,
+            workers_override=args.workers,
+            device_override=args.device,
+            weights_override=args.weights,
+            experiment_id=args.experiment_id,
+            run_val_eval=not args.skip_val_eval,
+        )
 
     logger.info(
         "Training %s complete in %.1fs (%d epochs, effective batch=%d) -> %s",

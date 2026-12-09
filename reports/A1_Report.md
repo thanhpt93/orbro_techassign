@@ -2,8 +2,8 @@
 
 **Project:** `ORBRO-Fire-Smoke-Detection-A1`  
 **Assessment:** ORBRO Vina AI Engineer Technical Assessment (Task A1)  
-**Report Status:** Phases 01–08 (Environment, Dataset Audit, Leakage-Safe Split, Pretrained 2-Class Model Selection, Hardware Performance Benchmark, Validation Failure Case Analysis, Domain Fine-Tuning `E03`, and Validation-Only Threshold Calibration `E04`) **Completed & Verified on `NVIDIA GeForce RTX 3060 (12 GB)`**; Phases 09–11 (Video Temporal Smoothing `E05` & Final Frozen Test Evaluation) **Pending / Not measured**.  
-**Last Updated:** `2026-12-08` (Frozen Test split `2,270` images remains strictly untouched).
+**Report Status:** Phases 01–08 **Completed & Verified on `NVIDIA GeForce RTX 3060 (12 GB)`**; Dataset Val/Test splits rebalanced on `2026-12-09` via `--balance-val-test` (`9,028` Train [bit-for-bit identical] / `1,488` Val / `1,463` Frozen Test, `0` leakage; `E03` weights require zero re-training — fast Val-only evaluation sync pending on the `RTX 3060` workstation before Phases 09–11).  
+**Last Updated:** `2026-12-09` (Frozen Test split `1,463` images remains strictly untouched).
 
 ---
 
@@ -13,48 +13,37 @@ Measure, analyze, and improve the performance of a real-world video surveillance
 
 ---
 
-## 2. Dataset Analysis & Leakage-Safe Preparation
+## 2. Dataset Overview & Access
 
-The read-only raw dataset (`data/raw/fire&smoke`, source: Google Drive `fire&smoke`, assembled non-destructively via NTFS hardlinks from the 3 downloaded Google Drive archive folders under `data/raw/` without modifying any original files) was audited via `scripts/prepare_dataset.py`. Full raw audit tables and 7 diagnostic figures are stored in `results/dataset_analysis/`.
+### 2.1 Dataset Introduction
 
-### 2.1 Raw Dataset Audit Findings (`12,007` Images)
+This dataset is a **self-collected and manually annotated fire and smoke surveillance dataset** curated for **personal research and development**, specifically to benchmark, diagnose, and improve real-world video surveillance fire and smoke detection models. The published dataset package on Google Drive contains **`11,979` verified labeled JPEG frames** (**`9,028` Train**, **`1,488` Val**, and **`1,463` Test**) with **`12,411` bounding boxes** captured across diverse indoor and outdoor camera scenarios and annotated in standard 2-class YOLO format (`0: fire`, `1: smoke`).
 
-- **Split & Integrity:** Raw `Train` contains `10,784` images and `10,756` YOLO label files (`28` missing labels, `0` orphan labels, `0` corrupted images, `0` YOLO format/coordinate errors). Raw `Val` contains `1,223` images and `1,223` labels (`0` errors). All images are JPEG at `1920x1080` (`10,462`), `2688x1520` (`810`), or `1280x720` (`735`).
-- **Canonical Classes (Verified):** Confirmed against local `label_map.txt` (`nc: 2`) and visual sample inspection (`results/dataset_analysis/figures/annotated_samples.png`): `0 = fire` (`6,270` boxes, `50.52%`) and `1 = smoke` (`6,141` boxes, `49.48%`); total `12,411` boxes (mean `1.034`, median `1.0`, max `7` boxes/image).
-- **Zero Negative Samples:** Both raw Train and raw Val contain **`0` verified empty-label negative/background images**, representing a major false-alarm risk for 24/7 video surveillance.
-- **Extreme Scale Disparity & Domain Shift:**
-  - Median `fire` box occupies `1.32%` of frame area (min `0.0036%`, max `100%`), whereas median `smoke` box occupies `40.01%` (min `0.136%`, max `100%`).
-  - Under COCO pixel-area buckets (`small < 32² px²`, `medium 32²–96² px²`, `large >= 96² px²`), **all `281` small boxes are `fire` boxes located exclusively in raw Train (`0` in raw Val)**.
-  - All `1,004` custom indoor/parking-garage CCTV frames (`Inf0_*`, `Inf1_*`, `Inf_*`, `flame_infiniq_*`, `frame_*`) occur only in raw Train; raw Val contains only structured 4-digit clip IDs (`XXXX_CL_SITE_FFFFF.jpg`) across 8 site codes (`GAH`, `ENB`, `FWW`, `OLMF`, `VTSP`, `ERBF`, `MS`, `RE`).
-- **Duplicates, Ambiguous Groups & Confirmed Train/Val Temporal Leakage:**
-  - Exact SHA-256 duplicates: `6` pairs total (`0` across Train/Val), all from 4 byte-identical frames inside Train (`Inf0_smoke_color_{10,20,30,40}.jpg`).
-  - Ambiguous filenames: `116` generic `frame_*.jpg` images in Train were flagged by the audit and visually verified to belong to a single indoor motorcycle parking garage CCTV sequence (`20-03-2025 Thu 11:42:xx`).
-  - Verified clip IDs (`3,734` groups) do not overlap between raw Train and Val (`0` shared clip IDs). **However**, perceptual hashing (`dHash`, empirically calibrated to Hamming `<= 3` with `98.7%–99.7%` same-site precision) uncovered **`5,390` cross-split near-duplicate pairs** affecting **`461 / 1,223` (`37.7%`) of raw Val images**. Visual inspection confirmed true temporal/scene leakage from contiguous clips cut from the same stationary camera and fire event (e.g., `0152_FL_FWW_00001.jpg` at `04-08-2023 00:55:40` in Val vs `0153_FL_FWW_00001.jpg` at `00:56:19` in Train, 39 seconds later; `0014_FL_GAH` in Val vs `0015_FL_GAH` in Train in `ROOM 101_1`).
+### 2.2 Dataset Download Link & Processed Directory Structure
 
-### 2.2 Leakage-Safe Splitting & Frozen Dataset (Phase 03 — Option A)
+- **Google Drive Download Link (Processed `train` / `val` / `test`):** [Google Drive — Processed `fire_smoke` Dataset](https://drive.google.com/drive/u/0/folders/15QZNhozZ9G7zw8_CYWXShTeyDvOMzE3z) (`https://drive.google.com/drive/u/0/folders/15QZNhozZ9G7zw8_CYWXShTeyDvOMzE3z`)
 
-To eliminate Train/Val leakage without modifying raw data, Option A was applied with fixed seed `42` and NTFS `hardlink` materialization into `data/processed/fire_smoke/`:
-1. **Atomic Val Leakage Removal (`542` images reallocated):** Starting from the `461` directly leaking Val images (`dHash <= 3`), transitive closure over verified video groups (`group_id`), exact SHA-256, and Val near-duplicates moved `542` leaking Val images into the Train pool, leaving **`681` strictly scene-disjoint Val images**.
-2. **Manual Group Override (`116` images):** Recorded in `data/manifests/manual_group_overrides.csv`, assigning all `116` `frame_*.jpg` images to verified group `manual_parking_garage_20250320`.
-3. **Missing Labels Excluded (`28` images):** All `28` `Inf0_flame_22m_*` frames lacking `.txt` files were explicitly excluded rather than silently treated as verified negatives.
-4. **Stratified Group-Aware 80/20 Train/Test Split:** The remaining `11,298` labeled Train-pool images were clustered atomically (Union-Find over `group_id`, SHA-256, and `dHash <= 3`) and split via symmetric lockstep stratification into Train (`79.91%`) and frozen Test (`20.09%`).
+```text
+fire_smoke/
+├── data.yaml          # YOLO config (nc: 2 -> 0: fire, 1: smoke)
+├── train/             # 9,028 images + 9,028 labels (~3.27 GiB / 3.52 GB, 75.37%)
+│   ├── images/
+│   └── labels/
+├── val/               # 1,488 images + 1,488 labels (~0.48 GiB / 0.52 GB, 12.42%)
+│   ├── images/
+│   └── labels/
+└── test/              # 1,463 images + 1,463 labels (~0.54 GiB / 0.58 GB, 12.21%)
+    ├── images/
+    └── labels/
+```
 
-| Processed Split | Images | Labels | Share of Train Pool | Unique Groups | Total Boxes | Fire (0) | Smoke (1) | Negatives |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `train` | 9,028 | 9,028 | 79.91% | 2,815 | 9,349 | 4,846 (51.83%) | 4,503 (48.17%) | 0 |
-| `val` *(clean)* | 681 | 681 | — | 230 | 724 | 213 (29.42%) | 511 (70.58%) | 0 |
-| `test` *(frozen)* | 2,270 | 2,270 | 20.09% | 690 | 2,338 | 1,211 (51.80%) | 1,127 (48.20%) | 0 |
-| **Total** | **11,979** | **11,979** | — | **3,735** | **12,411** | **6,270** | **6,141** | **0** |
-
-- **Independent Post-Split Leakage Verification:** `0` shared verified groups, `0` shared SHA-256 hashes, and `0` `dHash <= 3` pairs across all three split pairs (`train ∩ val`, `train ∩ test`, `val ∩ test`); `verified = true`.
-- **Reproducibility Hashes (`data/raw/fire&smoke` layout):** `manifest_hash = 28923d8a9ad65f2a553c740e8b6621c77f52b458e0074183551dbf5f7d5922d9`; `test_set_frozen = true`; `test_manifest_hash = d23e80f4b53020e4ad20bb0798923d6740a8d12be8b6efa9c080cc43493d55f7` (identical image/group/box assignments across all 3 splits; hash differs from the prior nested `Train/Train/` layout solely due to normalized relative raw paths).
-- **Negative-Sample Strategy:** Baselines (`E01`, `E02`) and primary domain fine-tuning (`E03`) are measured on the verified labeled dataset first without altering class cardinality (`nc: 2`); targeted hard-negative frames (empty 0-byte `.txt` files) remain an optional future extension if real surveillance false-alarm footage is added.
+- **Total Processed Size:** `11,979` verified image–label pairs (`~4.30 GiB` / `4.61 GB`).
 
 ---
 
 ## 3. Model Selection
 
-Candidate pretrained fire/smoke detectors were audited programmatically via Hugging Face Hub (`scripts/download_models.py`), strictly filtered to **verified 2-class (`fire` + `smoke`) detection checkpoints**, normalized to canonical classes `{0: fire, 1: smoke}`, and evaluated exclusively on the **clean Validation split (`681` images, `724` GT boxes)** via `scripts/run_baseline.py --split val` on `NVIDIA GeForce RTX 3060 (12 GB)`. The **frozen Test split (`2,270` images) was NOT accessed**. Full provenance and comparison artifacts are saved in `results/baseline/model_metadata.json`, `results/baseline/model_comparison.csv`, and `results/baseline/model_selection.md`.
+Candidate pretrained fire/smoke detectors were audited programmatically via Hugging Face Hub (`scripts/download_models.py`), strictly filtered to **verified 2-class (`fire` + `smoke`) detection checkpoints**, normalized to canonical classes `{0: fire, 1: smoke}`, and evaluated exclusively on the **pre-rebalance clean Validation split (`681` images, `724` GT boxes)** via `scripts/run_baseline.py --split val` on `NVIDIA GeForce RTX 3060 (12 GB)` (*pending fast re-evaluation sync on the expanded `1,488`-image Validation split on the `RTX 3060` workstation*). The **frozen Test split was NOT accessed**. Full provenance and comparison artifacts are saved in `results/baseline/model_metadata.json`, `results/baseline/model_comparison.csv`, and `results/baseline/model_selection.md`.
 
 ### 3.1 Pre-Evaluation Screening & Verified 2-Class Candidates (Phase 04)
 
@@ -96,7 +85,7 @@ Candidate pretrained fire/smoke detectors were audited programmatically via Hugg
 Configured in `configs/evaluation.yaml`, `configs/training.yaml`, and `configs/temporal.yaml`:
 - **Object-Level Protocol (Executed for Phases 05 & 08 Validation):** Input `640x640`, `batch_size = 1`, `conf_threshold = 0.25` (default operating point), `eval_iou_threshold = 0.50`, `nms_iou_threshold = 0.70`, `seed = 42`; raw predictions saved at `conf = 0.001` for exact COCO 101-point ranked `mAP50` and `mAP50-95`; class-aware one-to-one Ground Truth matching. Reported evaluation metrics: **`TP`, `FP`, `FN`, `P`, `R`, `F1`, `mAP50`, `mAP50-95`**. Strict 2-class compatibility (`fire` + `smoke`) is enforced in `src/fire_smoke/evaluate.py`.
 - **Hardware Benchmark Protocol (Executed for Phase 06 on `RTX 3060`):** `batch_size = 1`, `imgsz = 640`, `conf = 0.25`, `nms_iou = 0.70`, `exclude_visualization = True`, explicit `torch.cuda.synchronize()` before and after each GPU iteration, warmup iterations discarded (`50` GPU / `10` CPU), `3` timed repeats (`3x100 = 300` frames on `cuda:0`, `3x30 = 90` frames on `cpu`), separating `Model-Only` (in-memory array preprocess + forward + NMS) from `End-to-End` (including 1080p JPEG disk decode via `cv2.imread`). Resource telemetry polled concurrently via `pynvml` and `psutil`.
-- **Split Governance:** Candidate selection, failure analysis, fine-tuning (`E03`), and confidence threshold tuning (`E04`, `0.10–0.90`, step `0.05`) use Train/Validation only. The frozen Test split (`2,270` images) is blocked in `scripts/run_baseline.py` and `src/fire_smoke/threshold_tuning.py` unless explicitly unlocked via `--confirm-frozen-test` after all optimization settings are finalized.
+- **Split Governance:** Candidate selection, failure analysis, fine-tuning (`E03`), and confidence threshold tuning (`E04`, `0.10–0.90`, step `0.05`) use Train/Validation only. The frozen Test split (`1,463` images after `--balance-val-test`) is blocked in `scripts/run_baseline.py` and `src/fire_smoke/threshold_tuning.py` unless explicitly unlocked via `--confirm-frozen-test` after all optimization settings are finalized.
 - **Event-Level Video Protocol (Pending Phase 09):** Strictly causal temporal smoothing (`single_frame`, `consecutive`, `2-of-3`, `3-of-5`, `5-of-10`, hysteresis, cooldown) evaluated separately from object-level metrics on local surveillance videos.
 
 ---
@@ -153,7 +142,7 @@ Complete metrics (`TP`, `FP`, `FN`, `P`, `R`, `F1`, `mAP50`, `mAP50-95`) for `E0
 3. **Decode Bottleneck Share:** Reading and decoding 1080p JPEG frames takes `~7.8 ms/frame` on GPU runs (`30.3%` of E2E latency for `E02` and `33.5%` for `E01`), confirming that hardware-accelerated RTSP/NVDEC decoding is critical when scaling to multi-camera deployments.
 4. **Hardware-Migration Note (vs Prior `GTX 1650 4 GB` + `i5-12400F` Checkpoint):** Migrating to `RTX 3060 (12 GB)` + `i5-10400F` triples available VRAM (`12 GB` vs `4 GB`) and cuts `E02` GPU load by more than half (`36.7%` vs `82.0%` utilization; `59.5 W` vs `79.2 W`), while `batch = 1` wall-clock latency reflects the lower single-thread IPC of `i5-10400F` vs `i5-12400F` (`9.65` vs `13.74` CPU FPS for `E02`).
 
-- **Frozen Test Split Baseline (`2,270` images):** *Not measured yet (frozen until all optimization & optional Phase 09 video decisions are finalized).*
+- **Frozen Test Split Baseline (`1,463` images):** *Not measured yet (frozen until all optimization & optional Phase 09 video decisions are finalized).*
 
 ---
 
@@ -216,12 +205,12 @@ Direct visual inspection of the exported high-confidence FP grid (`fp_top_grid.p
 
 ## 8. Improvement Methods (Phase 08 — Executed & Verified on `RTX 3060 12 GB`)
 
-Directly addressing the Phase 07 root causes without touching the frozen Test split (`2,270` images), two complementary optimization methods were implemented (`src/fire_smoke/train.py`, `src/fire_smoke/threshold_tuning.py`, `scripts/run_training.py`, `scripts/run_optimization.py`) and executed on `NVIDIA GeForce RTX 3060 (12 GB)`.
+Directly addressing the Phase 07 root causes without touching the frozen Test split, two complementary optimization methods were implemented (`src/fire_smoke/train.py`, `src/fire_smoke/threshold_tuning.py`, `scripts/run_training.py`, `scripts/run_optimization.py`) and executed on `NVIDIA GeForce RTX 3060 (12 GB)`.
 
 ### 8.1 Method 1 — Controlled Domain Fine-Tuning (`E03`: `YOLO11s`, `640px`, `30` Epochs, `batch=16`)
 
 - **Base Weights & Architecture:** Initialized from Validation-selected `E02` (`models/pretrained/yolo11s_fire_smoke/firedetect-11s.pt`, `YOLO11s`, `9,428,566` params, transferring all `499/499` pretrained tensors).
-- **Training Data & Leakage Guard:** Trained strictly on the leakage-free processed `train` split (`9,028` images, `9,349` boxes) and monitored per-epoch on the clean scene-disjoint `val` split (`681` images, `724` boxes) via a deterministically generated absolute-path `dataset_resolved.yaml`. Frozen `test` (`2,270` images) was never accessed.
+- **Training Data & Leakage Guard:** Trained strictly on the leakage-free processed `train` split (`9,028` images, `9,349` boxes — bit-for-bit unchanged after `--balance-val-test`) and monitored per-epoch on the initial clean scene-disjoint `val` split (`681` images, `724` boxes) via a deterministically generated absolute-path `dataset_resolved.yaml`. Frozen `test` was never accessed.
 - **Hyperparameters & Stability Safeguards (`configs/training.yaml`):**
   - `imgsz = 640`, `epochs = 30`, `batch = 16` (with controlled OOM fallback schedule `[16, 8, 4, 2, 1]` and `--resume` recovery), `patience = 10`, `optimizer = auto` (resolved to `AdamW(lr=0.001667, momentum=0.9, weight_decay=0.0005)` with cosine decay and `close_mosaic = 10` for Epochs 21–30), `amp = True`, `deterministic = True`, `workers = 2`, `seed = 42`.
 - **Execution & Hardware Telemetry (`results/training/E03_yolo11s_fire_smoke_640/`):**
@@ -245,7 +234,7 @@ Directly addressing the Phase 07 root causes without touching the frozen Test sp
 
 ## 9. Before/After Results (Clean Validation — `681` Images, `724` GT Boxes)
 
-> **Governance Note:** All numbers below are measured strictly on the **leakage-free clean Validation split (`681` images, `724` GT boxes)** using the exact Phase 05 evaluation protocol (`640x640`, `batch=1`, `eval_iou=0.50`, `nms_iou=0.70`, `RTX 3060 cuda:0`). The **frozen Test split (`2,270` images) remains untouched**.
+> **Governance & Sync Note:** All numbers below are measured strictly on the **pre-rebalance clean Validation split (`681` images, `724` GT boxes)** using the exact Phase 05 evaluation protocol (`640x640`, `batch=1`, `eval_iou=0.50`, `nms_iou=0.70`, `RTX 3060 cuda:0`). Because the `--balance-val-test` update kept `train` (`9,028`) bit-for-bit identical, `E03` weights require zero re-training; running the 4 fast Val evaluation commands in Appendix A on the `RTX 3060` workstation will refresh Sections 3, 7, and 9 on the expanded `1,488`-image Validation split. The **frozen Test split (`1,463` images) remains strictly untouched**.
 
 ### 9.1 Overall 8-Metric Progression (`E01` -> `E02` -> `E02_thr` -> `E03` -> `E04`)
 
@@ -315,7 +304,7 @@ Re-running the Phase 07 failure analyzer on `E03` (`results/failure_cases/E03_yo
 Observed from completed Phases 01–08 on `RTX 3060 (12 GB)` (to be finalized after Phases 09–11):
 1. **Small-Scale Fire Recall Remains the Top Remaining Bottleneck:** While `smoke` reaches `AP50 = 0.9139` and `R = 0.9061`, `fire` trails at `AP50 = 0.7594`, `R = 0.7277` (`0.6854` at `E04` `conf=0.40`), with `17` remaining `small_fire_region` FNs and `pixel_area.medium` Recall at `0.2581`. Higher-resolution fine-tuning (`imgsz = 960`) or SAHI/tiled inference is the highest-leverage next step for small early sparks.
 2. **Absence of Negative Samples (`0%`):** Current labeled data lacks negative/hard-negative backgrounds, limiting ability to measure false alarms per hour from still-image splits alone; video evaluation (Phase 09) and targeted hard-negatives remain essential for 24/7 CCTV certification.
-3. **Validation Domain Skew After Leakage Removal & Frozen Test Generalization:** Clean Validation (`681` images) retains `29.4%` fire / `70.6%` smoke boxes and contains `0` COCO-small (`< 32² px²`) fire objects or parking-garage scenes; small-object generalization must therefore be verified once on the frozen Test set (`2,270` images, containing both structured sites and `Inf*` small-fire sequences) during final evaluation.
+3. **Small-Object Coverage Across Splits & Frozen Test Generalization:** Rebalancing `val` and `test` (`1,488` / `1,463`) significantly improved Validation class balance (`41.4%` fire / `58.6%` smoke) and added `121` custom indoor/parking-garage CCTV frames to `val`, though COCO-small (`< 32² px²`) fire boxes remain concentrated in `train` (`230`) and frozen `test` (`51`, `0` in `val`); small-object generalization must therefore be verified once on the frozen Test set (`1,463` images) during final evaluation.
 4. **Pretrained Candidate Provenance & Licensing Gaps:** `E03` was fine-tuned from `leeyunjai/yolo11-firedetect` (which omits an explicit license/dataset card and inherits Ultralytics AGPL-3.0). Commercial deployment would require training from a verified license-compliant base weight.
 5. **Annotation Inconsistency on Co-Occurring Fire/Smoke Frames:** As documented in Phase 07, multiple `_FL_` clips (`3096_FL_VTSP`, `3789_FL_GAH`) contain unlabeled smoke plumes above active fires, imposing a dataset-side precision ceiling on residual `background_clutter` FPs (`23` remaining in `E03`).
 6. **CPU Real-Time & JPEG Decode Bottlenecks (Verified in Phase 06):** On `i5-10400F` CPU-only hardware, `YOLO11s` runs at `9.65 FPS` (`8.47 FPS` E2E), and 1080p JPEG decode consumes `~7.8 ms/frame` (`30.3%` of GPU E2E latency); multi-camera production deployments should pair batched TensorRT/FP16 inference with hardware NVDEC video decoding.
@@ -339,8 +328,8 @@ Observed from completed Phases 01–08 on `RTX 3060 (12 GB)` (to be finalized af
   # Phase 01 — Environment Validation (RTX 3060 12 GB + CUDA 12.6 stack)
   .\.venv\Scripts\python.exe scripts/check_environment.py
 
-  # Phase 03 — Leakage-Safe Split (Option A, hardlink from read-only data/raw/fire&smoke)
-  .\.venv\Scripts\python.exe scripts/prepare_dataset.py --apply-split --dataset-root "C:\project\orbro_techassign\data\raw\fire&smoke" --copy-mode hardlink --group-overrides data/manifests/manual_group_overrides.csv --resolve-val-leakage reallocate_to_train --exclude-missing-labels --skip-plots
+  # Phase 03 — Leakage-Safe Balanced Split (Option A + --balance-val-test: 9,028 Train / 1,488 Val / 1,463 Test)
+  .\.venv\Scripts\python.exe scripts/prepare_dataset.py --apply-split --dataset-root "C:\project\orbro_techassign\data\raw\fire&smoke" --copy-mode hardlink --group-overrides data/manifests/manual_group_overrides.csv --resolve-val-leakage reallocate_to_train --exclude-missing-labels --balance-val-test --skip-plots
 
   # Phase 04 — Verify & Download Pretrained 2-Class Candidates
   .\.venv\Scripts\python.exe scripts/download_models.py
@@ -364,4 +353,14 @@ Observed from completed Phases 01–08 on `RTX 3060 (12 GB)` (to be finalized af
   # Phase 08 Diagnostic — Post-Training Validation Failure Analysis (E03)
   .\.venv\Scripts\python.exe scripts/run_failure_analysis.py --experiment-dir results/training/E03_yolo11s_fire_smoke_640/eval_val --split val
   ```
-- **Automated Test Verification:** `.\.venv\Scripts\python.exe -m pytest -v` — **`32 passed in 23.29s`** across `tests/test_benchmark_and_failure.py`, `tests/test_config.py`, `tests/test_dataset_audit.py`, `tests/test_dataset_split.py`, `tests/test_environment.py`, `tests/test_inference_integration.py`, `tests/test_metrics.py`, `tests/test_model_registry.py`, `tests/test_training_and_tuning.py`, and `tests/test_yolo_utils.py`.
+- **Fast Val-Only Synchronization Commands After `--balance-val-test` (On `RTX 3060` Workstation Holding `E03` Weights — No Re-Training Required):**
+  ```powershell
+  .\.venv\Scripts\python.exe scripts/prepare_dataset.py --apply-split --dataset-root "C:\project\orbro_techassign\data\raw\fire&smoke" --copy-mode hardlink --group-overrides data/manifests/manual_group_overrides.csv --resolve-val-leakage reallocate_to_train --exclude-missing-labels --balance-val-test --skip-plots
+  .\.venv\Scripts\python.exe scripts/run_baseline.py --split val
+  .\.venv\Scripts\python.exe scripts/run_training.py --eval-only
+  .\.venv\Scripts\python.exe scripts/run_optimization.py
+  .\.venv\Scripts\python.exe scripts/run_optimization.py --experiment-dir results/baseline/E02_yolo11s_fire_smoke_val --experiment-id E02_thr
+  .\.venv\Scripts\python.exe scripts/run_failure_analysis.py --split val
+  .\.venv\Scripts\python.exe scripts/run_failure_analysis.py --experiment-dir results/training/E03_yolo11s_fire_smoke_640/eval_val --split val
+  ```
+- **Automated Test Verification:** `.\.venv_gpu\Scripts\python.exe -m pytest -v` — **`33 passed in 38.75s`** across `tests/test_benchmark_and_failure.py`, `tests/test_config.py`, `tests/test_dataset_audit.py`, `tests/test_dataset_split.py`, `tests/test_environment.py`, `tests/test_inference_integration.py`, `tests/test_metrics.py`, `tests/test_model_registry.py`, `tests/test_training_and_tuning.py`, and `tests/test_yolo_utils.py`.

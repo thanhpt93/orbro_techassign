@@ -117,7 +117,23 @@ Do **not** invent or backfill interactions; append each real interaction as it o
 
 ---
 
-## Interaction 8 — *(Pending Real Interaction)*
+## Interaction 8 — Dataset Section Restructure & Leakage-Free Val/Test Rebalancing (`--balance-val-test`)
+
+- **Tool Name:** Antigravity (PyCharm JetBrains AI Agent)
+- **Actual Model Name:** *(Record exact model identifier shown in your IDE session)*
+- **Model Version:** *(If available)*
+- **Date:** 2026-12-09
+- **Purpose:** Restructure Section 2 of `reports/A1_Report.md` into Dataset Introduction, Download Link / local upload-ready folders, and Dataset Description; rebalance `val` (`681`) and `test` (`2,270`) into equal sizes without modifying `train` (`9,028`) or re-training `E03`; add `--eval-only` helper to `scripts/run_training.py`.
+- **Prompt Summary:** Update dataset section of `reports/A1_Report.md` (self-collected personal development intro, Google Drive download link slot & verified local `train`/`val`/`test` folders, detailed dataset description), then rebalance the `val`/`test` split while preserving `train` (`9,028`) and zero leakage.
+- **AI Response Summary:** Implemented `--balance-val-test` in `src/fire_smoke/dataset_split.py` and `scripts/prepare_dataset.py` (keeping `train` bit-for-bit identical and moving `807` group-atomic images from untouched `test` into `val`), added `--eval-only` to `src/fire_smoke/train.py` and `scripts/run_training.py` for fast Val-only `E03` re-evaluation without re-training, added regression unit test in `tests/test_dataset_split.py`, materialized the balanced dataset via NTFS hardlinks (`train=9,028` [75.37%], `val=1,488` [12.42%], `test=1,463` [12.21%]), verified exact Train filename SHA-256 parity (`79de02a3...`) and `0` group/`0` SHA-256/`0` `dHash <= 3` leakage across all three split pairs, updated `reports/A1_Report.md`, and ran full `pytest -v`.
+- **Accepted / Rejected Suggestions:** Accepted Train-preserving Val/Test rebalancing (`~75.4% / 12.4% / 12.2%`) over full re-split to avoid 75-minute `E03` re-training while keeping `0` leakage.
+- **Manual Verification Performed:** Verified `train` sorted-filename SHA-256 before vs after (`True`), independent 3-way group/SHA-256/`dHash <= 3` overlap check (`0/0/0` across all 3 pairs), folder file counts and sizes under `data/processed/fire_smoke/`, and full `pytest -v` (`33 passed in 38.75s`).
+- **Corrections Made:** Updated `src/fire_smoke/dataset_split.py`, `scripts/prepare_dataset.py`, `src/fire_smoke/train.py`, `scripts/run_training.py`, `tests/test_dataset_split.py`, `reports/A1_Report.md`, and `data/manifests/*`.
+- **Evidence / Test Results:** `data/processed/fire_smoke/{train,val,test,data.yaml}`, `data/manifests/split_summary.json` (`manifest_hash: 23155146...`, `test_manifest_hash: 20208695...`), `reports/A1_Report.md`, `pytest -v` (`33 passed in 38.75s`).
+
+---
+
+## Interaction 9 — *(Pending Real Interaction)*
 
 - **Tool Name:**
 - **Actual Model Name:**

@@ -282,3 +282,67 @@ def test_reallocate_val_leakage_moves_entire_val_video_group_atomically(tmp_path
     assert res["verification"]["verified"] is True
     assert res["verification"]["cross_split_verified_groups"] == 0
     assert res["verification"]["cross_split_exact_duplicates"] == 0
+
+
+def test_balance_val_test_preserves_train_and_balances_val_test_without_leakage(tmp_path: Path) -> None:
+    raw = tmp_path / "raw_bal"
+    tr_img = raw / "Train" / "Train" / "images"
+    tr_lbl = raw / "Train" / "Train" / "labels"
+    va_img = raw / "Val" / "Val" / "images"
+    va_lbl = raw / "Val" / "Val" / "labels"
+    for d in (tr_img, tr_lbl, va_img, va_lbl):
+        d.mkdir(parents=True, exist_ok=True)
+
+    idx = 0
+    # 50 Train groups x 2 frames = 100 images -> 80 Train / 20 Test initially
+    for clip_id in range(50):
+        cls_tag = "FL" if clip_id % 2 == 0 else "SM"
+        lbl_line = "0 0.5 0.5 0.1 0.1\n" if clip_id % 2 == 0 else "1 0.5 0.5 0.4 0.4\n"
+        for f in (1, 121):
+            idx += 1
+            stem = f"{clip_id:04d}_{cls_tag}_GAH_{f:05d}"
+            _make_distinct_image(tr_img / f"{stem}.png", idx)
+            (tr_lbl / f"{stem}.txt").write_text(lbl_line, encoding="utf-8")
+
+    # 2 Val groups x 2 frames = 4 images initially (much smaller than 20 Test images)
+    for clip_id in range(9000, 9002):
+        for f in (1, 121):
+            idx += 1
+            stem = f"{clip_id:04d}_SM_ENB_{f:05d}"
+            _make_distinct_image(va_img / f"{stem}.png", idx)
+            (va_lbl / f"{stem}.txt").write_text("1 0.5 0.5 0.4 0.4\n", encoding="utf-8")
+
+    cfg = load_config(project_root=find_project_root(), dataset_root_override=raw)
+    base = run_dataset_split(
+        cfg,
+        raw_root_override=raw,
+        processed_root_override=tmp_path / "proc_base",
+        manifests_dir_override=tmp_path / "man_base",
+        audit_output_dir_override=tmp_path / "audit_base",
+        dry_run=False,
+        generate_plots=False,
+        balance_val_test=False,
+    )
+    bal = run_dataset_split(
+        cfg,
+        raw_root_override=raw,
+        processed_root_override=tmp_path / "proc_bal",
+        manifests_dir_override=tmp_path / "man_bal",
+        audit_output_dir_override=tmp_path / "audit_bal",
+        dry_run=False,
+        generate_plots=False,
+        balance_val_test=True,
+    )
+
+    base_train = {r["filename"] for r in base["manifest_rows"] if r["assigned_split"] == "train"}
+    bal_train = {r["filename"] for r in bal["manifest_rows"] if r["assigned_split"] == "train"}
+    assert base_train == bal_train
+    assert bal["summary"]["balance_val_test"] is True
+    assert bal["summary"]["rebalanced_from_test_to_val_count"] > 0
+    val_n = bal["summary"]["splits"]["val"]["images"]
+    test_n = bal["summary"]["splits"]["test"]["images"]
+    assert val_n + test_n == base["summary"]["splits"]["val"]["images"] + base["summary"]["splits"]["test"]["images"]
+    assert abs(val_n - test_n) <= 4
+    assert bal["verification"]["verified"] is True
+    assert bal["verification"]["cross_split_verified_groups"] == 0
+    assert bal["verification"]["cross_split_exact_duplicates"] == 0

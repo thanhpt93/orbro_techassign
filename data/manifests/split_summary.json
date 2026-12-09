@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-08T14:20:27.901295+00:00",
+  "timestamp_utc": "2026-12-09T03:10:11.519357+00:00",
   "status": "applied",
   "dry_run": false,
   "seed": 42,
@@ -8,10 +8,10 @@
     "test_of_raw_train": 0.2
   },
   "materialization_mode": "hardlink",
-  "processed_dataset_root": "C:\\project\\orbro_techassign\\data\\processed\\fire_smoke",
-  "manifest_hash": "28923d8a9ad65f2a553c740e8b6621c77f52b458e0074183551dbf5f7d5922d9",
+  "processed_dataset_root": "C:\\Project\\orbro_techassign\\data\\processed\\fire_smoke",
+  "manifest_hash": "2315514694891f8000d27bfd85472496ac0bbf268dbf40a81f75aae4c3fd9280",
   "test_set_frozen": true,
-  "test_manifest_hash": "d23e80f4b53020e4ad20bb0798923d6740a8d12be8b6efa9c080cc43493d55f7",
+  "test_manifest_hash": "20208695e8ab8b03dccda25504c9e422da9757cc8ed284831c738fc69b332568",
   "splits": {
     "train": {
       "images": 9028,
@@ -22,24 +22,26 @@
       "negative_images": 0
     },
     "val": {
-      "images": 681,
-      "unique_groups": 230,
-      "total_boxes": 724,
-      "fire_boxes": 213,
-      "smoke_boxes": 511,
+      "images": 1488,
+      "unique_groups": 465,
+      "total_boxes": 1551,
+      "fire_boxes": 642,
+      "smoke_boxes": 909,
       "negative_images": 0
     },
     "test": {
-      "images": 2270,
-      "unique_groups": 690,
-      "total_boxes": 2338,
-      "fire_boxes": 1211,
-      "smoke_boxes": 1127,
+      "images": 1463,
+      "unique_groups": 455,
+      "total_boxes": 1511,
+      "fire_boxes": 782,
+      "smoke_boxes": 729,
       "negative_images": 0
     }
   },
   "leakage_conflict_count": 5390,
   "reallocated_from_val_count": 542,
+  "balance_val_test": true,
+  "rebalanced_from_test_to_val_count": 807,
   "excluded_missing_label_count": 28,
   "blockers": [],
   "verification": {
@@ -52,12 +54,12 @@
         "labels": 9028
       },
       "val": {
-        "images": 681,
-        "labels": 681
+        "images": 1488,
+        "labels": 1488
       },
       "test": {
-        "images": 2270,
-        "labels": 2270
+        "images": 1463,
+        "labels": 1463
       }
     },
     "cross_split_exact_duplicates": 0,
