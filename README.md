@@ -1,8 +1,9 @@
 # ORBRO-Fire-Smoke-Detection-A1
 
+**Ngôn ngữ:** **Tiếng Việt** · [English](README_EN.md) · [한국어](README_KO.md)  
 **Bài đánh giá:** ORBRO Vina AI Engineer Technical Assessment — **Task A1: Cải thiện hiệu suất phát hiện hỏa hoạn (lửa & khói) trong video**  
 **Báo cáo chính (2 trang A4):** [`A1_Report_2Page_EN.pdf`](reports/A1_Report_2Page_EN.pdf) (EN) · [`A1_Report_2Page_KO.pdf`](reports/A1_Report_2Page_KO.pdf) (KO) · [`A1_Report_2Page_VI.pdf`](reports/A1_Report_2Page_VI.pdf) (VI) · Markdown: [`EN`](reports/A1_Report_2Page_EN.md) · [`KO`](reports/A1_Report_2Page_KO.md) · [`VI`](reports/A1_Report_2Page_VI.md)  
-**Báo cáo kỹ thuật đầy đủ (Phụ lục chi tiết):** [`reports/A1_Report_VI.md`](reports/A1_Report_VI.md)
+**Báo cáo kỹ thuật đầy đủ (Phụ lục chi tiết):** [`EN`](reports/A1_Report_EN.md) · [`KO`](reports/A1_Report_KO.md) · [`VI`](reports/A1_Report_VI.md)
 
 Pipeline Python dạng module, tái lập hoàn toàn (reproducible) phục vụ kiểm toán dữ liệu chống rò rỉ, chọn mô hình 2 lớp (`0: fire`, `1: smoke`), đo chuẩn phần cứng GPU/CPU, phân tích lỗi FP/FN, tinh chỉnh theo miền (`E03`), hiệu chỉnh ngưỡng theo lớp (`E04`), kiểm chứng độc lập trên Frozen Test (`1,463` ảnh) và đánh giá trên 7 video thực tế kèm bộ lọc làm mượt nhân quả theo thời gian (`E05`).
 
@@ -14,7 +15,9 @@ Pipeline Python dạng module, tái lập hoàn toàn (reproducible) phục vụ
 
 ```text
 ORBRO-Fire-Smoke-Detection-A1/
-├── README.md                           # Hướng dẫn cài đặt, chạy & tái lập kết quả
+├── README.md                           # Hướng dẫn cài đặt, chạy & tái lập kết quả (Tiếng Việt)
+├── README_EN.md                        # Hướng dẫn cài đặt, chạy & tái lập kết quả (Tiếng Anh)
+├── README_KO.md                        # Hướng dẫn cài đặt, chạy & tái lập kết quả (Tiếng Hàn)
 ├── requirements.txt                    # Danh sách thư viện đã khóa phiên bản
 ├── pyproject.toml                      # Cấu hình gói orbro-fire-smoke-detection-a1
 ├── configs/                            # Toàn bộ tham số (project, data, models, training, evaluation, temporal)
@@ -51,10 +54,16 @@ ORBRO-Fire-Smoke-Detection-A1/
     ├── figures_2page_en/               # 4 biểu đồ & ảnh minh họa 300 DPI (Tiếng Anh)
     ├── figures_2page_ko/               # 4 biểu đồ & ảnh minh họa 300 DPI (Tiếng Hàn)
     ├── figures_2page/                  # 4 biểu đồ & ảnh minh họa 300 DPI (Tiếng Việt)
-    ├── A1_Report_VI.md                 # Báo cáo kỹ thuật đầy đủ (Phụ lục chuyên sâu)
+    ├── A1_Report_EN.md                 # Báo cáo kỹ thuật đầy đủ (Phụ lục chuyên sâu) — Tiếng Anh
+    ├── A1_Report_KO.md                 # Báo cáo kỹ thuật đầy đủ (Phụ lục chuyên sâu) — Tiếng Hàn
+    ├── A1_Report_VI.md                 # Báo cáo kỹ thuật đầy đủ (Phụ lục chuyên sâu) — Tiếng Việt
     ├── AI_Usage_Log.md                 # Nhật ký sử dụng AI (11 phiên tương tác thực tế)
-    ├── AI_Retrospective.md             # Đánh giá quá trình sử dụng AI (~455 chữ / 411 chữ nội dung)
-    └── References.md                   # Danh sách nguồn trích dẫn kèm URL & ngày truy cập
+    ├── AI_Retrospective.md             # Đánh giá quá trình sử dụng AI — Tiếng Việt (~455 chữ / 411 chữ nội dung)
+    ├── AI_Retrospective_EN.md          # AI Usage Retrospective — Tiếng Anh
+    ├── AI_Retrospective_KO.md          # AI 활용 회고 — Tiếng Hàn
+    ├── References.md                   # Danh sách nguồn trích dẫn kèm URL & ngày truy cập — Tiếng Việt
+    ├── References_EN.md                # References — Tiếng Anh
+    └── References_KO.md                # 참고 문헌 및 출처 목록 — Tiếng Hàn
 ```
 
 ---
